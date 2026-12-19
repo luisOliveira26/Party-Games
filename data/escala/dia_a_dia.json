@@ -1,0 +1,47 @@
+[
+  {
+    "id": 10,
+    "esquerda": "Falta de Educação Grave",
+    "direita": "Super Bem-Educado"
+  },
+  {
+    "id": 11,
+    "esquerda": "Desculpa Esfarrapada",
+    "direita": "Motivo Totalmente Válido"
+  },
+  {
+    "id": 12,
+    "esquerda": "Vergonha Alheia Máxima",
+    "direita": "Atitude com Classe"
+  },
+  {
+    "id": 13,
+    "esquerda": "Pior Vizinho do Prédio",
+    "direita": "Vizinho de Ouro"
+  },
+  {
+    "id": 14,
+    "esquerda": "Pior Colega de Trabalho",
+    "direita": "Colega Cinco Estrelas"
+  },
+  {
+    "id": 15,
+    "esquerda": "Atraso Inaceitável",
+    "direita": "Pontualidade Britânica"
+  },
+  {
+    "id": 16,
+    "esquerda": "Falta de Noção Total",
+    "direita": "Senso Comum Exemplar"
+  },
+  {
+    "id": 17,
+    "esquerda": "Pior Comportamento no Trânsito",
+    "direita": "Condutor Exemplar"
+  },
+  {
+    "id": 18,
+    "esquerda": "Pior Tarefa Doméstica",
+    "direita": "Tarefa Relaxante"
+  }
+]

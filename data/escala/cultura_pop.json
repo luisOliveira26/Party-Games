@@ -1,0 +1,47 @@
+[
+  {
+    "id": 10,
+    "esquerda": "Pior Filme de Sempre",
+    "direita": "Obra-Prima do Cinema"
+  },
+  {
+    "id": 11,
+    "esquerda": "Vilão Ridículo",
+    "direita": "Vilão Memorável"
+  },
+  {
+    "id": 12,
+    "esquerda": "Superpoder Inútil",
+    "direita": "Superpoder Mais Forte"
+  },
+  {
+    "id": 13,
+    "esquerda": "Série que Ninguém Acaba",
+    "direita": "Vicia no Primeiro Episódio"
+  },
+  {
+    "id": 14,
+    "esquerda": "Personagem Irritante",
+    "direita": "Favorito de Toda a Gente"
+  },
+  {
+    "id": 15,
+    "esquerda": "Jogo Calmo e Relaxante",
+    "direita": "Destrói Amizades"
+  },
+  {
+    "id": 16,
+    "esquerda": "Subestimado",
+    "direita": "Sobrevalorizado"
+  },
+  {
+    "id": 17,
+    "esquerda": "Clássico Esquecido",
+    "direita": "Nunca Passa de Moda"
+  },
+  {
+    "id": 18,
+    "esquerda": "Famoso Sem Talento",
+    "direita": "Génio Absoluto"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 21,
+    "tema": "Quotidiano",
+    "palavra": "Dentista",
+    "dica": "Cadeira"
+  },
+  {
+    "id": 22,
+    "tema": "Quotidiano",
+    "palavra": "Supermercado",
+    "dica": "Carrinho"
+  },
+  {
+    "id": 23,
+    "tema": "Quotidiano",
+    "palavra": "Aeroporto",
+    "dica": "Passaporte"
+  },
+  {
+    "id": 24,
+    "tema": "Quotidiano",
+    "palavra": "Ginásio",
+    "dica": "Halteres"
+  },
+  {
+    "id": 25,
+    "tema": "Quotidiano",
+    "palavra": "Praia",
+    "dica": "Protetor"
+  },
+  {
+    "id": 26,
+    "tema": "Quotidiano",
+    "palavra": "Metro",
+    "dica": "Bilhete"
+  },
+  {
+    "id": 27,
+    "tema": "Quotidiano",
+    "palavra": "Biblioteca",
+    "dica": "Silêncio"
+  },
+  {
+    "id": 28,
+    "tema": "Quotidiano",
+    "palavra": "Barbeiro",
+    "dica": "Tesoura"
+  },
+  {
+    "id": 29,
+    "tema": "Quotidiano",
+    "palavra": "Trânsito",
+    "dica": "Semáforo"
+  },
+  {
+    "id": 30,
+    "tema": "Quotidiano",
+    "palavra": "Pisar um Lego",
+    "dica": "Dor"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "tema": "Comida",
+    "palavra": "Francesinha",
+    "dica": "Porto"
+  },
+  {
+    "id": 2,
+    "tema": "Comida",
+    "palavra": "Pastel de nata",
+    "dica": "Belém"
+  },
+  {
+    "id": 3,
+    "tema": "Comida",
+    "palavra": "Bacalhau à Brás",
+    "dica": "Batata palha"
+  },
+  {
+    "id": 4,
+    "tema": "Comida",
+    "palavra": "Sushi",
+    "dica": "Pauzinhos"
+  },
+  {
+    "id": 5,
+    "tema": "Comida",
+    "palavra": "Pizza",
+    "dica": "Forno"
+  },
+  {
+    "id": 6,
+    "tema": "Comida",
+    "palavra": "Gelado",
+    "dica": "Cone"
+  },
+  {
+    "id": 7,
+    "tema": "Comida",
+    "palavra": "Café",
+    "dica": "Bica"
+  },
+  {
+    "id": 8,
+    "tema": "Comida",
+    "palavra": "Cozido à portuguesa",
+    "dica": "Enchidos"
+  },
+  {
+    "id": 9,
+    "tema": "Comida",
+    "palavra": "Pipocas",
+    "dica": "Cinema"
+  },
+  {
+    "id": 10,
+    "tema": "Comida",
+    "palavra": "Sardinha assada",
+    "dica": "Junho"
+  }
+]

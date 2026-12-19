@@ -1,0 +1,32 @@
+[
+  {
+    "id": 7,
+    "pergunta": "Qual é o ingrediente principal do tradicional guacamole mexicano?",
+    "resposta": "Abacate."
+  },
+  {
+    "id": 8,
+    "pergunta": "De que cidade portuguesa é originária a francesinha?",
+    "resposta": "Do Porto."
+  },
+  {
+    "id": 9,
+    "pergunta": "Que especiaria cara é obtida a partir dos estigmas de uma flor e dá cor amarela ao arroz?",
+    "resposta": "Açafrão."
+  },
+  {
+    "id": 10,
+    "pergunta": "Qual é o queijo tradicionalmente usado no tiramisù italiano?",
+    "resposta": "Mascarpone."
+  },
+  {
+    "id": 11,
+    "pergunta": "De que país é originário o prato 'Paella'?",
+    "resposta": "De Espanha (Valência)."
+  },
+  {
+    "id": 12,
+    "pergunta": "Qual é o fruto seco utilizado para fazer o verdadeiro pesto genovês?",
+    "resposta": "Pinhão."
+  }
+]

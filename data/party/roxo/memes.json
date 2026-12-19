@@ -1,0 +1,32 @@
+[
+  {
+    "id": 13,
+    "palavra": "Shrek",
+    "dica_categoria": "Personagem / Meme"
+  },
+  {
+    "id": 14,
+    "palavra": "Pepe the Frog",
+    "dica_categoria": "Meme"
+  },
+  {
+    "id": 15,
+    "palavra": "Doge (cão Shiba)",
+    "dica_categoria": "Meme"
+  },
+  {
+    "id": 16,
+    "palavra": "Rick Astley",
+    "dica_categoria": "Pessoa / Meme"
+  },
+  {
+    "id": 17,
+    "palavra": "GigaChad",
+    "dica_categoria": "Meme"
+  },
+  {
+    "id": 18,
+    "palavra": "Estagiário que apagou a base de dados",
+    "dica_categoria": "Personagem / Meme"
+  }
+]

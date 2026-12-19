@@ -1,0 +1,32 @@
+[
+  {
+    "id": 25,
+    "pergunta": "Qual é o planeta mais próximo do Sol?",
+    "resposta": "Mercúrio."
+  },
+  {
+    "id": 26,
+    "pergunta": "Que elemento químico tem o símbolo 'Au' na tabela periódica?",
+    "resposta": "Ouro."
+  },
+  {
+    "id": 27,
+    "pergunta": "Quantas teclas tem um piano padrão?",
+    "resposta": "88 teclas."
+  },
+  {
+    "id": 28,
+    "pergunta": "Que vitamina é produzida pelo corpo humano com a exposição à luz solar?",
+    "resposta": "Vitamina D."
+  },
+  {
+    "id": 29,
+    "pergunta": "Quantos ossos tem aproximadamente o corpo humano adulto?",
+    "resposta": "206 ossos."
+  },
+  {
+    "id": 30,
+    "pergunta": "Qual é o único mamífero capaz de voar verdadeiramente?",
+    "resposta": "O morcego."
+  }
+]

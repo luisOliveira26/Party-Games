@@ -1,0 +1,62 @@
+[
+  {
+    "id": 19,
+    "palavra": "Cinema",
+    "proibidas": [
+      "Filme",
+      "Pipocas",
+      "Ecrã",
+      "Bilhete"
+    ]
+  },
+  {
+    "id": 20,
+    "palavra": "Netflix",
+    "proibidas": [
+      "Séries",
+      "Filmes",
+      "Televisão",
+      "Ver"
+    ]
+  },
+  {
+    "id": 21,
+    "palavra": "Super-herói",
+    "proibidas": [
+      "Poderes",
+      "Capa",
+      "Salvar",
+      "Vilão"
+    ]
+  },
+  {
+    "id": 22,
+    "palavra": "Festival de Música",
+    "proibidas": [
+      "Concerto",
+      "Palco",
+      "Verão",
+      "Banda"
+    ]
+  },
+  {
+    "id": 23,
+    "palavra": "Videojogo",
+    "proibidas": [
+      "Consola",
+      "Comando",
+      "Jogar",
+      "Ecrã"
+    ]
+  },
+  {
+    "id": 24,
+    "palavra": "Karaoke",
+    "proibidas": [
+      "Cantar",
+      "Microfone",
+      "Música",
+      "Letra"
+    ]
+  }
+]

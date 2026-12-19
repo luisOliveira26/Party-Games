@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "esquerda": "Imperdoável",
+    "direita": "Perdoável"
+  },
+  {
+    "id": 2,
+    "esquerda": "Bandeira Vermelha",
+    "direita": "Bandeira Verde"
+  },
+  {
+    "id": 3,
+    "esquerda": "Quebra uma Amizade",
+    "direita": "Aproxima Ainda Mais"
+  },
+  {
+    "id": 4,
+    "esquerda": "Crime Social",
+    "direita": "Totalmente Normal"
+  },
+  {
+    "id": 5,
+    "esquerda": "Mentira Grave",
+    "direita": "Mentira Piedosa"
+  },
+  {
+    "id": 6,
+    "esquerda": "Motivo para Acabar Namoro",
+    "direita": "Pormenor Sem Importância"
+  },
+  {
+    "id": 7,
+    "esquerda": "Egoísta ao Extremo",
+    "direita": "Altruísta Exemplar"
+  },
+  {
+    "id": 8,
+    "esquerda": "Gesto Mesquinho",
+    "direita": "Gesto Generoso"
+  },
+  {
+    "id": 9,
+    "esquerda": "Nunca Mais Convidar",
+    "direita": "Convidado Obrigatório"
+  }
+]

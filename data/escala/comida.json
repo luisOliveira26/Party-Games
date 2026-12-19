@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "esquerda": "Comida Má",
+    "direita": "Comida Boa"
+  },
+  {
+    "id": 2,
+    "esquerda": "Só com Fome Extrema",
+    "direita": "Comia Todos os Dias"
+  },
+  {
+    "id": 3,
+    "esquerda": "Prato de Emergência",
+    "direita": "Refeição de Luxo"
+  },
+  {
+    "id": 4,
+    "esquerda": "Super Saudável",
+    "direita": "Pura Tentação Calórica"
+  },
+  {
+    "id": 5,
+    "esquerda": "Pequeno-almoço Leve",
+    "direita": "Jantar Pesado de Domingo"
+  },
+  {
+    "id": 6,
+    "esquerda": "Muito Fácil de Cozinhar",
+    "direita": "Só um Chef Consegue"
+  },
+  {
+    "id": 7,
+    "esquerda": "Sabe Melhor Frio",
+    "direita": "Tem de Ser a Ferver"
+  },
+  {
+    "id": 8,
+    "esquerda": "Comida Sem Graça",
+    "direita": "Explosão de Sabor"
+  },
+  {
+    "id": 9,
+    "esquerda": "Pior Coisa para Reaquecer",
+    "direita": "Fica Melhor no Dia Seguinte"
+  },
+  {
+    "id": 10,
+    "esquerda": "Combinação Duvidosa",
+    "direita": "Combinação Genial"
+  },
+  {
+    "id": 11,
+    "esquerda": "Sobremesa Enjoativa",
+    "direita": "Sobremesa Perfeita"
+  },
+  {
+    "id": 12,
+    "esquerda": "Melhor em Casa da Avó",
+    "direita": "Melhor num Restaurante"
+  }
+]
