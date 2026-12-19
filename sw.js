@@ -1,4 +1,4 @@
-const CACHE_NAME = 'party-hub-v11.0';
+const CACHE_NAME = 'party-hub-v11.1';
 
 const ASSETS_TO_CACHE = [
   './',

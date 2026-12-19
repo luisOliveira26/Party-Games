@@ -2730,6 +2730,8 @@ h1, h2, h3, h4, p {
   border-radius: 16px;
   display: grid;
   place-items: center;
+  font-size: 1.7rem;
+  line-height: 1;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.22);
   box-shadow:
