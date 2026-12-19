@@ -407,7 +407,7 @@
       const zoneLabel = (val, text, cls) => {
         if (val < 0.2 || val > 19.8) return '';
         const th = valueToTheta(val);
-        const rLbl = (rOut + rIn) / 2;
+        const rLbl = rIn + 15;
         const lx = cx + rLbl * Math.cos(th);
         const ly = cy - rLbl * Math.sin(th);
         return `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" class="dial-zone-label ${cls}">${text}</text>`;

@@ -367,6 +367,49 @@ h1, h2, h3, h4, p {
   flex-shrink: 0;
 }
 
+@media (max-width: 440px) {
+  .topbar {
+    padding-left: 10px;
+    padding-right: 10px;
+    gap: 6px;
+  }
+  .topbar-actions {
+    gap: 4px;
+  }
+  .btn-install span {
+    display: none;
+  }
+  .btn-install {
+    width: 34px;
+    min-height: 34px;
+    padding: 0;
+    border-radius: 10px;
+  }
+  .btn-icon-only {
+    width: 34px;
+    min-height: 34px;
+    border-radius: 10px;
+  }
+  .brand {
+    gap: 7px;
+  }
+  .brand-dots {
+    display: none;
+  }
+  #btn-go-hub span {
+    display: none;
+  }
+  #btn-go-hub {
+    width: 34px;
+    min-height: 34px;
+    padding: 0;
+    border-radius: 10px;
+  }
+  .topbar:has(#btn-go-hub:not(.hidden)) #btn-install-app {
+    display: none;
+  }
+}
+
 /* ==========================================================================
    Screens & Cards
    ========================================================================== */
@@ -606,6 +649,8 @@ h1, h2, h3, h4, p {
   font-size: 0.74rem;
   font-weight: 800;
   letter-spacing: 0.02em;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .badge-accent {
@@ -3770,6 +3815,8 @@ h1, h2, h3, h4, p {
   display: flex;
   align-items: baseline;
   justify-content: center;
+  flex-wrap: nowrap;
+  white-space: nowrap;
   gap: 4px;
   padding: 8px 10px;
   border-radius: 14px;
