@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "palavra": "Francesinha",
+    "proibidas": [
+      "Porto",
+      "Molho",
+      "Queijo",
+      "Bife"
+    ]
+  },
+  {
+    "id": 2,
+    "palavra": "Pastel de nata",
+    "proibidas": [
+      "Doce",
+      "Folhado",
+      "Canela",
+      "Belém"
+    ]
+  },
+  {
+    "id": 3,
+    "palavra": "Cozido à portuguesa",
+    "proibidas": [
+      "Carne",
+      "Couve",
+      "Enchidos",
+      "Prato"
+    ]
+  },
+  {
+    "id": 4,
+    "palavra": "Sardinha",
+    "proibidas": [
+      "Peixe",
+      "Assar",
+      "Santos",
+      "Verão"
+    ]
+  },
+  {
+    "id": 5,
+    "palavra": "Caldo verde",
+    "proibidas": [
+      "Sopa",
+      "Couve",
+      "Chouriço",
+      "Batata"
+    ]
+  },
+  {
+    "id": 6,
+    "palavra": "Pizza",
+    "proibidas": [
+      "Itália",
+      "Queijo",
+      "Tomate",
+      "Forno"
+    ]
+  },
+  {
+    "id": 7,
+    "palavra": "Hambúrguer",
+    "proibidas": [
+      "Pão",
+      "Carne",
+      "Fast-food",
+      "Ketchup"
+    ]
+  },
+  {
+    "id": 8,
+    "palavra": "Esparguete",
+    "proibidas": [
+      "Massa",
+      "Itália",
+      "Bolonhesa",
+      "Garfo"
+    ]
+  },
+  {
+    "id": 9,
+    "palavra": "Chocolate",
+    "proibidas": [
+      "Cacau",
+      "Doce",
+      "Tablete",
+      "Preto"
+    ]
+  },
+  {
+    "id": 10,
+    "palavra": "Batatas fritas",
+    "proibidas": [
+      "Óleo",
+      "Sal",
+      "Acompanhamento",
+      "Crocante"
+    ]
+  },
+  {
+    "id": 11,
+    "palavra": "Queijo",
+    "proibidas": [
+      "Leite",
+      "Vaca",
+      "Amarelo",
+      "Rato"
+    ]
+  },
+  {
+    "id": 12,
+    "palavra": "Pão",
+    "proibidas": [
+      "Padaria",
+      "Farinha",
+      "Trigo",
+      "Forno"
+    ]
+  },
+  {
+    "id": 13,
+    "palavra": "Vinho",
+    "proibidas": [
+      "Uva",
+      "Álcool",
+      "Tinto",
+      "Branco"
+    ]
+  },
+  {
+    "id": 14,
+    "palavra": "Cerveja",
+    "proibidas": [
+      "Lúpulo",
+      "Álcool",
+      "Espuma",
+      "Imperial"
+    ]
+  },
+  {
+    "id": 15,
+    "palavra": "Chá",
+    "proibidas": [
+      "Água",
+      "Quente",
+      "Ervas",
+      "Saqueta"
+    ]
+  },
+  {
+    "id": 16,
+    "palavra": "Banana",
+    "proibidas": [
+      "Amarela",
+      "Macaco",
+      "Fruta",
+      "Descascar"
+    ]
+  },
+  {
+    "id": 17,
+    "palavra": "Maçã",
+    "proibidas": [
+      "Fruta",
+      "Vermelha",
+      "Verde",
+      "Adão"
+    ]
+  },
+  {
+    "id": 18,
+    "palavra": "Laranja",
+    "proibidas": [
+      "Sumo",
+      "Vitamina C",
+      "Citrinos",
+      "Cor"
+    ]
+  },
+  {
+    "id": 19,
+    "palavra": "Limão",
+    "proibidas": [
+      "Ácido",
+      "Azedo",
+      "Amarelo",
+      "Espremer"
+    ]
+  },
+  {
+    "id": 20,
+    "palavra": "Melancia",
+    "proibidas": [
+      "Verão",
+      "Verde",
+      "Vermelha",
+      "Pevides"
+    ]
+  },
+  {
+    "id": 21,
+    "palavra": "Morango",
+    "proibidas": [
+      "Fruta",
+      "Vermelho",
+      "Verão",
+      "Doce"
+    ]
+  },
+  {
+    "id": 22,
+    "palavra": "Ananás",
+    "proibidas": [
+      "Tropical",
+      "Coroa",
+      "Amarelo",
+      "Fruta"
+    ]
+  },
+  {
+    "id": 23,
+    "palavra": "Cebola",
+    "proibidas": [
+      "Chorar",
+      "Refogado",
+      "Descascar",
+      "Camadas"
+    ]
+  },
+  {
+    "id": 24,
+    "palavra": "Alho",
+    "proibidas": [
+      "Dentes",
+      "Vampiro",
+      "Cheiro",
+      "Tempero"
+    ]
+  },
+  {
+    "id": 25,
+    "palavra": "Tomate",
+    "proibidas": [
+      "Vermelho",
+      "Salada",
+      "Molho",
+      "Ketchup"
+    ]
+  },
+  {
+    "id": 26,
+    "palavra": "Ovo",
+    "proibidas": [
+      "Galinha",
+      "Casca",
+      "Gema",
+      "Clara"
+    ]
+  },
+  {
+    "id": 27,
+    "palavra": "Leite",
+    "proibidas": [
+      "Vaca",
+      "Branco",
+      "Cálcio",
+      "Pequeno-almoço"
+    ]
+  },
+  {
+    "id": 28,
+    "palavra": "Manteiga",
+    "proibidas": [
+      "Pão",
+      "Barrar",
+      "Leite",
+      "Amarela"
+    ]
+  },
+  {
+    "id": 29,
+    "palavra": "Azeite",
+    "proibidas": [
+      "Azeitona",
+      "Óleo",
+      "Salada",
+      "Tempero"
+    ]
+  },
+  {
+    "id": 30,
+    "palavra": "Sal",
+    "proibidas": [
+      "Mar",
+      "Tempero",
+      "Branco",
+      "Salgado"
+    ]
+  },
+  {
+    "id": 31,
+    "palavra": "Açúcar",
+    "proibidas": [
+      "Doce",
+      "Branco",
+      "Café",
+      "Cana"
+    ]
+  },
+  {
+    "id": 32,
+    "palavra": "Pipocas",
+    "proibidas": [
+      "Cinema",
+      "Milho",
+      "Salgadas",
+      "Doces"
+    ]
+  },
+  {
+    "id": 33,
+    "palavra": "Cachorro-quente",
+    "proibidas": [
+      "Salsicha",
+      "Pão",
+      "Mostarda",
+      "Ketchup"
+    ]
+  },
+  {
+    "id": 34,
+    "palavra": "Taco",
+    "proibidas": [
+      "México",
+      "Tortilha",
+      "Picante",
+      "Recheio"
+    ]
+  },
+  {
+    "id": 35,
+    "palavra": "Kebab",
+    "proibidas": [
+      "Turquia",
+      "Carne",
+      "Pita",
+      "Rolo"
+    ]
+  },
+  {
+    "id": 36,
+    "palavra": "Ramen",
+    "proibidas": [
+      "Japão",
+      "Sopa",
+      "Massa",
+      "Pauzinhos"
+    ]
+  },
+  {
+    "id": 37,
+    "palavra": "Lasanha",
+    "proibidas": [
+      "Massa",
+      "Camadas",
+      "Forno",
+      "Itália"
+    ]
+  },
+  {
+    "id": 38,
+    "palavra": "Bolo-rei",
+    "proibidas": [
+      "Natal",
+      "Frutas",
+      "Fava",
+      "Brinde"
+    ]
+  },
+  {
+    "id": 39,
+    "palavra": "Rabanadas",
+    "proibidas": [
+      "Natal",
+      "Pão",
+      "Canela",
+      "Açúcar"
+    ]
+  },
+  {
+    "id": 40,
+    "palavra": "Ovos moles",
+    "proibidas": [
+      "Aveiro",
+      "Doce",
+      "Gema",
+      "Hóstia"
+    ]
+  },
+  {
+    "id": 41,
+    "palavra": "Bola de Berlim",
+    "proibidas": [
+      "Praia",
+      "Creme",
+      "Açúcar",
+      "Verão"
+    ]
+  },
+  {
+    "id": 42,
+    "palavra": "Croissant",
+    "proibidas": [
+      "França",
+      "Meia-lua",
+      "Folhado",
+      "Pequeno-almoço"
+    ]
+  },
+  {
+    "id": 43,
+    "palavra": "Panqueca",
+    "proibidas": [
+      "Pequeno-almoço",
+      "Xarope",
+      "Frigideira",
+      "Redonda"
+    ]
+  },
+  {
+    "id": 44,
+    "palavra": "Donut",
+    "proibidas": [
+      "Buraco",
+      "Doce",
+      "Polícia",
+      "Homer"
+    ]
+  },
+  {
+    "id": 45,
+    "palavra": "Algodão doce",
+    "proibidas": [
+      "Feira",
+      "Rosa",
+      "Pau",
+      "Açúcar"
+    ]
+  },
+  {
+    "id": 46,
+    "palavra": "Pastilha elástica",
+    "proibidas": [
+      "Mascar",
+      "Balão",
+      "Sabor",
+      "Dentes"
+    ]
+  },
+  {
+    "id": 47,
+    "palavra": "Ketchup",
+    "proibidas": [
+      "Tomate",
+      "Vermelho",
+      "Molho",
+      "Batatas"
+    ]
+  },
+  {
+    "id": 48,
+    "palavra": "Mel",
+    "proibidas": [
+      "Abelha",
+      "Doce",
+      "Colmeia",
+      "Amarelo"
+    ]
+  },
+  {
+    "id": 49,
+    "palavra": "Camarão",
+    "proibidas": [
+      "Marisco",
+      "Rosa",
+      "Descascar",
+      "Grelhar"
+    ]
+  },
+  {
+    "id": 50,
+    "palavra": "Polvo",
+    "proibidas": [
+      "Tentáculos",
+      "Mar",
+      "Lagareiro",
+      "Oito"
+    ]
+  }
+]

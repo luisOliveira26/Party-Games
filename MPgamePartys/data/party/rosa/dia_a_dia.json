@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "palavra": "Televisão",
+    "proibidas": [
+      "Ver",
+      "Comando",
+      "Ecrã",
+      "Canal"
+    ]
+  },
+  {
+    "id": 2,
+    "palavra": "Almofada",
+    "proibidas": [
+      "Dormir",
+      "Cama",
+      "Cabeça",
+      "Mole"
+    ]
+  },
+  {
+    "id": 3,
+    "palavra": "Escova de dentes",
+    "proibidas": [
+      "Pasta",
+      "Lavar",
+      "Boca",
+      "Manhã"
+    ]
+  },
+  {
+    "id": 4,
+    "palavra": "Chaves",
+    "proibidas": [
+      "Porta",
+      "Abrir",
+      "Fechar",
+      "Fechadura"
+    ]
+  },
+  {
+    "id": 5,
+    "palavra": "Guarda-chuva",
+    "proibidas": [
+      "Chuva",
+      "Molhar",
+      "Abrir",
+      "Água"
+    ]
+  },
+  {
+    "id": 6,
+    "palavra": "Carteira",
+    "proibidas": [
+      "Dinheiro",
+      "Cartões",
+      "Bolso",
+      "Moedas"
+    ]
+  },
+  {
+    "id": 7,
+    "palavra": "Óculos",
+    "proibidas": [
+      "Ver",
+      "Olhos",
+      "Lentes",
+      "Míope"
+    ]
+  },
+  {
+    "id": 8,
+    "palavra": "Elevador",
+    "proibidas": [
+      "Subir",
+      "Descer",
+      "Botão",
+      "Prédio"
+    ]
+  },
+  {
+    "id": 9,
+    "palavra": "Semáforo",
+    "proibidas": [
+      "Vermelho",
+      "Verde",
+      "Amarelo",
+      "Trânsito"
+    ]
+  },
+  {
+    "id": 10,
+    "palavra": "Passadeira",
+    "proibidas": [
+      "Atravessar",
+      "Rua",
+      "Carros",
+      "Riscas"
+    ]
+  },
+  {
+    "id": 11,
+    "palavra": "Autocarro",
+    "proibidas": [
+      "Paragem",
+      "Transporte",
+      "Motorista",
+      "Passageiros"
+    ]
+  },
+  {
+    "id": 12,
+    "palavra": "Bicicleta",
+    "proibidas": [
+      "Pedais",
+      "Rodas",
+      "Guiador",
+      "Capacete"
+    ]
+  },
+  {
+    "id": 13,
+    "palavra": "Sofá",
+    "proibidas": [
+      "Sala",
+      "Sentar",
+      "Confortável",
+      "Televisão"
+    ]
+  },
+  {
+    "id": 14,
+    "palavra": "Frigorífico",
+    "proibidas": [
+      "Frio",
+      "Cozinha",
+      "Comida",
+      "Guardar"
+    ]
+  },
+  {
+    "id": 15,
+    "palavra": "Micro-ondas",
+    "proibidas": [
+      "Aquecer",
+      "Cozinha",
+      "Rápido",
+      "Prato"
+    ]
+  },
+  {
+    "id": 16,
+    "palavra": "Máquina de lavar",
+    "proibidas": [
+      "Roupa",
+      "Detergente",
+      "Água",
+      "Limpar"
+    ]
+  },
+  {
+    "id": 17,
+    "palavra": "Aspirador",
+    "proibidas": [
+      "Chão",
+      "Pó",
+      "Limpar",
+      "Barulho"
+    ]
+  },
+  {
+    "id": 18,
+    "palavra": "Ferro de engomar",
+    "proibidas": [
+      "Roupa",
+      "Quente",
+      "Vincos",
+      "Tábua"
+    ]
+  },
+  {
+    "id": 19,
+    "palavra": "Tesoura",
+    "proibidas": [
+      "Cortar",
+      "Papel",
+      "Lâminas",
+      "Dedos"
+    ]
+  },
+  {
+    "id": 20,
+    "palavra": "Caneta",
+    "proibidas": [
+      "Escrever",
+      "Tinta",
+      "Papel",
+      "Esferográfica"
+    ]
+  },
+  {
+    "id": 21,
+    "palavra": "Caderno",
+    "proibidas": [
+      "Escrever",
+      "Folhas",
+      "Escola",
+      "Notas"
+    ]
+  },
+  {
+    "id": 22,
+    "palavra": "Mochila",
+    "proibidas": [
+      "Costas",
+      "Escola",
+      "Viagem",
+      "Guardar"
+    ]
+  },
+  {
+    "id": 23,
+    "palavra": "Computador",
+    "proibidas": [
+      "Teclado",
+      "Rato",
+      "Internet",
+      "Ecrã"
+    ]
+  },
+  {
+    "id": 24,
+    "palavra": "Carregador",
+    "proibidas": [
+      "Bateria",
+      "Telemóvel",
+      "Tomada",
+      "Fio"
+    ]
+  },
+  {
+    "id": 25,
+    "palavra": "Fones",
+    "proibidas": [
+      "Ouvir",
+      "Música",
+      "Ouvidos",
+      "Som"
+    ]
+  },
+  {
+    "id": 26,
+    "palavra": "Espelho",
+    "proibidas": [
+      "Reflexo",
+      "Ver",
+      "Vidro",
+      "Cara"
+    ]
+  },
+  {
+    "id": 27,
+    "palavra": "Chuveiro",
+    "proibidas": [
+      "Banho",
+      "Água",
+      "Quente",
+      "Sabonete"
+    ]
+  },
+  {
+    "id": 28,
+    "palavra": "Toalha",
+    "proibidas": [
+      "Secar",
+      "Banho",
+      "Praia",
+      "Água"
+    ]
+  },
+  {
+    "id": 29,
+    "palavra": "Sabonete",
+    "proibidas": [
+      "Lavar",
+      "Mãos",
+      "Espuma",
+      "Cheiro"
+    ]
+  },
+  {
+    "id": 30,
+    "palavra": "Perfume",
+    "proibidas": [
+      "Cheiro",
+      "Frasco",
+      "Borrifar",
+      "Aroma"
+    ]
+  },
+  {
+    "id": 31,
+    "palavra": "Despertador",
+    "proibidas": [
+      "Acordar",
+      "Manhã",
+      "Horas",
+      "Tocar"
+    ]
+  },
+  {
+    "id": 32,
+    "palavra": "Pijama",
+    "proibidas": [
+      "Dormir",
+      "Noite",
+      "Cama",
+      "Roupa"
+    ]
+  },
+  {
+    "id": 33,
+    "palavra": "Chinelos",
+    "proibidas": [
+      "Pés",
+      "Casa",
+      "Praia",
+      "Calçar"
+    ]
+  },
+  {
+    "id": 34,
+    "palavra": "Casaco",
+    "proibidas": [
+      "Frio",
+      "Inverno",
+      "Vestir",
+      "Mangas"
+    ]
+  },
+  {
+    "id": 35,
+    "palavra": "Luvas",
+    "proibidas": [
+      "Mãos",
+      "Frio",
+      "Inverno",
+      "Dedos"
+    ]
+  },
+  {
+    "id": 36,
+    "palavra": "Cachecol",
+    "proibidas": [
+      "Pescoço",
+      "Frio",
+      "Inverno",
+      "Lã"
+    ]
+  },
+  {
+    "id": 37,
+    "palavra": "Chapéu",
+    "proibidas": [
+      "Cabeça",
+      "Sol",
+      "Usar",
+      "Boné"
+    ]
+  },
+  {
+    "id": 38,
+    "palavra": "Cinto",
+    "proibidas": [
+      "Calças",
+      "Cintura",
+      "Fivela",
+      "Segurar"
+    ]
+  },
+  {
+    "id": 39,
+    "palavra": "Gravata",
+    "proibidas": [
+      "Pescoço",
+      "Fato",
+      "Nó",
+      "Camisa"
+    ]
+  },
+  {
+    "id": 40,
+    "palavra": "Sapatos",
+    "proibidas": [
+      "Pés",
+      "Calçar",
+      "Atacadores",
+      "Andar"
+    ]
+  },
+  {
+    "id": 41,
+    "palavra": "Farmácia",
+    "proibidas": [
+      "Remédios",
+      "Doente",
+      "Médico",
+      "Cruz"
+    ]
+  },
+  {
+    "id": 42,
+    "palavra": "Hospital",
+    "proibidas": [
+      "Médico",
+      "Doente",
+      "Enfermeira",
+      "Urgências"
+    ]
+  },
+  {
+    "id": 43,
+    "palavra": "Banco",
+    "proibidas": [
+      "Dinheiro",
+      "Conta",
+      "Cartão",
+      "Empréstimo"
+    ]
+  },
+  {
+    "id": 44,
+    "palavra": "Correios",
+    "proibidas": [
+      "Carta",
+      "Encomenda",
+      "Selo",
+      "Carteiro"
+    ]
+  },
+  {
+    "id": 45,
+    "palavra": "Escola",
+    "proibidas": [
+      "Alunos",
+      "Professor",
+      "Estudar",
+      "Aulas"
+    ]
+  },
+  {
+    "id": 46,
+    "palavra": "Escritório",
+    "proibidas": [
+      "Trabalho",
+      "Computador",
+      "Secretária",
+      "Chefe"
+    ]
+  },
+  {
+    "id": 47,
+    "palavra": "Ginásio",
+    "proibidas": [
+      "Treinar",
+      "Pesos",
+      "Suar",
+      "Exercício"
+    ]
+  },
+  {
+    "id": 48,
+    "palavra": "Cinema",
+    "proibidas": [
+      "Filme",
+      "Pipocas",
+      "Ecrã",
+      "Escuro"
+    ]
+  },
+  {
+    "id": 49,
+    "palavra": "Praia",
+    "proibidas": [
+      "Mar",
+      "Areia",
+      "Sol",
+      "Verão"
+    ]
+  },
+  {
+    "id": 50,
+    "palavra": "Lixo",
+    "proibidas": [
+      "Deitar",
+      "Caixote",
+      "Saco",
+      "Reciclar"
+    ]
+  }
+]

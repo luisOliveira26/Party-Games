@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "palavra": "Leonardo da Vinci",
+    "dica_categoria": "Artista / Inventor"
+  },
+  {
+    "id": 2,
+    "palavra": "Albert Einstein",
+    "dica_categoria": "Cientista"
+  },
+  {
+    "id": 3,
+    "palavra": "Cleópatra",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 4,
+    "palavra": "Júlio César",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 5,
+    "palavra": "Napoleão Bonaparte",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 6,
+    "palavra": "Vasco da Gama",
+    "dica_categoria": "Navegador"
+  },
+  {
+    "id": 7,
+    "palavra": "Luís de Camões",
+    "dica_categoria": "Escritor"
+  },
+  {
+    "id": 8,
+    "palavra": "Fernando Pessoa",
+    "dica_categoria": "Escritor"
+  },
+  {
+    "id": 9,
+    "palavra": "Amália Rodrigues",
+    "dica_categoria": "Artista"
+  },
+  {
+    "id": 10,
+    "palavra": "Cristiano Ronaldo",
+    "dica_categoria": "Desportista"
+  },
+  {
+    "id": 11,
+    "palavra": "William Shakespeare",
+    "dica_categoria": "Escritor"
+  },
+  {
+    "id": 12,
+    "palavra": "Isaac Newton",
+    "dica_categoria": "Cientista"
+  },
+  {
+    "id": 13,
+    "palavra": "Galileu Galilei",
+    "dica_categoria": "Cientista"
+  },
+  {
+    "id": 14,
+    "palavra": "Marie Curie",
+    "dica_categoria": "Cientista"
+  },
+  {
+    "id": 15,
+    "palavra": "Charles Darwin",
+    "dica_categoria": "Cientista"
+  },
+  {
+    "id": 16,
+    "palavra": "Nikola Tesla",
+    "dica_categoria": "Inventor"
+  },
+  {
+    "id": 17,
+    "palavra": "Thomas Edison",
+    "dica_categoria": "Inventor"
+  },
+  {
+    "id": 18,
+    "palavra": "Wolfgang Amadeus Mozart",
+    "dica_categoria": "Compositor"
+  },
+  {
+    "id": 19,
+    "palavra": "Ludwig van Beethoven",
+    "dica_categoria": "Compositor"
+  },
+  {
+    "id": 20,
+    "palavra": "Vincent van Gogh",
+    "dica_categoria": "Pintor"
+  },
+  {
+    "id": 21,
+    "palavra": "Pablo Picasso",
+    "dica_categoria": "Pintor"
+  },
+  {
+    "id": 22,
+    "palavra": "Frida Kahlo",
+    "dica_categoria": "Pintora"
+  },
+  {
+    "id": 23,
+    "palavra": "Elvis Presley",
+    "dica_categoria": "Músico"
+  },
+  {
+    "id": 24,
+    "palavra": "Michael Jackson",
+    "dica_categoria": "Músico"
+  },
+  {
+    "id": 25,
+    "palavra": "Freddie Mercury",
+    "dica_categoria": "Músico"
+  },
+  {
+    "id": 26,
+    "palavra": "Charlie Chaplin",
+    "dica_categoria": "Ator"
+  },
+  {
+    "id": 27,
+    "palavra": "Marilyn Monroe",
+    "dica_categoria": "Atriz"
+  },
+  {
+    "id": 28,
+    "palavra": "Mahatma Gandhi",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 29,
+    "palavra": "Nelson Mandela",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 30,
+    "palavra": "Martin Luther King Jr.",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 31,
+    "palavra": "Abraham Lincoln",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 32,
+    "palavra": "Cristóvão Colombo",
+    "dica_categoria": "Navegador"
+  },
+  {
+    "id": 33,
+    "palavra": "Joana d'Arc",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 34,
+    "palavra": "Alexandre, o Grande",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 35,
+    "palavra": "Zeus",
+    "dica_categoria": "Mitologia"
+  },
+  {
+    "id": 36,
+    "palavra": "Posídon",
+    "dica_categoria": "Mitologia"
+  },
+  {
+    "id": 37,
+    "palavra": "Afrodite",
+    "dica_categoria": "Mitologia"
+  },
+  {
+    "id": 38,
+    "palavra": "Atena",
+    "dica_categoria": "Mitologia"
+  },
+  {
+    "id": 39,
+    "palavra": "Thor",
+    "dica_categoria": "Mitologia / Herói"
+  },
+  {
+    "id": 40,
+    "palavra": "Hércules",
+    "dica_categoria": "Mitologia"
+  },
+  {
+    "id": 41,
+    "palavra": "Sherlock Holmes",
+    "dica_categoria": "Personagem Fictícia"
+  },
+  {
+    "id": 42,
+    "palavra": "Harry Potter",
+    "dica_categoria": "Personagem Fictícia"
+  },
+  {
+    "id": 43,
+    "palavra": "Darth Vader",
+    "dica_categoria": "Personagem Fictícia"
+  },
+  {
+    "id": 44,
+    "palavra": "Indiana Jones",
+    "dica_categoria": "Personagem Fictícia"
+  },
+  {
+    "id": 45,
+    "palavra": "James Bond",
+    "dica_categoria": "Personagem Fictícia"
+  },
+  {
+    "id": 46,
+    "palavra": "Conde Drácula",
+    "dica_categoria": "Personagem Fictícia"
+  },
+  {
+    "id": 47,
+    "palavra": "Robin dos Bosques",
+    "dica_categoria": "Personagem Fictícia"
+  },
+  {
+    "id": 48,
+    "palavra": "Dom Quixote",
+    "dica_categoria": "Personagem Fictícia"
+  },
+  {
+    "id": 49,
+    "palavra": "Homem-Aranha",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 50,
+    "palavra": "Batman",
+    "dica_categoria": "Super-herói"
+  }
+]

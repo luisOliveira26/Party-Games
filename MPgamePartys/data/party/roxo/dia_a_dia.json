@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "palavra": "Televisão",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 2,
+    "palavra": "Frigorífico",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 3,
+    "palavra": "Ferro de engomar",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 4,
+    "palavra": "Máquina de lavar roupa",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 5,
+    "palavra": "Chaleira elétrica",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 6,
+    "palavra": "Torradeira",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 7,
+    "palavra": "Guarda-chuva",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 8,
+    "palavra": "Tesoura",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 9,
+    "palavra": "Secador de cabelo",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 10,
+    "palavra": "Despertador",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 11,
+    "palavra": "Espelho",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 12,
+    "palavra": "Lanterna",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 13,
+    "palavra": "Cadeado",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 14,
+    "palavra": "Chave inglesa",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 15,
+    "palavra": "Martelo",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 16,
+    "palavra": "Bússola",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 17,
+    "palavra": "Termómetro",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 18,
+    "palavra": "Fones de ouvido",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 19,
+    "palavra": "Carregador de telemóvel",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 20,
+    "palavra": "Comando da televisão",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 21,
+    "palavra": "Rato de computador",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 22,
+    "palavra": "Óculos de sol",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 23,
+    "palavra": "Relógio de parede",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 24,
+    "palavra": "Almofada",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 25,
+    "palavra": "Mala de viagem",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 26,
+    "palavra": "Regador",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 27,
+    "palavra": "Vassoura",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 28,
+    "palavra": "Balde",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 29,
+    "palavra": "Escadote",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 30,
+    "palavra": "Cesto da roupa",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 31,
+    "palavra": "Máquina de café",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 32,
+    "palavra": "Liquidificadora",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 33,
+    "palavra": "Tábua de engomar",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 34,
+    "palavra": "Extensão elétrica",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 35,
+    "palavra": "Powerbank",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 36,
+    "palavra": "Pente",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 37,
+    "palavra": "Pasta de dentes",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 38,
+    "palavra": "Cortina de banho",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 39,
+    "palavra": "Cinto",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 40,
+    "palavra": "Carteira",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 41,
+    "palavra": "Supermercado",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 42,
+    "palavra": "Farmácia",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 43,
+    "palavra": "Estação de comboios",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 44,
+    "palavra": "Aeroporto",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 45,
+    "palavra": "Padaria",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 46,
+    "palavra": "Lavandaria",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 47,
+    "palavra": "Ginásio",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 48,
+    "palavra": "Biblioteca",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 49,
+    "palavra": "Banco",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 50,
+    "palavra": "Estacionamento",
+    "dica_categoria": "Lugar"
+  }
+]

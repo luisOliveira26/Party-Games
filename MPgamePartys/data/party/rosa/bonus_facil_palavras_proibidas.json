@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "palavra": "Sol",
+    "proibidas": [
+      "Quente",
+      "Dia",
+      "Amarelo",
+      "Céu"
+    ]
+  },
+  {
+    "id": 2,
+    "palavra": "Lua",
+    "proibidas": [
+      "Noite",
+      "Céu",
+      "Branca",
+      "Estrelas"
+    ]
+  },
+  {
+    "id": 3,
+    "palavra": "Água",
+    "proibidas": [
+      "Beber",
+      "Sede",
+      "Líquido",
+      "Mar"
+    ]
+  },
+  {
+    "id": 4,
+    "palavra": "Fogo",
+    "proibidas": [
+      "Quente",
+      "Queimar",
+      "Chama",
+      "Fumo"
+    ]
+  },
+  {
+    "id": 5,
+    "palavra": "Chuva",
+    "proibidas": [
+      "Água",
+      "Nuvem",
+      "Molhar",
+      "Guarda-chuva"
+    ]
+  },
+  {
+    "id": 6,
+    "palavra": "Neve",
+    "proibidas": [
+      "Branca",
+      "Frio",
+      "Inverno",
+      "Gelo"
+    ]
+  },
+  {
+    "id": 7,
+    "palavra": "Árvore",
+    "proibidas": [
+      "Folhas",
+      "Tronco",
+      "Floresta",
+      "Verde"
+    ]
+  },
+  {
+    "id": 8,
+    "palavra": "Flor",
+    "proibidas": [
+      "Cheiro",
+      "Jardim",
+      "Pétalas",
+      "Planta"
+    ]
+  },
+  {
+    "id": 9,
+    "palavra": "Casa",
+    "proibidas": [
+      "Morar",
+      "Porta",
+      "Telhado",
+      "Quarto"
+    ]
+  },
+  {
+    "id": 10,
+    "palavra": "Carro",
+    "proibidas": [
+      "Rodas",
+      "Conduzir",
+      "Estrada",
+      "Volante"
+    ]
+  },
+  {
+    "id": 11,
+    "palavra": "Avião",
+    "proibidas": [
+      "Voar",
+      "Céu",
+      "Asas",
+      "Aeroporto"
+    ]
+  },
+  {
+    "id": 12,
+    "palavra": "Barco",
+    "proibidas": [
+      "Mar",
+      "Água",
+      "Navegar",
+      "Vela"
+    ]
+  },
+  {
+    "id": 13,
+    "palavra": "Bola",
+    "proibidas": [
+      "Redonda",
+      "Futebol",
+      "Chutar",
+      "Jogo"
+    ]
+  },
+  {
+    "id": 14,
+    "palavra": "Livro",
+    "proibidas": [
+      "Ler",
+      "Páginas",
+      "História",
+      "Papel"
+    ]
+  },
+  {
+    "id": 15,
+    "palavra": "Lápis",
+    "proibidas": [
+      "Escrever",
+      "Desenhar",
+      "Madeira",
+      "Borracha"
+    ]
+  },
+  {
+    "id": 16,
+    "palavra": "Cama",
+    "proibidas": [
+      "Dormir",
+      "Almofada",
+      "Noite",
+      "Colchão"
+    ]
+  },
+  {
+    "id": 17,
+    "palavra": "Cadeira",
+    "proibidas": [
+      "Sentar",
+      "Mesa",
+      "Pernas",
+      "Madeira"
+    ]
+  },
+  {
+    "id": 18,
+    "palavra": "Mesa",
+    "proibidas": [
+      "Comer",
+      "Cadeira",
+      "Prato",
+      "Sala"
+    ]
+  },
+  {
+    "id": 19,
+    "palavra": "Porta",
+    "proibidas": [
+      "Abrir",
+      "Fechar",
+      "Chave",
+      "Entrar"
+    ]
+  },
+  {
+    "id": 20,
+    "palavra": "Janela",
+    "proibidas": [
+      "Vidro",
+      "Abrir",
+      "Olhar",
+      "Cortina"
+    ]
+  },
+  {
+    "id": 21,
+    "palavra": "Sapato",
+    "proibidas": [
+      "Pé",
+      "Calçar",
+      "Andar",
+      "Meia"
+    ]
+  },
+  {
+    "id": 22,
+    "palavra": "Camisa",
+    "proibidas": [
+      "Vestir",
+      "Botões",
+      "Manga",
+      "Roupa"
+    ]
+  },
+  {
+    "id": 23,
+    "palavra": "Pão",
+    "proibidas": [
+      "Padaria",
+      "Comer",
+      "Farinha",
+      "Manteiga"
+    ]
+  },
+  {
+    "id": 24,
+    "palavra": "Leite",
+    "proibidas": [
+      "Branco",
+      "Vaca",
+      "Beber",
+      "Pequeno-almoço"
+    ]
+  },
+  {
+    "id": 25,
+    "palavra": "Queijo",
+    "proibidas": [
+      "Rato",
+      "Leite",
+      "Amarelo",
+      "Pão"
+    ]
+  },
+  {
+    "id": 26,
+    "palavra": "Maçã",
+    "proibidas": [
+      "Fruta",
+      "Vermelha",
+      "Comer",
+      "Verde"
+    ]
+  },
+  {
+    "id": 27,
+    "palavra": "Banana",
+    "proibidas": [
+      "Amarela",
+      "Fruta",
+      "Macaco",
+      "Casca"
+    ]
+  },
+  {
+    "id": 28,
+    "palavra": "Bolo",
+    "proibidas": [
+      "Aniversário",
+      "Doce",
+      "Velas",
+      "Fatia"
+    ]
+  },
+  {
+    "id": 29,
+    "palavra": "Gelado",
+    "proibidas": [
+      "Frio",
+      "Verão",
+      "Doce",
+      "Cone"
+    ]
+  },
+  {
+    "id": 30,
+    "palavra": "Cão",
+    "proibidas": [
+      "Ladrar",
+      "Animal",
+      "Osso",
+      "Gato"
+    ]
+  },
+  {
+    "id": 31,
+    "palavra": "Gato",
+    "proibidas": [
+      "Miar",
+      "Cão",
+      "Rato",
+      "Bigodes"
+    ]
+  },
+  {
+    "id": 32,
+    "palavra": "Peixe",
+    "proibidas": [
+      "Nadar",
+      "Água",
+      "Mar",
+      "Aquário"
+    ]
+  },
+  {
+    "id": 33,
+    "palavra": "Pássaro",
+    "proibidas": [
+      "Voar",
+      "Asas",
+      "Penas",
+      "Bico"
+    ]
+  },
+  {
+    "id": 34,
+    "palavra": "Bebé",
+    "proibidas": [
+      "Pequeno",
+      "Chorar",
+      "Fralda",
+      "Colo"
+    ]
+  },
+  {
+    "id": 35,
+    "palavra": "Escola",
+    "proibidas": [
+      "Estudar",
+      "Professor",
+      "Alunos",
+      "Aulas"
+    ]
+  },
+  {
+    "id": 36,
+    "palavra": "Praia",
+    "proibidas": [
+      "Mar",
+      "Areia",
+      "Sol",
+      "Verão"
+    ]
+  },
+  {
+    "id": 37,
+    "palavra": "Cinema",
+    "proibidas": [
+      "Filme",
+      "Pipocas",
+      "Ecrã",
+      "Cadeira"
+    ]
+  },
+  {
+    "id": 38,
+    "palavra": "Música",
+    "proibidas": [
+      "Ouvir",
+      "Cantar",
+      "Som",
+      "Dançar"
+    ]
+  },
+  {
+    "id": 39,
+    "palavra": "Festa",
+    "proibidas": [
+      "Música",
+      "Aniversário",
+      "Amigos",
+      "Dançar"
+    ]
+  },
+  {
+    "id": 40,
+    "palavra": "Presente",
+    "proibidas": [
+      "Aniversário",
+      "Natal",
+      "Caixa",
+      "Dar"
+    ]
+  },
+  {
+    "id": 41,
+    "palavra": "Dinheiro",
+    "proibidas": [
+      "Comprar",
+      "Euro",
+      "Pagar",
+      "Carteira"
+    ]
+  },
+  {
+    "id": 42,
+    "palavra": "Telefone",
+    "proibidas": [
+      "Ligar",
+      "Falar",
+      "Chamada",
+      "Número"
+    ]
+  },
+  {
+    "id": 43,
+    "palavra": "Relógio",
+    "proibidas": [
+      "Horas",
+      "Tempo",
+      "Pulso",
+      "Minutos"
+    ]
+  },
+  {
+    "id": 44,
+    "palavra": "Chave",
+    "proibidas": [
+      "Abrir",
+      "Porta",
+      "Fechadura",
+      "Casa"
+    ]
+  },
+  {
+    "id": 45,
+    "palavra": "Sabonete",
+    "proibidas": [
+      "Lavar",
+      "Mãos",
+      "Banho",
+      "Espuma"
+    ]
+  },
+  {
+    "id": 46,
+    "palavra": "Toalha",
+    "proibidas": [
+      "Secar",
+      "Banho",
+      "Praia",
+      "Molhado"
+    ]
+  },
+  {
+    "id": 47,
+    "palavra": "Vassoura",
+    "proibidas": [
+      "Varrer",
+      "Chão",
+      "Limpar",
+      "Pó"
+    ]
+  },
+  {
+    "id": 48,
+    "palavra": "Escada",
+    "proibidas": [
+      "Subir",
+      "Descer",
+      "Degraus",
+      "Alto"
+    ]
+  },
+  {
+    "id": 49,
+    "palavra": "Espelho",
+    "proibidas": [
+      "Reflexo",
+      "Vidro",
+      "Ver",
+      "Cara"
+    ]
+  },
+  {
+    "id": 50,
+    "palavra": "Estrela",
+    "proibidas": [
+      "Céu",
+      "Noite",
+      "Brilhar",
+      "Espaço"
+    ]
+  }
+]

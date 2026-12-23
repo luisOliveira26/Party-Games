@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Quantos dias tem uma semana?",
+    "resposta": "7 dias."
+  },
+  {
+    "id": 2,
+    "pergunta": "Qual é a cor do céu num dia limpo e ensolarado?",
+    "resposta": "Azul."
+  },
+  {
+    "id": 3,
+    "pergunta": "Quantas estações tem o ano?",
+    "resposta": "4 estações."
+  },
+  {
+    "id": 4,
+    "pergunta": "Qual é a capital de Portugal?",
+    "resposta": "Lisboa."
+  },
+  {
+    "id": 5,
+    "pergunta": "Quantos meses tem um ano?",
+    "resposta": "12 meses."
+  },
+  {
+    "id": 6,
+    "pergunta": "Qual é o mês do Natal?",
+    "resposta": "Dezembro."
+  },
+  {
+    "id": 7,
+    "pergunta": "Que animal faz 'miau'?",
+    "resposta": "Gato."
+  },
+  {
+    "id": 8,
+    "pergunta": "Que animal faz 'au au'?",
+    "resposta": "Cão."
+  },
+  {
+    "id": 9,
+    "pergunta": "Qual é o maior planeta do Sistema Solar?",
+    "resposta": "Júpiter."
+  },
+  {
+    "id": 10,
+    "pergunta": "Quantos lados tem um triângulo?",
+    "resposta": "3 lados."
+  },
+  {
+    "id": 11,
+    "pergunta": "Quantos lados tem um quadrado?",
+    "resposta": "4 lados."
+  },
+  {
+    "id": 12,
+    "pergunta": "Qual é a cor de um limão maduro?",
+    "resposta": "Amarelo."
+  },
+  {
+    "id": 13,
+    "pergunta": "De que fruta é feito o sumo de laranja?",
+    "resposta": "Laranja."
+  },
+  {
+    "id": 14,
+    "pergunta": "Quantos dedos temos normalmente numa mão?",
+    "resposta": "5 dedos."
+  },
+  {
+    "id": 15,
+    "pergunta": "Quantos minutos tem uma hora?",
+    "resposta": "60 minutos."
+  },
+  {
+    "id": 16,
+    "pergunta": "Qual é o nome do nosso planeta?",
+    "resposta": "Terra."
+  },
+  {
+    "id": 17,
+    "pergunta": "O que nos ilumina durante o dia?",
+    "resposta": "O Sol."
+  },
+  {
+    "id": 18,
+    "pergunta": "O que costuma aparecer no céu à noite junto com as estrelas?",
+    "resposta": "A Lua."
+  },
+  {
+    "id": 19,
+    "pergunta": "Qual é a capital de Espanha?",
+    "resposta": "Madrid."
+  },
+  {
+    "id": 20,
+    "pergunta": "Qual é a capital de França?",
+    "resposta": "Paris."
+  },
+  {
+    "id": 21,
+    "pergunta": "Quantas patas tem um cão?",
+    "resposta": "4 patas."
+  },
+  {
+    "id": 22,
+    "pergunta": "Qual é a estação do ano mais quente?",
+    "resposta": "Verão."
+  },
+  {
+    "id": 23,
+    "pergunta": "Qual é a estação do ano mais fria?",
+    "resposta": "Inverno."
+  },
+  {
+    "id": 24,
+    "pergunta": "De que cor é o leite?",
+    "resposta": "Branco."
+  },
+  {
+    "id": 25,
+    "pergunta": "Que animal produz o mel?",
+    "resposta": "Abelha."
+  },
+  {
+    "id": 26,
+    "pergunta": "Que animal é conhecido por ter o pescoço muito comprido?",
+    "resposta": "Girafa."
+  },
+  {
+    "id": 27,
+    "pergunta": "Quantos anos tem uma década?",
+    "resposta": "10 anos."
+  },
+  {
+    "id": 28,
+    "pergunta": "Qual é a moeda usada em Portugal?",
+    "resposta": "Euro."
+  },
+  {
+    "id": 29,
+    "pergunta": "Que cor se obtém misturando azul e amarelo?",
+    "resposta": "Verde."
+  },
+  {
+    "id": 30,
+    "pergunta": "Qual é o oposto de 'grande'?",
+    "resposta": "Pequeno."
+  },
+  {
+    "id": 31,
+    "pergunta": "Qual é o oposto de 'quente'?",
+    "resposta": "Frio."
+  },
+  {
+    "id": 32,
+    "pergunta": "Que objeto usamos para cortar papel?",
+    "resposta": "Tesoura."
+  },
+  {
+    "id": 33,
+    "pergunta": "Que objeto usamos na cabeça quando chove?",
+    "resposta": "Guarda-chuva."
+  },
+  {
+    "id": 34,
+    "pergunta": "Em que parte do corpo usamos sapatos?",
+    "resposta": "Nos pés."
+  },
+  {
+    "id": 35,
+    "pergunta": "Quantos jogadores entram em campo por cada equipa no futebol?",
+    "resposta": "11 jogadores."
+  },
+  {
+    "id": 36,
+    "pergunta": "Que instrumento usamos para ver as horas no pulso?",
+    "resposta": "Relógio."
+  },
+  {
+    "id": 37,
+    "pergunta": "Como se chama o primeiro mês do ano?",
+    "resposta": "Janeiro."
+  },
+  {
+    "id": 38,
+    "pergunta": "Que animal tem tromba e orelhas grandes?",
+    "resposta": "Elefante."
+  },
+  {
+    "id": 39,
+    "pergunta": "Que líquido bebemos quando temos sede?",
+    "resposta": "Água."
+  },
+  {
+    "id": 40,
+    "pergunta": "Em que dia da semana costumam descansar muitas pessoas (fim de semana)?",
+    "resposta": "Sábado e domingo."
+  },
+  {
+    "id": 41,
+    "pergunta": "Qual é o resultado de 5 + 5?",
+    "resposta": "10."
+  },
+  {
+    "id": 42,
+    "pergunta": "Qual é o resultado de 10 - 3?",
+    "resposta": "7."
+  },
+  {
+    "id": 43,
+    "pergunta": "Que órgão do corpo usamos para ouvir?",
+    "resposta": "Ouvidos (orelhas)."
+  },
+  {
+    "id": 44,
+    "pergunta": "Que órgão do corpo usamos para ver?",
+    "resposta": "Olhos."
+  },
+  {
+    "id": 45,
+    "pergunta": "Que transporte anda sobre carris?",
+    "resposta": "Comboio (ou elétrico/metro)."
+  },
+  {
+    "id": 46,
+    "pergunta": "Que transporte voa no céu com asas?",
+    "resposta": "Avião."
+  },
+  {
+    "id": 47,
+    "pergunta": "De que cor é a neve?",
+    "resposta": "Branca."
+  },
+  {
+    "id": 48,
+    "pergunta": "Que inseto tem asas coloridas e nasce de uma lagarta?",
+    "resposta": "Borboleta."
+  },
+  {
+    "id": 49,
+    "pergunta": "Qual é a cidade portuguesa conhecida pelo Vinho do Porto?",
+    "resposta": "Porto."
+  },
+  {
+    "id": 50,
+    "pergunta": "Qual é o nome do pai do Natal que entrega presentes?",
+    "resposta": "Pai Natal."
+  }
+]

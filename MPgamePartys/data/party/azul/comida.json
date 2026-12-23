@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Qual é o principal ingrediente do hummus?",
+    "resposta": "Grão-de-bico."
+  },
+  {
+    "id": 2,
+    "pergunta": "De que país é originário o sushi?",
+    "resposta": "Japão."
+  },
+  {
+    "id": 3,
+    "pergunta": "Qual é o ingrediente base da cerveja além de água, levedura e lúpulo?",
+    "resposta": "Malte (ou cevada)."
+  },
+  {
+    "id": 4,
+    "pergunta": "Que fruta é usada para fazer o vinho do Porto?",
+    "resposta": "Uva."
+  },
+  {
+    "id": 5,
+    "pergunta": "Qual é o queijo tradicional usado na pizza Margherita?",
+    "resposta": "Mozzarella."
+  },
+  {
+    "id": 6,
+    "pergunta": "De que cidade portuguesa são originários os pastéis de Belém?",
+    "resposta": "Lisboa (freguesia de Belém)."
+  },
+  {
+    "id": 7,
+    "pergunta": "Qual é o nome do pão típico da Índia cozido em forno tandoor?",
+    "resposta": "Naan."
+  },
+  {
+    "id": 8,
+    "pergunta": "De que animal provém o caviar verdadeiro?",
+    "resposta": "Esturjão."
+  },
+  {
+    "id": 9,
+    "pergunta": "Qual é o principal ingrediente do pesto genovês além de pinhões, alho, azeite e queijo?",
+    "resposta": "Manjericão."
+  },
+  {
+    "id": 10,
+    "pergunta": "Em que país foi inventada a batata frita ao estilo 'French fries'?",
+    "resposta": "Bélgica."
+  },
+  {
+    "id": 11,
+    "pergunta": "Qual é o ingrediente principal do tradicional risotto italiano?",
+    "resposta": "Arroz (arbóreo ou carnaroli)."
+  },
+  {
+    "id": 12,
+    "pergunta": "Que doce português tem origem em Aveiro e é feito com gemas de ovos e açúcar em hóstia?",
+    "resposta": "Ovos moles."
+  },
+  {
+    "id": 13,
+    "pergunta": "Qual é o fruto seco usado para fazer o marzipã (massapão)?",
+    "resposta": "Amêndoa."
+  },
+  {
+    "id": 14,
+    "pergunta": "Qual é o prato típico de inverno em Portugal que leva couve galega, batata, chouriço e azeite?",
+    "resposta": "Caldo verde."
+  },
+  {
+    "id": 15,
+    "pergunta": "De que planta é extraída a baunilha?",
+    "resposta": "Orquídea."
+  },
+  {
+    "id": 16,
+    "pergunta": "Qual é a base da bebida alcoólica Tequila?",
+    "resposta": "Agave."
+  },
+  {
+    "id": 17,
+    "pergunta": "Qual é o ingrediente que dá cor vermelha ao chorizo e à paprika?",
+    "resposta": "Pimentão (ou pimento seco)."
+  },
+  {
+    "id": 18,
+    "pergunta": "De que país é originário o croissant?",
+    "resposta": "Áustria (Viena)."
+  },
+  {
+    "id": 19,
+    "pergunta": "Que tipo de massa tem o nome que significa 'pequenos vermes' em italiano?",
+    "resposta": "Vermicelli."
+  },
+  {
+    "id": 20,
+    "pergunta": "Qual é o queijo português famoso produzido na Serra da Estrela?",
+    "resposta": "Queijo da Serra (ou Queijo Serra da Estrela)."
+  },
+  {
+    "id": 21,
+    "pergunta": "Que fruta é conhecida como a 'rainha das frutas' no Sudeste Asiático pelo seu cheiro forte?",
+    "resposta": "Durião."
+  },
+  {
+    "id": 22,
+    "pergunta": "Qual é o principal ingrediente do falafel?",
+    "resposta": "Grão-de-bico (ou fava)."
+  },
+  {
+    "id": 23,
+    "pergunta": "Que bebida quente japonesa é feita a partir de pó de chá verde moído?",
+    "resposta": "Matcha."
+  },
+  {
+    "id": 24,
+    "pergunta": "De que país é originário o prato 'Moussaka'?",
+    "resposta": "Grécia."
+  },
+  {
+    "id": 25,
+    "pergunta": "Qual é a carne usada no tradicional 'Cozido à Portuguesa' além de vaca e frango?",
+    "resposta": "Porco."
+  },
+  {
+    "id": 26,
+    "pergunta": "Qual é o ingrediente base da polenta italiana?",
+    "resposta": "Farinha de milho."
+  },
+  {
+    "id": 27,
+    "pergunta": "Que especiaria é obtida a partir da casca seca de uma árvore?",
+    "resposta": "Canela."
+  },
+  {
+    "id": 28,
+    "pergunta": "Qual é o nome da sopa fria espanhola feita com tomate, pepino e pimento?",
+    "resposta": "Gaspacho."
+  },
+  {
+    "id": 29,
+    "pergunta": "Que doce tradicional português de Natal leva pão, leite, ovos e canela?",
+    "resposta": "Rabanadas (ou fatias douradas)."
+  },
+  {
+    "id": 30,
+    "pergunta": "Qual é o queijo francês famoso pelo seu cheiro forte e veios azuis?",
+    "resposta": "Roquefort."
+  },
+  {
+    "id": 31,
+    "pergunta": "De que país é originário o 'Kimchi', um acompanhamento de vegetais fermentados?",
+    "resposta": "Coreia (Coreia do Sul)."
+  },
+  {
+    "id": 32,
+    "pergunta": "Qual é o ingrediente principal do tradicional 'Miso' japonês?",
+    "resposta": "Soja (fermentada)."
+  },
+  {
+    "id": 33,
+    "pergunta": "Que fruta tropical é usada para fazer o 'Açaí na tigela'?",
+    "resposta": "Açaí."
+  },
+  {
+    "id": 34,
+    "pergunta": "Qual é a cidade italiana famosa pelo seu presunto curado (Prosciutto)?",
+    "resposta": "Parma."
+  },
+  {
+    "id": 35,
+    "pergunta": "Que doce típico português leva amêndoa, ovos e doce de gila?",
+    "resposta": "Dom Rodrigo (ou morgado)."
+  },
+  {
+    "id": 36,
+    "pergunta": "Qual é o nome do queijo holandês famoso pela sua casca vermelha de parafina?",
+    "resposta": "Edam."
+  },
+  {
+    "id": 37,
+    "pergunta": "De que país é originária a sobremesa 'Pavlova'?",
+    "resposta": "Nova Zelândia ou Austrália."
+  },
+  {
+    "id": 38,
+    "pergunta": "Qual é o principal ingrediente da bebida 'Sake' japonesa?",
+    "resposta": "Arroz."
+  },
+  {
+    "id": 39,
+    "pergunta": "Que especiaria dá o sabor característico ao caril?",
+    "resposta": "Açafrão-da-índia (ou curcuma)."
+  },
+  {
+    "id": 40,
+    "pergunta": "Qual é o nome do prato mexicano feito com tortilhas dobradas e recheadas?",
+    "resposta": "Taco (ou quesadilla)."
+  },
+  {
+    "id": 41,
+    "pergunta": "Qual é o ingrediente que faz o pão crescer na fermentação tradicional?",
+    "resposta": "Levedura (ou fermento)."
+  },
+  {
+    "id": 42,
+    "pergunta": "De que país é originário o prato 'Pad Thai'?",
+    "resposta": "Tailândia."
+  },
+  {
+    "id": 43,
+    "pergunta": "Qual é o fruto usado para fazer o chocolate?",
+    "resposta": "Cacau."
+  },
+  {
+    "id": 44,
+    "pergunta": "Que prato típico do Alentejo leva pão, alho, coentros, azeite e ovo escalfado?",
+    "resposta": "Açorda alentejana."
+  },
+  {
+    "id": 45,
+    "pergunta": "Qual é o nome da bebida fermentada feita a partir de leite no Cáucaso?",
+    "resposta": "Kefir."
+  },
+  {
+    "id": 46,
+    "pergunta": "De que país é originária a sopa 'Pho'?",
+    "resposta": "Vietname."
+  },
+  {
+    "id": 47,
+    "pergunta": "Qual é o nome do molho japonês feito de soja fermentada?",
+    "resposta": "Molho de soja (ou shoyu)."
+  },
+  {
+    "id": 48,
+    "pergunta": "Que fruta é seca para fazer as passas?",
+    "resposta": "Uva."
+  },
+  {
+    "id": 49,
+    "pergunta": "Qual é o nome da massa folhada em forma de meia-lua típica de França?",
+    "resposta": "Croissant."
+  },
+  {
+    "id": 50,
+    "pergunta": "Que prato típico português de verão é servido sobretudo nos Santos Populares?",
+    "resposta": "Sardinhas assadas."
+  }
+]

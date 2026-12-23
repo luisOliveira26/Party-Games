@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "palavra": "Pastel de Belém",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 2,
+    "palavra": "Bacalhau à Brás",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 3,
+    "palavra": "Caldo verde",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 4,
+    "palavra": "Sardinhas assadas",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 5,
+    "palavra": "Ovos moles de Aveiro",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 6,
+    "palavra": "Bola de Berlim",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 7,
+    "palavra": "Pão de Ló",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 8,
+    "palavra": "Arroz doce",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 9,
+    "palavra": "Rabanadas",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 10,
+    "palavra": "Leite creme",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 11,
+    "palavra": "Alheira de Mirandela",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 12,
+    "palavra": "Bifana",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 13,
+    "palavra": "Prego no pão",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 14,
+    "palavra": "Tosta mista",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 15,
+    "palavra": "Polvo à lagareiro",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 16,
+    "palavra": "Arroz de marisco",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 17,
+    "palavra": "Amêijoas à Bulhão Pato",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 18,
+    "palavra": "Feijoada",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 19,
+    "palavra": "Açorda alentejana",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 20,
+    "palavra": "Rissóis de camarão",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 21,
+    "palavra": "Croquetes de carne",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 22,
+    "palavra": "Pastéis de bacalhau",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 23,
+    "palavra": "Queijo da Serra",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 24,
+    "palavra": "Presunto ibérico",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 25,
+    "palavra": "Chouriço assado",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 26,
+    "palavra": "Pizza Margherita",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 27,
+    "palavra": "Esparguete à bolonhesa",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 28,
+    "palavra": "Lasanha",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 29,
+    "palavra": "Risotto",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 30,
+    "palavra": "Tiramisù",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 31,
+    "palavra": "Croissant",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 32,
+    "palavra": "Crème brûlée",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 33,
+    "palavra": "Macaron",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 34,
+    "palavra": "Sushi",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 35,
+    "palavra": "Ramen",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 36,
+    "palavra": "Tacos",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 37,
+    "palavra": "Guacamole",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 38,
+    "palavra": "Nachos",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 39,
+    "palavra": "Burrito",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 40,
+    "palavra": "Paella",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 41,
+    "palavra": "Churros",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 42,
+    "palavra": "Gaspacho",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 43,
+    "palavra": "Kebab",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 44,
+    "palavra": "Hambúrguer",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 45,
+    "palavra": "Cachorro-quente",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 46,
+    "palavra": "Panquecas",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 47,
+    "palavra": "Waffles",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 48,
+    "palavra": "Donut",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 49,
+    "palavra": "Cheesecake",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 50,
+    "palavra": "Algodão doce",
+    "dica_categoria": "Comida"
+  }
+]

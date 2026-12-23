@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Quantos jogadores de cada equipa estão em campo no início de um jogo de futebol?",
+    "resposta": "11 jogadores."
+  },
+  {
+    "id": 2,
+    "pergunta": "Quanto tempo dura a parte regulamentar de um jogo de futebol (sem compensação)?",
+    "resposta": "90 minutos (duas partes de 45)."
+  },
+  {
+    "id": 3,
+    "pergunta": "Em que ano Portugal venceu o Campeonato da Europa de Futebol (Euro)?",
+    "resposta": "2016."
+  },
+  {
+    "id": 4,
+    "pergunta": "Qual é o país que venceu mais Campeonatos do Mundo de Futebol (masculino)?",
+    "resposta": "Brasil (5 títulos)."
+  },
+  {
+    "id": 5,
+    "pergunta": "Em que cidade se realizaram os Jogos Olímpicos de 2024?",
+    "resposta": "Paris."
+  },
+  {
+    "id": 6,
+    "pergunta": "Quantos anéis tem o símbolo dos Jogos Olímpicos?",
+    "resposta": "5 anéis."
+  },
+  {
+    "id": 7,
+    "pergunta": "No ténis, como se chama quando o resultado de um jogo está empatado a 40–40?",
+    "resposta": "Deuce (ou iguais)."
+  },
+  {
+    "id": 8,
+    "pergunta": "No ténis, qual é o nome do torneio do Grand Slam jogado em relva?",
+    "resposta": "Wimbledon."
+  },
+  {
+    "id": 9,
+    "pergunta": "No ténis, qual é o nome do torneio do Grand Slam jogado em terra batida?",
+    "resposta": "Roland Garros (Open de França)."
+  },
+  {
+    "id": 10,
+    "pergunta": "Quantos pontos vale um lançamento livre no basquetebol?",
+    "resposta": "1 ponto."
+  },
+  {
+    "id": 11,
+    "pergunta": "Quantos pontos vale um cesto convertido atrás da linha de três pontos no basquetebol?",
+    "resposta": "3 pontos."
+  },
+  {
+    "id": 12,
+    "pergunta": "Quantos jogadores de cada equipa estão em campo ao mesmo tempo no basquetebol?",
+    "resposta": "5 jogadores."
+  },
+  {
+    "id": 13,
+    "pergunta": "Quantos sets é preciso vencer para ganhar um jogo de voleibol (no formato padrão)?",
+    "resposta": "3 sets (à melhor de 5)."
+  },
+  {
+    "id": 14,
+    "pergunta": "Quantos pinos existem numa pista de bowling padrão?",
+    "resposta": "10 pinos."
+  },
+  {
+    "id": 15,
+    "pergunta": "No bowling, como se chama derrubar todos os 10 pinos na primeira bola?",
+    "resposta": "Strike."
+  },
+  {
+    "id": 16,
+    "pergunta": "No bowling, como se chama derrubar todos os 10 pinos em duas bolas?",
+    "resposta": "Spare."
+  },
+  {
+    "id": 17,
+    "pergunta": "Qual é a distância aproximada de uma maratona?",
+    "resposta": "42,195 km."
+  },
+  {
+    "id": 18,
+    "pergunta": "Quantas voltas aproximadamente tem uma pista oficial de atletismo para completar 400 metros?",
+    "resposta": "1 volta."
+  },
+  {
+    "id": 19,
+    "pergunta": "Na natação, qual é o estilo mais rápido?",
+    "resposta": "Crawl (estilo livre)."
+  },
+  {
+    "id": 20,
+    "pergunta": "Qual é o desporto em que se usa a expressão 'checkmate' (xeque-mate)?",
+    "resposta": "Xadrez."
+  },
+  {
+    "id": 21,
+    "pergunta": "Quantas casas tem um tabuleiro de xadrez?",
+    "resposta": "64 casas (8x8)."
+  },
+  {
+    "id": 22,
+    "pergunta": "Na Fórmula 1, o que significa a bandeira de xadrez preta e branca?",
+    "resposta": "Fim da corrida (ou da sessão)."
+  },
+  {
+    "id": 23,
+    "pergunta": "Na Fórmula 1, o que significa a bandeira amarela?",
+    "resposta": "Perigo na pista (abrandar e proibido ultrapassar)."
+  },
+  {
+    "id": 24,
+    "pergunta": "Em que desporto se utiliza um 'taco' e um 'puck' (disco) no gelo?",
+    "resposta": "Hóquei no gelo."
+  },
+  {
+    "id": 25,
+    "pergunta": "Em que desporto se utiliza um 'stick' e uma bola dura numa pista de madeira ou sintética (muito popular em Portugal)?",
+    "resposta": "Hóquei em patins."
+  },
+  {
+    "id": 26,
+    "pergunta": "Quantos buracos tem um campo de golfe padrão?",
+    "resposta": "18 buracos."
+  },
+  {
+    "id": 27,
+    "pergunta": "No golfe, como se chama fazer um buraco numa só tacada?",
+    "resposta": "Hole-in-one."
+  },
+  {
+    "id": 28,
+    "pergunta": "Qual é o país de origem do sumo?",
+    "resposta": "Japão."
+  },
+  {
+    "id": 29,
+    "pergunta": "Qual é a arte marcial coreana conhecida especialmente pelos pontapés altos?",
+    "resposta": "Taekwondo."
+  },
+  {
+    "id": 30,
+    "pergunta": "No boxe, quantos segundos o árbitro conta para declarar um nocaute (KO) se o pugilista não se levantar?",
+    "resposta": "10 segundos."
+  },
+  {
+    "id": 31,
+    "pergunta": "Qual é a cor da camisola de líder da classificação geral na Volta a França (Tour de France)?",
+    "resposta": "Amarela."
+  },
+  {
+    "id": 32,
+    "pergunta": "Qual é o nome da volta ciclística mais importante de Portugal?",
+    "resposta": "Volta a Portugal."
+  },
+  {
+    "id": 33,
+    "pergunta": "Quantos jogadores compõem uma equipa de futsal em campo (incluindo o guarda-redes)?",
+    "resposta": "5 jogadores."
+  },
+  {
+    "id": 34,
+    "pergunta": "Quantos jogadores compõem uma equipa de andebol em campo?",
+    "resposta": "7 jogadores."
+  },
+  {
+    "id": 35,
+    "pergunta": "No râguebi, como se chama pontuar ao apoiar a bola para lá da linha de meta adversária?",
+    "resposta": "Ensaio (Try)."
+  },
+  {
+    "id": 36,
+    "pergunta": "No basebol, como se chama quando o batedor envia a bola para fora dos limites e percorre todas as bases?",
+    "resposta": "Home run."
+  },
+  {
+    "id": 37,
+    "pergunta": "Qual é o desporto onde se joga com uma raquete mais pequena e um volante com penas ou plástico?",
+    "resposta": "Badminton."
+  },
+  {
+    "id": 38,
+    "pergunta": "Que desporto de raquete é jogado num campo fechado com paredes de vidro e muito popular em Portugal?",
+    "resposta": "Padel."
+  },
+  {
+    "id": 39,
+    "pergunta": "Qual é o clube português com mais títulos da Primeira Liga de Futebol?",
+    "resposta": "Benfica."
+  },
+  {
+    "id": 40,
+    "pergunta": "Em que cidade fica o estádio de Camp Nou?",
+    "resposta": "Barcelona."
+  },
+  {
+    "id": 41,
+    "pergunta": "Em que país se encontra a famosa onda gigante da Nazaré?",
+    "resposta": "Portugal."
+  },
+  {
+    "id": 42,
+    "pergunta": "Qual é o nome da competição mais importante de clubes de futebol da Europa?",
+    "resposta": "Liga dos Campeões (Champions League)."
+  },
+  {
+    "id": 43,
+    "pergunta": "Quantas medalhas de ouro se ganham no total numa prova individual dos Jogos Olímpicos?",
+    "resposta": "1 medalha de ouro."
+  },
+  {
+    "id": 44,
+    "pergunta": "Qual é a bola mais pesada entre futebol, ténis, basquetebol e ping-pong?",
+    "resposta": "Basquetebol."
+  },
+  {
+    "id": 45,
+    "pergunta": "Qual é o desporto que tem as variantes 'indoor' e 'de praia' (e é muito popular no verão)?",
+    "resposta": "Voleibol (ou futebol)."
+  },
+  {
+    "id": 46,
+    "pergunta": "Como se chama o juiz principal de um jogo de futebol?",
+    "resposta": "Árbitro."
+  },
+  {
+    "id": 47,
+    "pergunta": "No futebol, quantos cartões amarelos no mesmo jogo equivalem a um cartão vermelho?",
+    "resposta": "2 cartões amarelos."
+  },
+  {
+    "id": 48,
+    "pergunta": "Qual é o nome do atleta jamaicano conhecido como o homem mais rápido do mundo (recorde dos 100m)?",
+    "resposta": "Usain Bolt."
+  },
+  {
+    "id": 49,
+    "pergunta": "Que modalidade desportiva consiste em percorrer um percurso na natureza com mapa e bússola?",
+    "resposta": "Orientação."
+  },
+  {
+    "id": 50,
+    "pergunta": "Em que desporto se utiliza a expressão 'ippon' para vencer imediatamente o combate?",
+    "resposta": "Judo (ou karaté)."
+  }
+]

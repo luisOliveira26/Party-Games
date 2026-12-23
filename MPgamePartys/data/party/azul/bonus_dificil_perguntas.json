@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Qual é o elemento químico com o número atómico 79?",
+    "resposta": "Ouro (Au)."
+  },
+  {
+    "id": 2,
+    "pergunta": "Em que ano foi assinado o Tratado de Tordesilhas entre Portugal e Castela?",
+    "resposta": "1494."
+  },
+  {
+    "id": 3,
+    "pergunta": "Qual é a capital do Cazaquistão?",
+    "resposta": "Astana."
+  },
+  {
+    "id": 4,
+    "pergunta": "Quem escreveu o romance 'Crime e Castigo'?",
+    "resposta": "Fiódor Dostoiévski."
+  },
+  {
+    "id": 5,
+    "pergunta": "Qual é o ponto mais profundo conhecido dos oceanos da Terra?",
+    "resposta": "Fossa das Marianas (Depressão Challenger)."
+  },
+  {
+    "id": 6,
+    "pergunta": "Quantos ossos existem no ouvido médio humano (por cada ouvido)?",
+    "resposta": "3 ossos (martelo, bigorna e estribo)."
+  },
+  {
+    "id": 7,
+    "pergunta": "Qual é o país com o maior número de fusos horários do mundo (incluindo territórios ultramarinos)?",
+    "resposta": "França (12 fusos horários)."
+  },
+  {
+    "id": 8,
+    "pergunta": "Que cientista descobriu a estrutura de dupla hélice do ADN (junto com James Watson e Maurice Wilkins, além do trabalho crucial de Rosalind Franklin)?",
+    "resposta": "Francis Crick."
+  },
+  {
+    "id": 9,
+    "pergunta": "Qual é o nome do estreito que separa a Rússia do Alasca?",
+    "resposta": "Estreito de Bering."
+  },
+  {
+    "id": 10,
+    "pergunta": "Em que ano Portugal aderiu oficialmente à então Comunidade Económica Europeia (CEE)?",
+    "resposta": "1986."
+  },
+  {
+    "id": 11,
+    "pergunta": "Qual é o único planeta do Sistema Solar que gira no sentido contrário ao da maioria dos outros (rotação retrógrada)?",
+    "resposta": "Vénus."
+  },
+  {
+    "id": 12,
+    "pergunta": "Quem pintou o mural 'Guernica'?",
+    "resposta": "Pablo Picasso."
+  },
+  {
+    "id": 13,
+    "pergunta": "Qual é a língua oficial do Suriname?",
+    "resposta": "Neerlandês (holandês)."
+  },
+  {
+    "id": 14,
+    "pergunta": "Qual é o nome da guerra que durou oficialmente de 1337 a 1453 entre Inglaterra e França?",
+    "resposta": "Guerra dos Cem Anos."
+  },
+  {
+    "id": 15,
+    "pergunta": "Qual é o maior lago de água doce do mundo em volume?",
+    "resposta": "Lago Baikal (na Rússia)."
+  },
+  {
+    "id": 16,
+    "pergunta": "Que compositor clássico ficou completamente surdo nos últimos anos de vida, mas continuou a compor?",
+    "resposta": "Ludwig van Beethoven."
+  },
+  {
+    "id": 17,
+    "pergunta": "Qual é o símbolo químico do tungsténio?",
+    "resposta": "W."
+  },
+  {
+    "id": 18,
+    "pergunta": "Em que cidade fica o famoso Museu do Prado?",
+    "resposta": "Madrid."
+  },
+  {
+    "id": 19,
+    "pergunta": "Qual é o nome do cientista português que recebeu o Prémio Nobel da Medicina em 1949?",
+    "resposta": "António Egas Moniz."
+  },
+  {
+    "id": 20,
+    "pergunta": "Qual é a capital da Nova Zelândia?",
+    "resposta": "Wellington."
+  },
+  {
+    "id": 21,
+    "pergunta": "Que livro de George Orwell introduziu o conceito do 'Big Brother' (Grande Irmão)?",
+    "resposta": "1984."
+  },
+  {
+    "id": 22,
+    "pergunta": "Qual é o metal com o ponto de fusão mais elevado?",
+    "resposta": "Tungsténio."
+  },
+  {
+    "id": 23,
+    "pergunta": "Em que ano ocorreu o terramoto devastador de Lisboa?",
+    "resposta": "1755."
+  },
+  {
+    "id": 24,
+    "pergunta": "Qual é o nome da primeira mulher a ganhar um Prémio Nobel?",
+    "resposta": "Marie Curie."
+  },
+  {
+    "id": 25,
+    "pergunta": "Qual é o rio que atravessa mais países no mundo?",
+    "resposta": "Rio Danúbio (10 países)."
+  },
+  {
+    "id": 26,
+    "pergunta": "Quem foi o arquiteto responsável por grande parte da reconstrução de Lisboa após o terramoto de 1755 (junto com o Marquês de Pombal)?",
+    "resposta": "Manuel da Maia (e Eugénio dos Santos)."
+  },
+  {
+    "id": 27,
+    "pergunta": "Qual é o nome da partícula subatómica sem carga elétrica?",
+    "resposta": "Neutrão."
+  },
+  {
+    "id": 28,
+    "pergunta": "Que ilha é a maior do mundo em área territorial?",
+    "resposta": "Gronelândia."
+  },
+  {
+    "id": 29,
+    "pergunta": "Em que país se encontra a antiga cidade de Petra?",
+    "resposta": "Jordânia."
+  },
+  {
+    "id": 30,
+    "pergunta": "Quem compôs a ópera 'A Flauta Mágica'?",
+    "resposta": "Wolfgang Amadeus Mozart."
+  },
+  {
+    "id": 31,
+    "pergunta": "Qual é o nome do fenómeno pelo qual a luz muda de direção ao passar de um meio para outro?",
+    "resposta": "Refração."
+  },
+  {
+    "id": 32,
+    "pergunta": "Qual é a capital da Mongólia?",
+    "resposta": "Ulaanbaatar."
+  },
+  {
+    "id": 33,
+    "pergunta": "Que artista renascentista esculpiu a estátua de 'David' em mármore e pintou o teto da Capela Sistina?",
+    "resposta": "Miguel Ângelo (Michelangelo)."
+  },
+  {
+    "id": 34,
+    "pergunta": "Qual é o gás nobre mais leve da tabela periódica?",
+    "resposta": "Hélio (He)."
+  },
+  {
+    "id": 35,
+    "pergunta": "Em que ano foi inaugurada a Ponte 25 de Abril em Lisboa (originalmente Ponte Salazar)?",
+    "resposta": "1966."
+  },
+  {
+    "id": 36,
+    "pergunta": "Qual é o nome do autor de 'A Divina Comédia'?",
+    "resposta": "Dante Alighieri."
+  },
+  {
+    "id": 37,
+    "pergunta": "Quantos lados tem um dodecaedro regular?",
+    "resposta": "12 faces (lados pentagonais)."
+  },
+  {
+    "id": 38,
+    "pergunta": "Qual é o país conhecido historicamente como Pérsia?",
+    "resposta": "Irão."
+  },
+  {
+    "id": 39,
+    "pergunta": "Quem desenvolveu a primeira vacina eficaz contra a varíola?",
+    "resposta": "Edward Jenner."
+  },
+  {
+    "id": 40,
+    "pergunta": "Qual é a moeda oficial da Polónia?",
+    "resposta": "Zloty."
+  },
+  {
+    "id": 41,
+    "pergunta": "Em que oceano se localiza o arquipélago das Seychelles?",
+    "resposta": "Oceano Índico."
+  },
+  {
+    "id": 42,
+    "pergunta": "Qual é o nome do movimento artístico liderado por Salvador Dalí e René Magritte?",
+    "resposta": "Surrealismo."
+  },
+  {
+    "id": 43,
+    "pergunta": "Qual é a cidade europeia conhecida como a 'Veneza do Norte'?",
+    "resposta": "Amesterdão (também Bruges ou São Petersburgo)."
+  },
+  {
+    "id": 44,
+    "pergunta": "Que filósofo grego foi o professor de Alexandre, o Grande?",
+    "resposta": "Aristóteles."
+  },
+  {
+    "id": 45,
+    "pergunta": "Qual é o nome do processo de passagem direta de um sólido para o estado gasoso?",
+    "resposta": "Sublimação."
+  },
+  {
+    "id": 46,
+    "pergunta": "Quem venceu o primeiro Campeonato do Mundo de Futebol em 1930?",
+    "resposta": "Uruguai."
+  },
+  {
+    "id": 47,
+    "pergunta": "Qual é o nome da capital da Hungria?",
+    "resposta": "Budapeste."
+  },
+  {
+    "id": 48,
+    "pergunta": "Em que ano caiu o Império Romano do Ocidente?",
+    "resposta": "476 d.C."
+  },
+  {
+    "id": 49,
+    "pergunta": "Qual é a unidade de medida da resistência elétrica no Sistema Internacional?",
+    "resposta": "Ohm."
+  },
+  {
+    "id": 50,
+    "pergunta": "Qual é o nome do poeta português conhecido pelos seus heterónimos Alberto Caeiro, Ricardo Reis e Álvaro de Campos?",
+    "resposta": "Fernando Pessoa."
+  }
+]

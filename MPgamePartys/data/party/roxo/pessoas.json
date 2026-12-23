@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "palavra": "Homem-Aranha (Spider-Man)",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 2,
+    "palavra": "Batman",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 3,
+    "palavra": "Super-Homem (Superman)",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 4,
+    "palavra": "Hulk",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 5,
+    "palavra": "Homem de Ferro (Iron Man)",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 6,
+    "palavra": "Capitão América",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 7,
+    "palavra": "Thor",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 8,
+    "palavra": "Mulher-Maravilha (Wonder Woman)",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 9,
+    "palavra": "Flash",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 10,
+    "palavra": "Wolverine",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 11,
+    "palavra": "Deadpool",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 12,
+    "palavra": "Pantera Negra (Black Panther)",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 13,
+    "palavra": "Joker",
+    "dica_categoria": "Vilão"
+  },
+  {
+    "id": 14,
+    "palavra": "Thanos",
+    "dica_categoria": "Vilão"
+  },
+  {
+    "id": 15,
+    "palavra": "Venom",
+    "dica_categoria": "Vilão"
+  },
+  {
+    "id": 16,
+    "palavra": "Aquaman",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 17,
+    "palavra": "Doutor Estranho",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 18,
+    "palavra": "Cristiano Ronaldo",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 19,
+    "palavra": "Lionel Messi",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 20,
+    "palavra": "Neymar Jr.",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 21,
+    "palavra": "Kylian Mbappé",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 22,
+    "palavra": "Erling Haaland",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 23,
+    "palavra": "Vinícius Jr.",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 24,
+    "palavra": "Ronaldinho Gaúcho",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 25,
+    "palavra": "Pelé",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 26,
+    "palavra": "Diego Maradona",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 27,
+    "palavra": "Zlatan Ibrahimović",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 28,
+    "palavra": "Bruno Fernandes",
+    "dica_categoria": "Futebolista"
+  },
+  {
+    "id": 29,
+    "palavra": "LeBron James",
+    "dica_categoria": "Desportista"
+  },
+  {
+    "id": 30,
+    "palavra": "Michael Jordan",
+    "dica_categoria": "Desportista"
+  },
+  {
+    "id": 31,
+    "palavra": "Usain Bolt",
+    "dica_categoria": "Desportista"
+  },
+  {
+    "id": 32,
+    "palavra": "Conor McGregor",
+    "dica_categoria": "Desportista"
+  },
+  {
+    "id": 33,
+    "palavra": "Lewis Hamilton",
+    "dica_categoria": "Desportista"
+  },
+  {
+    "id": 34,
+    "palavra": "Max Verstappen",
+    "dica_categoria": "Desportista"
+  },
+  {
+    "id": 35,
+    "palavra": "IShowSpeed",
+    "dica_categoria": "Streamer / YouTuber"
+  },
+  {
+    "id": 36,
+    "palavra": "MrBeast",
+    "dica_categoria": "Streamer / YouTuber"
+  },
+  {
+    "id": 37,
+    "palavra": "PewDiePie",
+    "dica_categoria": "Streamer / YouTuber"
+  },
+  {
+    "id": 38,
+    "palavra": "Tiagovski",
+    "dica_categoria": "Streamer / YouTuber"
+  },
+  {
+    "id": 39,
+    "palavra": "Wuant",
+    "dica_categoria": "Streamer / YouTuber"
+  },
+  {
+    "id": 40,
+    "palavra": "RicFazeres",
+    "dica_categoria": "Streamer / YouTuber"
+  },
+  {
+    "id": 41,
+    "palavra": "Ksi",
+    "dica_categoria": "Streamer / YouTuber"
+  },
+  {
+    "id": 42,
+    "palavra": "Logan Paul",
+    "dica_categoria": "Streamer / YouTuber"
+  },
+  {
+    "id": 43,
+    "palavra": "Kai Cenat",
+    "dica_categoria": "Streamer / YouTuber"
+  },
+  {
+    "id": 44,
+    "palavra": "Casimiro",
+    "dica_categoria": "Streamer / YouTuber"
+  },
+  {
+    "id": 45,
+    "palavra": "Khaby Lame",
+    "dica_categoria": "Internet / TikTok"
+  },
+  {
+    "id": 46,
+    "palavra": "Michael Jackson",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 47,
+    "palavra": "Freddie Mercury",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 48,
+    "palavra": "Elvis Presley",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 49,
+    "palavra": "Eminem",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 50,
+    "palavra": "Snoop Dogg",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 51,
+    "palavra": "Drake",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 52,
+    "palavra": "Taylor Swift",
+    "dica_categoria": "Cantora"
+  },
+  {
+    "id": 53,
+    "palavra": "Beyoncé",
+    "dica_categoria": "Cantora"
+  },
+  {
+    "id": 54,
+    "palavra": "Rihanna",
+    "dica_categoria": "Cantora"
+  },
+  {
+    "id": 55,
+    "palavra": "Shakira",
+    "dica_categoria": "Cantora"
+  },
+  {
+    "id": 56,
+    "palavra": "Justin Bieber",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 57,
+    "palavra": "Bad Bunny",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 58,
+    "palavra": "Billie Eilish",
+    "dica_categoria": "Cantora"
+  },
+  {
+    "id": 59,
+    "palavra": "The Weeknd",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 60,
+    "palavra": "Kanye West",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 61,
+    "palavra": "50 Cent",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 62,
+    "palavra": "Bob Marley",
+    "dica_categoria": "Cantor"
+  },
+  {
+    "id": 63,
+    "palavra": "The Rock (Dwayne Johnson)",
+    "dica_categoria": "Ator"
+  },
+  {
+    "id": 64,
+    "palavra": "Jackie Chan",
+    "dica_categoria": "Ator"
+  },
+  {
+    "id": 65,
+    "palavra": "Arnold Schwarzenegger",
+    "dica_categoria": "Ator"
+  },
+  {
+    "id": 66,
+    "palavra": "Mr. Bean",
+    "dica_categoria": "Personagem"
+  },
+  {
+    "id": 67,
+    "palavra": "Charlie Chaplin",
+    "dica_categoria": "Ator"
+  },
+  {
+    "id": 68,
+    "palavra": "Will Smith",
+    "dica_categoria": "Ator"
+  },
+  {
+    "id": 69,
+    "palavra": "Leonardo DiCaprio",
+    "dica_categoria": "Ator"
+  },
+  {
+    "id": 70,
+    "palavra": "Johnny Depp",
+    "dica_categoria": "Ator"
+  },
+  {
+    "id": 71,
+    "palavra": "Harry Potter",
+    "dica_categoria": "Filme / Livro"
+  },
+  {
+    "id": 72,
+    "palavra": "Darth Vader",
+    "dica_categoria": "Filme"
+  },
+  {
+    "id": 73,
+    "palavra": "Yoda",
+    "dica_categoria": "Filme"
+  },
+  {
+    "id": 74,
+    "palavra": "Jack Sparrow",
+    "dica_categoria": "Filme"
+  },
+  {
+    "id": 75,
+    "palavra": "Shrek",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 76,
+    "palavra": "Burro do Shrek",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 77,
+    "palavra": "Homer Simpson",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 78,
+    "palavra": "Bart Simpson",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 79,
+    "palavra": "SpongeBob (Bob Esponja)",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 80,
+    "palavra": "Patrick Estrela",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 81,
+    "palavra": "Mickey Mouse",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 82,
+    "palavra": "Donald Duck (Pato Donald)",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 83,
+    "palavra": "Minions",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 84,
+    "palavra": "Buzz Lightyear",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 85,
+    "palavra": "Woody (Toy Story)",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 86,
+    "palavra": "Elsa (Frozen)",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 87,
+    "palavra": "Simba (O Rei Leão)",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 88,
+    "palavra": "Scooby-Doo",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 89,
+    "palavra": "Tom e Jerry",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 90,
+    "palavra": "Pernalonga (Bugs Bunny)",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 91,
+    "palavra": "Pikachu",
+    "dica_categoria": "Animação / Jogo"
+  },
+  {
+    "id": 92,
+    "palavra": "Goku",
+    "dica_categoria": "Anime"
+  },
+  {
+    "id": 93,
+    "palavra": "Naruto",
+    "dica_categoria": "Anime"
+  },
+  {
+    "id": 94,
+    "palavra": "Luffy (One Piece)",
+    "dica_categoria": "Anime"
+  },
+  {
+    "id": 95,
+    "palavra": "Super Mario",
+    "dica_categoria": "Videojogo"
+  },
+  {
+    "id": 96,
+    "palavra": "Luigi",
+    "dica_categoria": "Videojogo"
+  },
+  {
+    "id": 97,
+    "palavra": "Sonic",
+    "dica_categoria": "Videojogo"
+  },
+  {
+    "id": 98,
+    "palavra": "Steve (Minecraft)",
+    "dica_categoria": "Videojogo"
+  },
+  {
+    "id": 99,
+    "palavra": "Kratos (God of War)",
+    "dica_categoria": "Videojogo"
+  },
+  {
+    "id": 100,
+    "palavra": "CJ (GTA San Andreas)",
+    "dica_categoria": "Videojogo"
+  },
+  {
+    "id": 101,
+    "palavra": "Albert Einstein",
+    "dica_categoria": "Cientista"
+  },
+  {
+    "id": 102,
+    "palavra": "Isaac Newton",
+    "dica_categoria": "Cientista"
+  },
+  {
+    "id": 103,
+    "palavra": "Marie Curie",
+    "dica_categoria": "Cientista"
+  },
+  {
+    "id": 104,
+    "palavra": "Leonardo da Vinci",
+    "dica_categoria": "Artista / Inventor"
+  },
+  {
+    "id": 105,
+    "palavra": "Vincent van Gogh",
+    "dica_categoria": "Pintor"
+  },
+  {
+    "id": 106,
+    "palavra": "Pablo Picasso",
+    "dica_categoria": "Pintor"
+  },
+  {
+    "id": 107,
+    "palavra": "Cleópatra",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 108,
+    "palavra": "Júlio César",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 109,
+    "palavra": "Napoleão Bonaparte",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 110,
+    "palavra": "Vasco da Gama",
+    "dica_categoria": "Navegador"
+  },
+  {
+    "id": 111,
+    "palavra": "Luís de Camões",
+    "dica_categoria": "Escritor"
+  },
+  {
+    "id": 112,
+    "palavra": "Fernando Pessoa",
+    "dica_categoria": "Escritor"
+  },
+  {
+    "id": 113,
+    "palavra": "Amália Rodrigues",
+    "dica_categoria": "Cantora"
+  },
+  {
+    "id": 114,
+    "palavra": "Nelson Mandela",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 115,
+    "palavra": "Mahatma Gandhi",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 116,
+    "palavra": "Neil Armstrong",
+    "dica_categoria": "Astronauta"
+  },
+  {
+    "id": 117,
+    "palavra": "Wolfgang Amadeus Mozart",
+    "dica_categoria": "Compositor"
+  },
+  {
+    "id": 118,
+    "palavra": "Ludwig van Beethoven",
+    "dica_categoria": "Compositor"
+  },
+  {
+    "id": 119,
+    "palavra": "William Shakespeare",
+    "dica_categoria": "Escritor"
+  },
+  {
+    "id": 120,
+    "palavra": "Steve Jobs",
+    "dica_categoria": "Empresário / Tecnologia"
+  },
+  {
+    "id": 121,
+    "palavra": "Torre Eiffel",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 122,
+    "palavra": "Pirâmides do Egito",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 123,
+    "palavra": "Coliseu de Roma",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 124,
+    "palavra": "Estátua da Liberdade",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 125,
+    "palavra": "Torre de Belém",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 126,
+    "palavra": "Torre de Pisa",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 127,
+    "palavra": "Muralha da China",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 128,
+    "palavra": "Cristo Redentor",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 129,
+    "palavra": "Big Ben",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 130,
+    "palavra": "Monte Evereste",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 131,
+    "palavra": "Deserto do Sara",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 132,
+    "palavra": "Floresta da Amazónia",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 133,
+    "palavra": "Praia",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 134,
+    "palavra": "Aeroporto",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 135,
+    "palavra": "Hospital",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 136,
+    "palavra": "Cinema",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 137,
+    "palavra": "Parque de Diversões",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 138,
+    "palavra": "Biblioteca",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 139,
+    "palavra": "Supermercado",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 140,
+    "palavra": "Estádio de Futebol",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 141,
+    "palavra": "Bombeiro",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 142,
+    "palavra": "Polícia",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 143,
+    "palavra": "Médico",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 144,
+    "palavra": "Astronauta",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 145,
+    "palavra": "Cozinheiro (Chef)",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 146,
+    "palavra": "Piloto de Avião",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 147,
+    "palavra": "Professor",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 148,
+    "palavra": "Dentista",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 149,
+    "palavra": "Fotógrafo",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 150,
+    "palavra": "Arquiteto",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 151,
+    "palavra": "Advogado",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 152,
+    "palavra": "Veterinário",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 153,
+    "palavra": "Juiz",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 154,
+    "palavra": "Mágico",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 155,
+    "palavra": "Palhaço",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 156,
+    "palavra": "Leão",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 157,
+    "palavra": "Elefante",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 158,
+    "palavra": "Girafa",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 159,
+    "palavra": "Pinguim",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 160,
+    "palavra": "Golfinho",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 161,
+    "palavra": "Polvo",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 162,
+    "palavra": "Camaleão",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 163,
+    "palavra": "Canguru",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 164,
+    "palavra": "Panda",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 165,
+    "palavra": "Tubarão",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 166,
+    "palavra": "Francesinha",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 167,
+    "palavra": "Pastel de nata",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 168,
+    "palavra": "Sushi",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 169,
+    "palavra": "Pizza",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 170,
+    "palavra": "Hambúrguer",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 171,
+    "palavra": "Gelado",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 172,
+    "palavra": "Pipocas",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 173,
+    "palavra": "Chocolate",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 174,
+    "palavra": "Café",
+    "dica_categoria": "Bebida"
+  },
+  {
+    "id": 175,
+    "palavra": "Bolo de aniversário",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 176,
+    "palavra": "Telemóvel",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 177,
+    "palavra": "PlayStation",
+    "dica_categoria": "Tecnologia"
+  },
+  {
+    "id": 178,
+    "palavra": "Avião",
+    "dica_categoria": "Transporte"
+  },
+  {
+    "id": 179,
+    "palavra": "Submarino",
+    "dica_categoria": "Transporte"
+  },
+  {
+    "id": 180,
+    "palavra": "Bicicleta",
+    "dica_categoria": "Transporte"
+  },
+  {
+    "id": 181,
+    "palavra": "Foguetão",
+    "dica_categoria": "Transporte"
+  },
+  {
+    "id": 182,
+    "palavra": "Piano",
+    "dica_categoria": "Instrumento"
+  },
+  {
+    "id": 183,
+    "palavra": "Guitarra",
+    "dica_categoria": "Instrumento"
+  },
+  {
+    "id": 184,
+    "palavra": "Câmara fotográfica",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 185,
+    "palavra": "Bússola",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 186,
+    "palavra": "Guarda-chuva",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 187,
+    "palavra": "Relógio",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 188,
+    "palavra": "Espelho",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 189,
+    "palavra": "Tesoura",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 190,
+    "palavra": "Telescópio",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 191,
+    "palavra": "Futebol",
+    "dica_categoria": "Desporto"
+  },
+  {
+    "id": 192,
+    "palavra": "Surf",
+    "dica_categoria": "Desporto"
+  },
+  {
+    "id": 193,
+    "palavra": "Xadrez",
+    "dica_categoria": "Jogo"
+  },
+  {
+    "id": 194,
+    "palavra": "Pai Natal",
+    "dica_categoria": "Figura / Cultura"
+  },
+  {
+    "id": 195,
+    "palavra": "Coelho da Páscoa",
+    "dica_categoria": "Figura / Cultura"
+  },
+  {
+    "id": 196,
+    "palavra": "Fada dos Dentes",
+    "dica_categoria": "Figura / Cultura"
+  },
+  {
+    "id": 197,
+    "palavra": "Monstro de Frankenstein",
+    "dica_categoria": "Monstro / Cinema"
+  },
+  {
+    "id": 198,
+    "palavra": "Vampiro (Drácula)",
+    "dica_categoria": "Monstro / Cinema"
+  },
+  {
+    "id": 199,
+    "palavra": "Lobisomem",
+    "dica_categoria": "Monstro / Mitologia"
+  },
+  {
+    "id": 200,
+    "palavra": "Sereia",
+    "dica_categoria": "Mitologia"
+  }
+]

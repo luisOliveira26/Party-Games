@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "palavra": "Cão",
+    "proibidas": [
+      "Ladrar",
+      "Gato",
+      "Osso",
+      "Trela"
+    ]
+  },
+  {
+    "id": 2,
+    "palavra": "Gato",
+    "proibidas": [
+      "Miar",
+      "Cão",
+      "Rato",
+      "Bigodes"
+    ]
+  },
+  {
+    "id": 3,
+    "palavra": "Elefante",
+    "proibidas": [
+      "Tromba",
+      "Orelhas",
+      "Marfim",
+      "Savana"
+    ]
+  },
+  {
+    "id": 4,
+    "palavra": "Girafa",
+    "proibidas": [
+      "Pescoço",
+      "Alto",
+      "Manchas",
+      "África"
+    ]
+  },
+  {
+    "id": 5,
+    "palavra": "Leão",
+    "proibidas": [
+      "Rei",
+      "Juba",
+      "Rugir",
+      "Selva"
+    ]
+  },
+  {
+    "id": 6,
+    "palavra": "Tigre",
+    "proibidas": [
+      "Riscas",
+      "Laranja",
+      "Felino",
+      "Selva"
+    ]
+  },
+  {
+    "id": 7,
+    "palavra": "Macaco",
+    "proibidas": [
+      "Banana",
+      "Árvore",
+      "Selva",
+      "Cauda"
+    ]
+  },
+  {
+    "id": 8,
+    "palavra": "Urso",
+    "proibidas": [
+      "Mel",
+      "Hibernar",
+      "Pelo",
+      "Caverna"
+    ]
+  },
+  {
+    "id": 9,
+    "palavra": "Coelho",
+    "proibidas": [
+      "Orelhas",
+      "Cenoura",
+      "Páscoa",
+      "Saltar"
+    ]
+  },
+  {
+    "id": 10,
+    "palavra": "Rato",
+    "proibidas": [
+      "Queijo",
+      "Gato",
+      "Pequeno",
+      "Cauda"
+    ]
+  },
+  {
+    "id": 11,
+    "palavra": "Tartaruga",
+    "proibidas": [
+      "Carapaça",
+      "Lenta",
+      "Mar",
+      "Réptil"
+    ]
+  },
+  {
+    "id": 12,
+    "palavra": "Cobra",
+    "proibidas": [
+      "Veneno",
+      "Rastejar",
+      "Língua",
+      "Perna"
+    ]
+  },
+  {
+    "id": 13,
+    "palavra": "Crocodilo",
+    "proibidas": [
+      "Dentes",
+      "Rio",
+      "Réptil",
+      "Boca"
+    ]
+  },
+  {
+    "id": 14,
+    "palavra": "Sapo",
+    "proibidas": [
+      "Lago",
+      "Saltar",
+      "Verde",
+      "Príncipe"
+    ]
+  },
+  {
+    "id": 15,
+    "palavra": "Tubarão",
+    "proibidas": [
+      "Mar",
+      "Dentes",
+      "Barbatana",
+      "Ataque"
+    ]
+  },
+  {
+    "id": 16,
+    "palavra": "Baleia",
+    "proibidas": [
+      "Gigante",
+      "Oceano",
+      "Água",
+      "Mamífero"
+    ]
+  },
+  {
+    "id": 17,
+    "palavra": "Golfinho",
+    "proibidas": [
+      "Inteligente",
+      "Mar",
+      "Saltar",
+      "Barbatana"
+    ]
+  },
+  {
+    "id": 18,
+    "palavra": "Polvo",
+    "proibidas": [
+      "Tentáculos",
+      "Oito",
+      "Tinta",
+      "Mar"
+    ]
+  },
+  {
+    "id": 19,
+    "palavra": "Caranguejo",
+    "proibidas": [
+      "Pinças",
+      "Praia",
+      "Lado",
+      "Casca"
+    ]
+  },
+  {
+    "id": 20,
+    "palavra": "Pinguim",
+    "proibidas": [
+      "Gelo",
+      "Antártida",
+      "Preto",
+      "Voar"
+    ]
+  },
+  {
+    "id": 21,
+    "palavra": "Águia",
+    "proibidas": [
+      "Voar",
+      "Bico",
+      "Garras",
+      "Ave"
+    ]
+  },
+  {
+    "id": 22,
+    "palavra": "Coruja",
+    "proibidas": [
+      "Noite",
+      "Olhos",
+      "Sabedoria",
+      "Pia"
+    ]
+  },
+  {
+    "id": 23,
+    "palavra": "Flamingo",
+    "proibidas": [
+      "Rosa",
+      "Perna",
+      "Lago",
+      "Ave"
+    ]
+  },
+  {
+    "id": 24,
+    "palavra": "Pato",
+    "proibidas": [
+      "Água",
+      "Quack",
+      "Bico",
+      "Lago"
+    ]
+  },
+  {
+    "id": 25,
+    "palavra": "Galinha",
+    "proibidas": [
+      "Ovos",
+      "Penas",
+      "Quinta",
+      "Galo"
+    ]
+  },
+  {
+    "id": 26,
+    "palavra": "Galo",
+    "proibidas": [
+      "Cantar",
+      "Manhã",
+      "Crista",
+      "Galinha"
+    ]
+  },
+  {
+    "id": 27,
+    "palavra": "Porco",
+    "proibidas": [
+      "Lama",
+      "Rosa",
+      "Quinta",
+      "Focinho"
+    ]
+  },
+  {
+    "id": 28,
+    "palavra": "Vaca",
+    "proibidas": [
+      "Leite",
+      "Manchas",
+      "Pasto",
+      "Muu"
+    ]
+  },
+  {
+    "id": 29,
+    "palavra": "Ovelha",
+    "proibidas": [
+      "Lã",
+      "Rebanho",
+      "Branca",
+      "Mee"
+    ]
+  },
+  {
+    "id": 30,
+    "palavra": "Cavalo",
+    "proibidas": [
+      "Montar",
+      "Relinchar",
+      "Corrida",
+      "Ferradura"
+    ]
+  },
+  {
+    "id": 31,
+    "palavra": "Camelo",
+    "proibidas": [
+      "Deserto",
+      "Corcundas",
+      "Água",
+      "Areia"
+    ]
+  },
+  {
+    "id": 32,
+    "palavra": "Zebra",
+    "proibidas": [
+      "Riscas",
+      "Preto",
+      "Branco",
+      "Cavalo"
+    ]
+  },
+  {
+    "id": 33,
+    "palavra": "Rinoceronte",
+    "proibidas": [
+      "Chifre",
+      "Pele",
+      "Cinzento",
+      "Savana"
+    ]
+  },
+  {
+    "id": 34,
+    "palavra": "Hipopótamo",
+    "proibidas": [
+      "Rio",
+      "Gordo",
+      "Água",
+      "Boca"
+    ]
+  },
+  {
+    "id": 35,
+    "palavra": "Canguru",
+    "proibidas": [
+      "Austrália",
+      "Bolsa",
+      "Saltar",
+      "Cria"
+    ]
+  },
+  {
+    "id": 36,
+    "palavra": "Panda",
+    "proibidas": [
+      "Bambu",
+      "China",
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": 37,
+    "palavra": "Coala",
+    "proibidas": [
+      "Eucalipto",
+      "Austrália",
+      "Árvore",
+      "Dormir"
+    ]
+  },
+  {
+    "id": 38,
+    "palavra": "Lobo",
+    "proibidas": [
+      "Uivar",
+      "Lua",
+      "Alcateia",
+      "Cão"
+    ]
+  },
+  {
+    "id": 39,
+    "palavra": "Raposa",
+    "proibidas": [
+      "Esperta",
+      "Laranja",
+      "Cauda",
+      "Floresta"
+    ]
+  },
+  {
+    "id": 40,
+    "palavra": "Esquilo",
+    "proibidas": [
+      "Nozes",
+      "Árvore",
+      "Cauda",
+      "Bolota"
+    ]
+  },
+  {
+    "id": 41,
+    "palavra": "Ouriço-cacheiro",
+    "proibidas": [
+      "Espinhos",
+      "Bola",
+      "Pequeno",
+      "Picar"
+    ]
+  },
+  {
+    "id": 42,
+    "palavra": "Morcego",
+    "proibidas": [
+      "Vampiro",
+      "Noite",
+      "Voar",
+      "Caverna"
+    ]
+  },
+  {
+    "id": 43,
+    "palavra": "Borboleta",
+    "proibidas": [
+      "Lagarta",
+      "Asas",
+      "Casulo",
+      "Voar"
+    ]
+  },
+  {
+    "id": 44,
+    "palavra": "Abelha",
+    "proibidas": [
+      "Mel",
+      "Ferrão",
+      "Colmeia",
+      "Zumbido"
+    ]
+  },
+  {
+    "id": 45,
+    "palavra": "Formiga",
+    "proibidas": [
+      "Pequena",
+      "Rainha",
+      "Folha",
+      "Colónia"
+    ]
+  },
+  {
+    "id": 46,
+    "palavra": "Aranha",
+    "proibidas": [
+      "Teia",
+      "Oito",
+      "Patas",
+      "Veneno"
+    ]
+  },
+  {
+    "id": 47,
+    "palavra": "Caracol",
+    "proibidas": [
+      "Concha",
+      "Lento",
+      "Baba",
+      "Antenas"
+    ]
+  },
+  {
+    "id": 48,
+    "palavra": "Camaleão",
+    "proibidas": [
+      "Cor",
+      "Camuflar",
+      "Língua",
+      "Olhos"
+    ]
+  },
+  {
+    "id": 49,
+    "palavra": "Avestruz",
+    "proibidas": [
+      "Ovo",
+      "Correr",
+      "Pescoço",
+      "Cabeça"
+    ]
+  },
+  {
+    "id": 50,
+    "palavra": "Papagaio",
+    "proibidas": [
+      "Falar",
+      "Penas",
+      "Pirata",
+      "Ave"
+    ]
+  }
+]

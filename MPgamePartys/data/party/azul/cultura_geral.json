@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Em que ano ocorreu a Revolução dos Cravos em Portugal?",
+    "resposta": "1974 (25 de abril)."
+  },
+  {
+    "id": 2,
+    "pergunta": "Qual é o maior país do mundo em área territorial?",
+    "resposta": "Rússia."
+  },
+  {
+    "id": 3,
+    "pergunta": "Quem pintou a Mona Lisa?",
+    "resposta": "Leonardo da Vinci."
+  },
+  {
+    "id": 4,
+    "pergunta": "Qual é o rio mais comprido de Portugal continental e Espanha (Península Ibérica)?",
+    "resposta": "Rio Tejo."
+  },
+  {
+    "id": 5,
+    "pergunta": "Em que cidade se realizaram os primeiros Jogos Olímpicos da era moderna em 1896?",
+    "resposta": "Atenas."
+  },
+  {
+    "id": 6,
+    "pergunta": "Qual é o símbolo químico do ouro?",
+    "resposta": "Au."
+  },
+  {
+    "id": 7,
+    "pergunta": "Quem escreveu 'Os Lusíadas'?",
+    "resposta": "Luís de Camões."
+  },
+  {
+    "id": 8,
+    "pergunta": "Qual é o país conhecido como a 'Terra do Sol Nascente'?",
+    "resposta": "Japão."
+  },
+  {
+    "id": 9,
+    "pergunta": "Em que ano caiu o Muro de Berlim?",
+    "resposta": "1989."
+  },
+  {
+    "id": 10,
+    "pergunta": "Qual é o planeta maior do Sistema Solar?",
+    "resposta": "Júpiter."
+  },
+  {
+    "id": 11,
+    "pergunta": "Quem realizou o filme 'Titanic' (1997)?",
+    "resposta": "James Cameron."
+  },
+  {
+    "id": 12,
+    "pergunta": "Qual é a capital do Canadá?",
+    "resposta": "Otava."
+  },
+  {
+    "id": 13,
+    "pergunta": "Que cientista formulou a teoria da relatividade?",
+    "resposta": "Albert Einstein."
+  },
+  {
+    "id": 14,
+    "pergunta": "Quantos jogadores compõem uma equipa de voleibol em campo?",
+    "resposta": "6 jogadores."
+  },
+  {
+    "id": 15,
+    "pergunta": "Em que cidade italiana fica o Coliseu?",
+    "resposta": "Roma."
+  },
+  {
+    "id": 16,
+    "pergunta": "Quem compôs a Nona Sinfonia?",
+    "resposta": "Ludwig van Beethoven."
+  },
+  {
+    "id": 17,
+    "pergunta": "Qual é o deserto mais quente do mundo?",
+    "resposta": "Deserto do Sara."
+  },
+  {
+    "id": 18,
+    "pergunta": "Que navegador português chegou à Índia em 1498?",
+    "resposta": "Vasco da Gama."
+  },
+  {
+    "id": 19,
+    "pergunta": "Qual é a língua mais falada do mundo como língua materna?",
+    "resposta": "Mandarim (chinês)."
+  },
+  {
+    "id": 20,
+    "pergunta": "Qual é o órgão responsável por filtrar o sangue e produzir a urina?",
+    "resposta": "Rins."
+  },
+  {
+    "id": 21,
+    "pergunta": "Em que continente fica a cordilheira dos Andes?",
+    "resposta": "América do Sul."
+  },
+  {
+    "id": 22,
+    "pergunta": "Quem pintou 'A Noite Estrelada'?",
+    "resposta": "Vincent van Gogh."
+  },
+  {
+    "id": 23,
+    "pergunta": "Qual é o elemento químico mais abundante no Universo?",
+    "resposta": "Hidrogénio."
+  },
+  {
+    "id": 24,
+    "pergunta": "Em que país nasceu Wolfgang Amadeus Mozart?",
+    "resposta": "Áustria."
+  },
+  {
+    "id": 25,
+    "pergunta": "Qual é o estreito que separa a Europa de África?",
+    "resposta": "Estreito de Gibraltar."
+  },
+  {
+    "id": 26,
+    "pergunta": "Quem escreveu a peça 'Romeu e Julieta'?",
+    "resposta": "William Shakespeare."
+  },
+  {
+    "id": 27,
+    "pergunta": "Qual é o nome do primeiro satélite artificial lançado para o espaço (1957)?",
+    "resposta": "Sputnik 1."
+  },
+  {
+    "id": 28,
+    "pergunta": "Quantas estrelas tem a bandeira da União Europeia?",
+    "resposta": "12 estrelas."
+  },
+  {
+    "id": 29,
+    "pergunta": "Qual é o país com mais prémios Nobel na área da ciência e paz em geral (liderança histórica)?",
+    "resposta": "Estados Unidos."
+  },
+  {
+    "id": 30,
+    "pergunta": "Quem foi o primeiro ser humano a pisar a Lua?",
+    "resposta": "Neil Armstrong."
+  },
+  {
+    "id": 31,
+    "pergunta": "Qual é a capital da Austrália?",
+    "resposta": "Camberra."
+  },
+  {
+    "id": 32,
+    "pergunta": "Em que desporto se utiliza a expressão 'checkmate' (xeque-mate)?",
+    "resposta": "Xadrez."
+  },
+  {
+    "id": 33,
+    "pergunta": "Qual é o ponto mais alto do mundo?",
+    "resposta": "Monte Evereste."
+  },
+  {
+    "id": 34,
+    "pergunta": "Que artista espanhol é um dos principais fundadores do cubismo?",
+    "resposta": "Pablo Picasso."
+  },
+  {
+    "id": 35,
+    "pergunta": "Qual é o país de origem da banda The Beatles?",
+    "resposta": "Reino Unido (Inglaterra)."
+  },
+  {
+    "id": 36,
+    "pergunta": "Em que ano terminou a Segunda Guerra Mundial?",
+    "resposta": "1945."
+  },
+  {
+    "id": 37,
+    "pergunta": "Qual é a moeda oficial do Japão?",
+    "resposta": "Iene."
+  },
+  {
+    "id": 38,
+    "pergunta": "Quem escreveu a saga de livros 'Harry Potter'?",
+    "resposta": "J. K. Rowling."
+  },
+  {
+    "id": 39,
+    "pergunta": "Qual é o metal usado na construção da Torre Eiffel?",
+    "resposta": "Ferro."
+  },
+  {
+    "id": 40,
+    "pergunta": "Em que país se localizam as pirâmides de Gizé?",
+    "resposta": "Egito."
+  },
+  {
+    "id": 41,
+    "pergunta": "Quantos anos tem um século?",
+    "resposta": "100 anos."
+  },
+  {
+    "id": 42,
+    "pergunta": "Qual é o nome do famoso festival de cinema realizado no sul de França?",
+    "resposta": "Festival de Cannes."
+  },
+  {
+    "id": 43,
+    "pergunta": "Quem é o autor da escultura 'O Pensador'?",
+    "resposta": "Auguste Rodin."
+  },
+  {
+    "id": 44,
+    "pergunta": "Qual é o oceano que banha a costa oeste de Portugal?",
+    "resposta": "Oceano Atlântico."
+  },
+  {
+    "id": 45,
+    "pergunta": "Que instrumento musical tem 88 teclas?",
+    "resposta": "Piano."
+  },
+  {
+    "id": 46,
+    "pergunta": "Em que cidade fica a sede da ONU?",
+    "resposta": "Nova Iorque."
+  },
+  {
+    "id": 47,
+    "pergunta": "Qual é o único país do mundo cuja bandeira não é retangular nem quadrada?",
+    "resposta": "Nepal."
+  },
+  {
+    "id": 48,
+    "pergunta": "Quem descobriu a penicilina?",
+    "resposta": "Alexander Fleming."
+  },
+  {
+    "id": 49,
+    "pergunta": "Qual é a capital da Grécia?",
+    "resposta": "Atenas."
+  },
+  {
+    "id": 50,
+    "pergunta": "Em que modalidade desportiva é disputada a Taça Davis?",
+    "resposta": "Ténis."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "sem_sim_nao",
+    "titulo": "Tabu das Respostas",
+    "descricao": "Ninguém pode dizer «sim» nem «não» durante esta ronda."
+  },
+  {
+    "id": "mao_fraca",
+    "titulo": "Mão Trocada",
+    "descricao": "Só podes tocar no copo ou no telemóvel com a tua mão não dominante."
+  },
+  {
+    "id": "sem_apontar",
+    "titulo": "Dedo Proibido",
+    "descricao": "É proibido apontar com o dedo indicador para pessoas ou objetos."
+  },
+  {
+    "id": "terceira_pessoa",
+    "titulo": "Realeza na Mesa",
+    "descricao": "Sempre que falares de ti próprio, tens de usar a 3.ª pessoa (ex.: «O Tiago acha que...»)."
+  },
+  {
+    "id": "sem_nomes",
+    "titulo": "Anonimato Total",
+    "descricao": "Ninguém pode dizer o nome próprio de nenhum jogador na mesa."
+  },
+  {
+    "id": "sotaque_dramatico",
+    "titulo": "Teatro Dramático",
+    "descricao": "Quem fizer uma aposta ou vencer um duelo tem de o anunciar com voz de narrador épico."
+  },
+  {
+    "id": "sem_palavroes",
+    "titulo": "Mesa de Etiqueta",
+    "descricao": "Zero palavrões ou calão durante toda a ronda — quem escapar paga +1 gole."
+  },
+  {
+    "id": "cotovelos_fora",
+    "titulo": "Boas Maneiras",
+    "descricao": "Ninguém pode pousar os cotovelos em cima da mesa até a ronda terminar."
+  },
+  {
+    "id": "sem_telemovel",
+    "titulo": "Detox Digital",
+    "descricao": "Ninguém pode pegar no seu próprio telemóvel (só o telemóvel do jogo é permitido)."
+  },
+  {
+    "id": "palavra_mestre",
+    "titulo": "Respeito ao Árbitro",
+    "descricao": "Sempre que te dirigires ao árbitro desta ronda, tens de o chamar de «Vossa Excelência»."
+  },
+  {
+    "id": "sem_rir_alto",
+    "titulo": "Cara de Poker",
+    "descricao": "Os apostadores não podem sorrir nem rir enquanto o duelo estiver a decorrer."
+  },
+  {
+    "id": "eco_final",
+    "titulo": "Aplauso Obrigatório",
+    "descricao": "Antes de beber ou celebrar, tens de bater duas palmas; quem se esquecer soma +1 gole."
+  },
+  {
+    "id": "sem_ingles",
+    "titulo": "Português Puro",
+    "descricao": "É proibido usar palavras em inglês (nada de «ok», «nice», «bluff» ou «stop» fora do jogo)."
+  },
+  {
+    "id": "brinde_silencioso",
+    "titulo": "Sussurro de Casino",
+    "descricao": "Quem falar acima do tom normal durante as apostas paga imediatamente +1 gole."
+  },
+  {
+    "id": "sem_cruzar",
+    "titulo": "Postura Aberta",
+    "descricao": "Ninguém pode cruzar os braços nem as pernas durante esta ronda."
+  },
+  {
+    "id": "sem_perguntas",
+    "titulo": "Proibido Perguntar",
+    "descricao": "Ninguém pode fazer perguntas em voz alta (exceto o árbitro durante o minijogo)."
+  },
+  {
+    "id": "polegar_mesa",
+    "titulo": "Mestre do Polegar",
+    "descricao": "Sempre que o árbitro pousar o polegar na mesa, o último a imitá-lo leva +1 gole."
+  },
+  {
+    "id": "sem_numeros",
+    "titulo": "Alergia a Números",
+    "descricao": "Fora do minijogo e das apostas, ninguém pode dizer números em voz alta."
+  }
+]

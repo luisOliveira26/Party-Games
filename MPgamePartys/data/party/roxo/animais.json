@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "palavra": "Leão",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 2,
+    "palavra": "Tigre",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 3,
+    "palavra": "Elefante",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 4,
+    "palavra": "Girafa",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 5,
+    "palavra": "Zebra",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 6,
+    "palavra": "Hipopótamo",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 7,
+    "palavra": "Rinoceronte",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 8,
+    "palavra": "Canguru",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 9,
+    "palavra": "Coala",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 10,
+    "palavra": "Panda",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 11,
+    "palavra": "Urso polar",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 12,
+    "palavra": "Lobo",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 13,
+    "palavra": "Raposa",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 14,
+    "palavra": "Macaco",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 15,
+    "palavra": "Gorila",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 16,
+    "palavra": "Chimpanzé",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 17,
+    "palavra": "Preguiça",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 18,
+    "palavra": "Camaleão",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 19,
+    "palavra": "Crocodilo",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 20,
+    "palavra": "Tartaruga",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 21,
+    "palavra": "Cobra",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 22,
+    "palavra": "Sapo",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 23,
+    "palavra": "Tubarão",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 24,
+    "palavra": "Baleia-azul",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 25,
+    "palavra": "Golfinho",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 26,
+    "palavra": "Polvo",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 27,
+    "palavra": "Pinguim",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 28,
+    "palavra": "Flamingo",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 29,
+    "palavra": "Águia",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 30,
+    "palavra": "Coruja",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 31,
+    "palavra": "Papagaio",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 32,
+    "palavra": "Avestruz",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 33,
+    "palavra": "Beija-flor",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 34,
+    "palavra": "Morcego",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 35,
+    "palavra": "Cavalo",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 36,
+    "palavra": "Vaca",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 37,
+    "palavra": "Ovelha",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 38,
+    "palavra": "Porco",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 39,
+    "palavra": "Galinha",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 40,
+    "palavra": "Galo",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 41,
+    "palavra": "Pato",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 42,
+    "palavra": "Coelho",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 43,
+    "palavra": "Esquilo",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 44,
+    "palavra": "Ouriço-cacheiro",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 45,
+    "palavra": "Abelha",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 46,
+    "palavra": "Borboleta",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 47,
+    "palavra": "Formiga",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 48,
+    "palavra": "Aranha",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 49,
+    "palavra": "Caracol",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 50,
+    "palavra": "Ornitorrinco",
+    "dica_categoria": "Animal"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "palavra": "Ada Lovelace",
+    "dica_categoria": "Pioneira da Programação"
+  },
+  {
+    "id": 2,
+    "palavra": "Alan Turing",
+    "dica_categoria": "Matemático / Cientista"
+  },
+  {
+    "id": 3,
+    "palavra": "Rosalind Franklin",
+    "dica_categoria": "Cientista"
+  },
+  {
+    "id": 4,
+    "palavra": "António Egas Moniz",
+    "dica_categoria": "Médico / Nobel Português"
+  },
+  {
+    "id": 5,
+    "palavra": "Aristóteles",
+    "dica_categoria": "Filósofo"
+  },
+  {
+    "id": 6,
+    "palavra": "Sócrates",
+    "dica_categoria": "Filósofo"
+  },
+  {
+    "id": 7,
+    "palavra": "Platão",
+    "dica_categoria": "Filósofo"
+  },
+  {
+    "id": 8,
+    "palavra": "Fiódor Dostoiévski",
+    "dica_categoria": "Escritor"
+  },
+  {
+    "id": 9,
+    "palavra": "Franz Kafka",
+    "dica_categoria": "Escritor"
+  },
+  {
+    "id": 10,
+    "palavra": "Virginia Woolf",
+    "dica_categoria": "Escritora"
+  },
+  {
+    "id": 11,
+    "palavra": "José Saramago",
+    "dica_categoria": "Escritor Português"
+  },
+  {
+    "id": 12,
+    "palavra": "Sophia de Mello Breyner",
+    "dica_categoria": "Escritora Portuguesa"
+  },
+  {
+    "id": 13,
+    "palavra": "Salvador Dalí",
+    "dica_categoria": "Pintor"
+  },
+  {
+    "id": 14,
+    "palavra": "Edvard Munch",
+    "dica_categoria": "Pintor"
+  },
+  {
+    "id": 15,
+    "palavra": "Claude Monet",
+    "dica_categoria": "Pintor"
+  },
+  {
+    "id": 16,
+    "palavra": "Johannes Gutenberg",
+    "dica_categoria": "Inventor"
+  },
+  {
+    "id": 17,
+    "palavra": "Nikola Tesla",
+    "dica_categoria": "Inventor"
+  },
+  {
+    "id": 18,
+    "palavra": "Marco Polo",
+    "dica_categoria": "Explorador"
+  },
+  {
+    "id": 19,
+    "palavra": "Fernão de Magalhães",
+    "dica_categoria": "Navegador"
+  },
+  {
+    "id": 20,
+    "palavra": "Bartolomeu Dias",
+    "dica_categoria": "Navegador"
+  },
+  {
+    "id": 21,
+    "palavra": "Marquês de Pombal",
+    "dica_categoria": "Figura Histórica Portuguesa"
+  },
+  {
+    "id": 22,
+    "palavra": "D. Afonso Henriques",
+    "dica_categoria": "Rei de Portugal"
+  },
+  {
+    "id": 23,
+    "palavra": "Padeira de Aljubarrota",
+    "dica_categoria": "Figura Histórica Portuguesa"
+  },
+  {
+    "id": 24,
+    "palavra": "Sun Tzu",
+    "dica_categoria": "Estratega / Escritor"
+  },
+  {
+    "id": 25,
+    "palavra": "Gengis Khan",
+    "dica_categoria": "Figura Histórica"
+  },
+  {
+    "id": 26,
+    "palavra": "Aníbal Barca",
+    "dica_categoria": "General"
+  },
+  {
+    "id": 27,
+    "palavra": "Sísifo",
+    "dica_categoria": "Mitologia Grega"
+  },
+  {
+    "id": 28,
+    "palavra": "Ícaro",
+    "dica_categoria": "Mitologia Grega"
+  },
+  {
+    "id": 29,
+    "palavra": "Medusa",
+    "dica_categoria": "Mitologia Grega"
+  },
+  {
+    "id": 30,
+    "palavra": "Anúbis",
+    "dica_categoria": "Mitologia Egípcia"
+  },
+  {
+    "id": 31,
+    "palavra": "Odin",
+    "dica_categoria": "Mitologia Nórdica"
+  },
+  {
+    "id": 32,
+    "palavra": "Teseu",
+    "dica_categoria": "Mitologia Grega"
+  },
+  {
+    "id": 33,
+    "palavra": "Buraco negro",
+    "dica_categoria": "Fenómeno Espacial"
+  },
+  {
+    "id": 34,
+    "palavra": "Telescópio James Webb",
+    "dica_categoria": "Tecnologia Espacial"
+  },
+  {
+    "id": 35,
+    "palavra": "Pêndulo de Foucault",
+    "dica_categoria": "Instrumento Científico"
+  },
+  {
+    "id": 36,
+    "palavra": "Sismógrafo",
+    "dica_categoria": "Instrumento"
+  },
+  {
+    "id": 37,
+    "palavra": "Estetoscópio",
+    "dica_categoria": "Instrumento Médico"
+  },
+  {
+    "id": 38,
+    "palavra": "Balança de precisão",
+    "dica_categoria": "Instrumento"
+  },
+  {
+    "id": 39,
+    "palavra": "Astrolábio",
+    "dica_categoria": "Instrumento Náutico"
+  },
+  {
+    "id": 40,
+    "palavra": "Sextante",
+    "dica_categoria": "Instrumento Náutico"
+  },
+  {
+    "id": 41,
+    "palavra": "Papiro",
+    "dica_categoria": "Objeto Histórico"
+  },
+  {
+    "id": 42,
+    "palavra": "Pedra de Roseta",
+    "dica_categoria": "Artefacto Histórico"
+  },
+  {
+    "id": 43,
+    "palavra": "Cavalo de Troia",
+    "dica_categoria": "Mitologia / História"
+  },
+  {
+    "id": 44,
+    "palavra": "Taj Mahal",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 45,
+    "palavra": "Machu Picchu",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 46,
+    "palavra": "Petra",
+    "dica_categoria": "Cidade Antiga"
+  },
+  {
+    "id": 47,
+    "palavra": "Acrópole de Atenas",
+    "dica_categoria": "Monumento"
+  },
+  {
+    "id": 48,
+    "palavra": "Ilha da Páscoa (Moais)",
+    "dica_categoria": "Lugar / Monumento"
+  },
+  {
+    "id": 49,
+    "palavra": "Cabo das Tormentas",
+    "dica_categoria": "Lugar Histórico"
+  },
+  {
+    "id": 50,
+    "palavra": "Canal do Panamá",
+    "dica_categoria": "Engenharia / Lugar"
+  }
+]

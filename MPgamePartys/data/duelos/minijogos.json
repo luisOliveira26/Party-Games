@@ -1,0 +1,242 @@
+[
+  {
+    "id": "math_wiz",
+    "nome": "As da Matemática (Math Wiz)",
+    "categoria": "logica",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "math_wiz",
+    "regras": [
+      "O árbitro gera uma conta rápida no ecrã e lê-a em voz alta (ou mostra a ambos ao mesmo tempo).",
+      "O primeiro duelista a gritar a resposta certa vence de imediato.",
+      "Atenção: quem disser um número errado dá logo a vitória ao adversário!"
+    ]
+  },
+  {
+    "id": "silent_count",
+    "nome": "Contagem Silenciosa (Silent Count)",
+    "categoria": "logica",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "silent_count",
+    "regras": [
+      "O árbitro inicia o temporizador oculto e para-o quando quiser (entre 7 e 20 segundos) sem avisar.",
+      "Os dois duelistas dizem em segredo ou ao mesmo tempo quantos segundos acham que passaram.",
+      "O árbitro revela o tempo real — ganha quem fizer a estimativa mais próxima!"
+    ]
+  },
+  {
+    "id": "alvo_exato",
+    "nome": "Alvo Exato",
+    "categoria": "logica",
+    "duracao_seg": 60,
+    "tipo_ferramenta": "alvo_exato",
+    "regras": [
+      "O árbitro define o número alvo gerado pela app e os incrementos permitidos (+1, +2 ou +3).",
+      "Os duelistas alternam escolhendo quanto somam ao total atual.",
+      "Ganha quem acertar exatamente no número alvo (quem ultrapassar perde de imediato)."
+    ]
+  },
+  {
+    "id": "estimativa",
+    "nome": "Estimativa Relâmpago",
+    "categoria": "logica",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "estimativa",
+    "regras": [
+      "O árbitro lê a pergunta numérica de ordem de grandeza.",
+      "Cada duelista tem 5 segundos para dizer o seu palpite (sem repetir o número do rival).",
+      "O árbitro revela o valor real — vence quem tiver o menor erro absoluto!"
+    ]
+  },
+  {
+    "id": "par_impar",
+    "nome": "Par ou Ímpar Mental",
+    "categoria": "logica",
+    "duracao_seg": 40,
+    "tipo_ferramenta": "par_impar",
+    "regras": [
+      "Um duelista fica com «PAR» e o outro com «ÍMPAR».",
+      "O árbitro lê a operação mental rápida; ambos calculam de cabeça e têm 5 segundos para confirmar se o resultado é Par ou Ímpar.",
+      "Se só um acertar o resultado real da conta, vence; se ambos acertarem, ganha quem respondeu primeiro!"
+    ]
+  },
+  {
+    "id": "memory_digits",
+    "nome": "Falha na Memória (Memory Glitch)",
+    "categoria": "memoria",
+    "duracao_seg": 60,
+    "tipo_ferramenta": "memory_digits",
+    "regras": [
+      "A app mostra uma sequência de 15 dígitos durante exatamente 10 segundos.",
+      "Quando desaparecer, os dois duelistas apontam ou ditam às escondidas os dígitos que se lembram.",
+      "O árbitro revela a sequência e compara posição a posição — vence quem acertar mais dígitos!"
+    ]
+  },
+  {
+    "id": "what_changed",
+    "nome": "O Que Mudou?",
+    "categoria": "memoria",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "what_changed",
+    "regras": [
+      "Os duelistas observam a grelha de 8 ícones/palavras durante 8 segundos.",
+      "O ecrã atualiza com 1 elemento alterado ou removido.",
+      "O primeiro duelista a identificar corretamente o que mudou vence o duelo!"
+    ]
+  },
+  {
+    "id": "reverse_seq",
+    "nome": "Sequência Invertida",
+    "categoria": "memoria",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "reverse_seq",
+    "regras": [
+      "A app mostra 6 palavras/cores em fila durante 6 segundos.",
+      "Quando ocultarem, cada duelista (começa quem tem menos moedas) tenta recitar a sequência do fim para o início.",
+      "Ganha quem recitar mais elementos certos pela ordem invertida sem errar!"
+    ]
+  },
+  {
+    "id": "spot_intruder",
+    "nome": "Caça ao Intruso",
+    "categoria": "memoria",
+    "duracao_seg": 40,
+    "tipo_ferramenta": "spot_intruder",
+    "regras": [
+      "O árbitro coloca o telemóvel à vista dos dois duelistas com uma grelha de 16 itens.",
+      "Existe exatamente 1 intruso (ou elemento repetido) escondido no meio da grelha.",
+      "O primeiro a apontar e dizer o intruso certo vence — um palpite errado entrega a vitória ao rival!"
+    ]
+  },
+  {
+    "id": "echo_5s",
+    "nome": "Eco de 5 Segundos",
+    "categoria": "memoria",
+    "duracao_seg": 60,
+    "tipo_ferramenta": "echo_5s",
+    "regras": [
+      "O árbitro lê a palavra inicial. O Jogador A repete-a e acrescenta +1 palavra nova.",
+      "O Jogador B repete toda a cadeia por ordem e acrescenta mais uma, com 5 segundos por turno.",
+      "Quem trocar a ordem, esquecer uma palavra ou deixar acabar os 5 segundos perde!"
+    ]
+  },
+  {
+    "id": "two_truths",
+    "nome": "2 Verdades, 1 Mentira (Express)",
+    "categoria": "bluff",
+    "duracao_seg": 60,
+    "tipo_ferramenta": "two_truths",
+    "regras": [
+      "O Jogador A tem 15 segundos para dizer 2 verdades e 1 mentira sobre si próprio.",
+      "O Jogador B tem 10 segundos para apontar qual é a mentira.",
+      "Se o Jogador B acertar na mentira, vence! Se cair no bluff, vence o Jogador A."
+    ]
+  },
+  {
+    "id": "prophet",
+    "nome": "O Profeta (The Prophet)",
+    "categoria": "bluff",
+    "duracao_seg": 75,
+    "tipo_ferramenta": "prophet",
+    "regras": [
+      "Jogam-se 2 rondas rápidas de leitura social (ex.: esconder uma moeda numa mão ou escolher Par/Ímpar com os dedos).",
+      "Em cada ronda, um duelista tenta enganar e o outro tenta ler os «tells» e adivinhar.",
+      "Quem somar mais rondas certas vence (em caso de empate 1–1, faz-se morte súbita)."
+    ]
+  },
+  {
+    "id": "word_auction",
+    "nome": "Leilão de Palavras",
+    "categoria": "bluff",
+    "duracao_seg": 60,
+    "tipo_ferramenta": "word_auction",
+    "regras": [
+      "O árbitro revela a categoria. Os duelistas licitam quantos itens conseguem dizer em 15 segundos (ex.: «Consigo 5!», «Consigo 7!»).",
+      "Quando um deles disser «Prova-o!», quem fez a licitação mais alta tem 15 segundos para cumprir.",
+      "Se conseguir atingir o número prometido sem repetir, vence; se falhar, vence o rival!"
+    ]
+  },
+  {
+    "id": "higher_lower",
+    "nome": "Preço Certo / Higher-Lower Social",
+    "categoria": "bluff",
+    "duracao_seg": 60,
+    "tipo_ferramenta": "higher_lower",
+    "regras": [
+      "O árbitro lê a pergunta ou dilema sobre o grupo presente na sala.",
+      "Cada duelista tem 15 segundos para defender o seu argumento ou estimativa perante a mesa.",
+      "A mesa faz um voto rápido de braço no ar — quem convencer a maioria vence o duelo!"
+    ]
+  },
+  {
+    "id": "blind_10s",
+    "nome": "Mentiroso do Cronómetro",
+    "categoria": "bluff",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "blind_10s",
+    "regras": [
+      "Cada duelista joga à vez sem olhar para o ecrã. O árbitro inicia o cronómetro oculto.",
+      "O duelista conta 10 segundos na cabeça e grita «STOP!» quando achar que chegou exatamente aos 10,00s.",
+      "A app compara os dois tempos e coroa automaticamente quem ficou mais perto dos 10 segundos!"
+    ]
+  },
+  {
+    "id": "ping_pong",
+    "nome": "Ping-Pong de Categoria",
+    "categoria": "ritmo",
+    "duracao_seg": 60,
+    "tipo_ferramenta": "ping_pong",
+    "regras": [
+      "O árbitro lê a categoria sorteada e inicia o turno de 3 segundos.",
+      "Os duelistas respondem alternadamente sem repetir palavras. A cada resposta válida, o árbitro toca em «Trocar Turno».",
+      "Quem hesitar mais de 3 segundos, repetir ou falhar a categoria perde!"
+    ]
+  },
+  {
+    "id": "forbidden_letter",
+    "nome": "Letra Proibida",
+    "categoria": "ritmo",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "forbidden_letter",
+    "regras": [
+      "A app sorteia uma letra proibida. Cada duelista enfrenta 20 segundos de perguntas rápidas feitas pelo árbitro.",
+      "As respostas têm de fazer sentido e nunca podem conter a letra proibida.",
+      "Quem aguentar mais tempo (ou cometer menos falhas) vence o duelo!"
+    ]
+  },
+  {
+    "id": "chain_assoc",
+    "nome": "Associação em Cadeia",
+    "categoria": "ritmo",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "chain_assoc",
+    "regras": [
+      "O árbitro diz a palavra inicial. Os duelistas têm apenas 2 segundos por turno para dizer uma palavra associada à anterior.",
+      "Não se pode repetir palavras já ditas; em caso de dúvida na ligação, a mesa valida.",
+      "Quem bloquear ou estourar os 2 segundos perde imediatamente!"
+    ]
+  },
+  {
+    "id": "acronym",
+    "nome": "Abreviatura / Acrónimo",
+    "categoria": "ritmo",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "acronym",
+    "regras": [
+      "A app gera uma sigla aleatória de 3 letras e inicia 15 segundos de preparação.",
+      "Cada duelista apresenta o significado que inventou para a sigla.",
+      "A mesa vota na definição mais plausível ou mais engraçada — essa pessoa vence!"
+    ]
+  },
+  {
+    "id": "five_seconds",
+    "nome": "Duelo de Rimas / 5 Segundos",
+    "categoria": "ritmo",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "five_seconds",
+    "regras": [
+      "O árbitro lê o desafio «Nomeia 3 coisas que...» e dispara o cronómetro real de 5 segundos.",
+      "Se o primeiro duelista cumprir em 5s, sorteia-se novo desafio para o adversário.",
+      "Quem falhar primeiro a completar os 3 itens dentro dos 5 segundos perde!"
+    ]
+  }
+]

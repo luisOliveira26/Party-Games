@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "pergunta": "O que significa o símbolo de um triângulo com uma linha horizontal dentro nas etiquetas da roupa?",
+    "resposta": "Não passar a ferro (ou atenção ao ferro)."
+  },
+  {
+    "id": 2,
+    "pergunta": "Na reciclagem em Portugal, em que ecoponto se coloca uma embalagem de leite (Tetra Pak)?",
+    "resposta": "Ecoponto amarelo."
+  },
+  {
+    "id": 3,
+    "pergunta": "Em que ecoponto se colocam os frascos de vidro de compota (sem tampa)?",
+    "resposta": "Ecoponto verde."
+  },
+  {
+    "id": 4,
+    "pergunta": "Em que ecoponto se coloca um jornal ou uma caixa de cartão limpa?",
+    "resposta": "Ecoponto azul."
+  },
+  {
+    "id": 5,
+    "pergunta": "Para que lado se costuma rodar uma torneira ou uma tampa de garrafa padrão para a fechar?",
+    "resposta": "Para a direita (sentido dos ponteiros do relógio)."
+  },
+  {
+    "id": 6,
+    "pergunta": "A que temperatura aproximada deve estar o frigorífico para conservar bem os alimentos?",
+    "resposta": "Entre 1 °C e 5 °C (tipicamente cerca de 4 °C)."
+  },
+  {
+    "id": 7,
+    "pergunta": "Qual é o número europeu de emergência médica, polícia e bombeiros em Portugal?",
+    "resposta": "112."
+  },
+  {
+    "id": 8,
+    "pergunta": "Que produto caseiro muito comum (ácido) é usado frequentemente para limpar calcário da chaleira?",
+    "resposta": "Vinagre branco."
+  },
+  {
+    "id": 9,
+    "pergunta": "Na estrada, o que significa um sinal de trânsito redondo com borda vermelha e fundo branco com uma seta para cima riscada ou um carro?",
+    "resposta": "Proibição (ex.: proibido ultrapassar / acesso proibido)."
+  },
+  {
+    "id": 10,
+    "pergunta": "Em Portugal, de que cor é geralmente o fundo dos sinais de direção nas autoestradas?",
+    "resposta": "Azul."
+  },
+  {
+    "id": 11,
+    "pergunta": "De que cor é geralmente o fundo dos sinais de direção nas estradas nacionais?",
+    "resposta": "Branco."
+  },
+  {
+    "id": 12,
+    "pergunta": "Qual é a voltagem padrão das tomadas elétricas domésticas em Portugal?",
+    "resposta": "230 V (220–240 V)."
+  },
+  {
+    "id": 13,
+    "pergunta": "Que lado da escada rolante se costuma deixar livre para quem quer passar com pressa?",
+    "resposta": "O lado esquerdo."
+  },
+  {
+    "id": 14,
+    "pergunta": "Para que serve a pequena aba de plástico na tampa de algumas garrafas de detergente ou óleo?",
+    "resposta": "Para dosear ou impedir derrames / abrir o selo."
+  },
+  {
+    "id": 15,
+    "pergunta": "Qual é o primeiro passo seguro antes de mudar uma lâmpada em casa?",
+    "resposta": "Desligar o interruptor (ou a luz no quadro elétrico)."
+  },
+  {
+    "id": 16,
+    "pergunta": "Que alimento básico se deve guardar fora do frigorífico para não perder a textura e não ficar mole rápido?",
+    "resposta": "Pão (também batatas, cebolas ou tomates inteiros)."
+  },
+  {
+    "id": 17,
+    "pergunta": "O que indica o prazo 'Consumir de preferência antes de…' num pacote de massa ou arroz?",
+    "resposta": "Qualidade ótima (ainda costuma ser seguro depois se estiver bem conservado)."
+  },
+  {
+    "id": 18,
+    "pergunta": "O que indica o prazo 'Consumir até…' num iogurte ou carne fresca?",
+    "resposta": "Data limite de segurança alimentar (não se deve consumir depois)."
+  },
+  {
+    "id": 19,
+    "pergunta": "Em Portugal, em que sentido se deve circular nas rotundas?",
+    "resposta": "No sentido contrário ao dos ponteiros do relógio (pela direita)."
+  },
+  {
+    "id": 20,
+    "pergunta": "Que cor de luz no semáforo indica que se deve abrandar e parar se for seguro?",
+    "resposta": "Amarelo."
+  },
+  {
+    "id": 21,
+    "pergunta": "Em casa, qual é a forma mais eficiente de secar roupa no inverno sem máquina de secar?",
+    "resposta": "Num estendal num local arejado/ventilado."
+  },
+  {
+    "id": 22,
+    "pergunta": "Que lado de uma chave normalmente aponta para cima quando a inserimos numa fechadura padrão em Portugal?",
+    "resposta": "Depende da fechadura, mas normalmente o lado com os dentes para baixo (ou conforme o canhão)."
+  },
+  {
+    "id": 23,
+    "pergunta": "Qual é o objetivo do modo 'avião' no telemóvel durante um voo?",
+    "resposta": "Desligar as ligações sem fios (rede móvel, Wi-Fi e Bluetooth)."
+  },
+  {
+    "id": 24,
+    "pergunta": "Em que contentor se devem colocar as pilhas usadas?",
+    "resposta": "Pilhão (ou ponto de recolha específico em supermercados)."
+  },
+  {
+    "id": 25,
+    "pergunta": "Em que local se devem entregar medicamentos fora de prazo em Portugal?",
+    "resposta": "Na farmácia."
+  },
+  {
+    "id": 26,
+    "pergunta": "Para que serve a tira metálica ou de papel no topo de uma caixa de película aderente ou papel de alumínio?",
+    "resposta": "Para cortar a folha facilmente."
+  },
+  {
+    "id": 27,
+    "pergunta": "Qual é a forma correta de apagar um pequeno fogo de óleo numa frigideira?",
+    "resposta": "Tapar com uma tampa ou pano húmido (nunca usar água)."
+  },
+  {
+    "id": 28,
+    "pergunta": "Que botão do comando da televisão ou do telemóvel permite tirar imediatamente o som?",
+    "resposta": "Mute (símbolo de altifalante riscado)."
+  },
+  {
+    "id": 29,
+    "pergunta": "O que significa um cadeado fechado na barra de endereços do navegador de internet?",
+    "resposta": "Ligação segura/encriptada (HTTPS)."
+  },
+  {
+    "id": 30,
+    "pergunta": "Que cor têm normalmente os ecopontos para resíduos orgânicos (biorresíduos) em muitos municípios portugueses?",
+    "resposta": "Castanho."
+  },
+  {
+    "id": 31,
+    "pergunta": "Qual é o nome do cartão usado em Portugal para pagar compras e levantar dinheiro no Multibanco?",
+    "resposta": "Cartão de débito (Multibanco)."
+  },
+  {
+    "id": 32,
+    "pergunta": "Que documento oficial de identificação é obrigatório em Portugal para cidadãos nacionais?",
+    "resposta": "Cartão de Cidadão."
+  },
+  {
+    "id": 33,
+    "pergunta": "Em que período do ano se muda a hora para o horário de verão em Portugal?",
+    "resposta": "Último domingo de março."
+  },
+  {
+    "id": 34,
+    "pergunta": "Em que período do ano se muda a hora para o horário de inverno em Portugal?",
+    "resposta": "Último domingo de outubro."
+  },
+  {
+    "id": 35,
+    "pergunta": "No supermercado, o que significa o código 'PREÇO/KG' na etiqueta da prateleira?",
+    "resposta": "O preço por quilograma, útil para comparar embalagens diferentes."
+  },
+  {
+    "id": 36,
+    "pergunta": "Que eletrodoméstico da cozinha consome geralmente mais energia se estiver ligado por longos períodos?",
+    "resposta": "Forno elétrico ou máquina de secar roupa."
+  },
+  {
+    "id": 37,
+    "pergunta": "Para que serve o pequeno orifício no topo de muitas tampas de canetas esferográficas?",
+    "resposta": "Por segurança (evitar asfixia em caso de ingestão) e igualar a pressão."
+  },
+  {
+    "id": 38,
+    "pergunta": "Em casa, qual é a posição mais económica para o termóstato do aquecimento no inverno?",
+    "resposta": "Entre 19 °C e 21 °C."
+  },
+  {
+    "id": 39,
+    "pergunta": "Que tecla no computador permite apagar o carácter à esquerda do cursor?",
+    "resposta": "Backspace."
+  },
+  {
+    "id": 40,
+    "pergunta": "Que atalho de teclado no Windows serve para copiar um texto selecionado?",
+    "resposta": "Ctrl + C."
+  },
+  {
+    "id": 41,
+    "pergunta": "Que atalho de teclado no Windows serve para colar um texto copiado?",
+    "resposta": "Ctrl + V."
+  },
+  {
+    "id": 42,
+    "pergunta": "Que atalho de teclado no Windows serve para desfazer a última ação?",
+    "resposta": "Ctrl + Z."
+  },
+  {
+    "id": 43,
+    "pergunta": "No telemóvel, o que significa o ícone de uma lua crescente?",
+    "resposta": "Modo 'Não incomodar' (ou modo escuro/noturno)."
+  },
+  {
+    "id": 44,
+    "pergunta": "Para que serve a pequena aba de plástico na parte de trás dos sacos de pão de forma ou nos frascos?",
+    "resposta": "Fechar/vedar o saco ou manter a frescura."
+  },
+  {
+    "id": 45,
+    "pergunta": "Na lavagem da roupa, que temperatura de água é normalmente suficiente para roupa pouco suja e poupa energia?",
+    "resposta": "30 °C (ou água fria)."
+  },
+  {
+    "id": 46,
+    "pergunta": "Em Portugal, qual é a taxa de velocidade máxima geral dentro das localidades para automóveis ligeiros?",
+    "resposta": "50 km/h."
+  },
+  {
+    "id": 47,
+    "pergunta": "Em Portugal, qual é a velocidade máxima geral nas autoestradas para automóveis ligeiros?",
+    "resposta": "120 km/h."
+  },
+  {
+    "id": 48,
+    "pergunta": "Que documento é necessário mostrar no aeroporto para embarcar num voo dentro do espaço Schengen?",
+    "resposta": "Cartão de Cidadão (ou Passaporte)."
+  },
+  {
+    "id": 49,
+    "pergunta": "O que indica a luz vermelha intermitente no painel de um carro em forma de bateria?",
+    "resposta": "Problema no sistema de carregamento/bateria ou alternador."
+  },
+  {
+    "id": 50,
+    "pergunta": "Que botão no micro-ondas serve habitualmente para descongelar alimentos?",
+    "resposta": "Botão 'Defrost' (ou ícone de floco de neve/gotas)."
+  }
+]

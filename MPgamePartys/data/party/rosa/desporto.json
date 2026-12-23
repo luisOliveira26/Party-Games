@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "palavra": "Penálti",
+    "proibidas": [
+      "Falta",
+      "Área",
+      "Guarda-redes",
+      "Golo"
+    ]
+  },
+  {
+    "id": 2,
+    "palavra": "Fora de jogo",
+    "proibidas": [
+      "Árbitro",
+      "Bandeira",
+      "Defesa",
+      "Linha"
+    ]
+  },
+  {
+    "id": 3,
+    "palavra": "Cartão vermelho",
+    "proibidas": [
+      "Expulsão",
+      "Árbitro",
+      "Falta",
+      "Sair"
+    ]
+  },
+  {
+    "id": 4,
+    "palavra": "Guarda-redes",
+    "proibidas": [
+      "Luvas",
+      "Baliza",
+      "Defender",
+      "Golo"
+    ]
+  },
+  {
+    "id": 5,
+    "palavra": "Árbitro",
+    "proibidas": [
+      "Apito",
+      "Falta",
+      "Cartão",
+      "Regras"
+    ]
+  },
+  {
+    "id": 6,
+    "palavra": "Canto",
+    "proibidas": [
+      "Futebol",
+      "Bandeira",
+      "Cabecear",
+      "Linha"
+    ]
+  },
+  {
+    "id": 7,
+    "palavra": "Estádio",
+    "proibidas": [
+      "Bancada",
+      "Relvado",
+      "Adepto",
+      "Jogo"
+    ]
+  },
+  {
+    "id": 8,
+    "palavra": "Claque",
+    "proibidas": [
+      "Cantar",
+      "Apoiar",
+      "Equipa",
+      "Estádio"
+    ]
+  },
+  {
+    "id": 9,
+    "palavra": "Basquetebol",
+    "proibidas": [
+      "Cesto",
+      "Driblar",
+      "Lançar",
+      "NBA"
+    ]
+  },
+  {
+    "id": 10,
+    "palavra": "Afundanço",
+    "proibidas": [
+      "Cesto",
+      "Saltar",
+      "Alto",
+      "Basquetebol"
+    ]
+  },
+  {
+    "id": 11,
+    "palavra": "Voleibol",
+    "proibidas": [
+      "Rede",
+      "Mãos",
+      "Smash",
+      "Praia"
+    ]
+  },
+  {
+    "id": 12,
+    "palavra": "Ténis",
+    "proibidas": [
+      "Raquete",
+      "Rede",
+      "Bola",
+      "Wimbledon"
+    ]
+  },
+  {
+    "id": 13,
+    "palavra": "Padel",
+    "proibidas": [
+      "Vidro",
+      "Raquete",
+      "Duplas",
+      "Ténis"
+    ]
+  },
+  {
+    "id": 14,
+    "palavra": "Badminton",
+    "proibidas": [
+      "Volante",
+      "Raquete",
+      "Rede",
+      "Penas"
+    ]
+  },
+  {
+    "id": 15,
+    "palavra": "Ping-pong",
+    "proibidas": [
+      "Mesa",
+      "Raquete",
+      "Pequena",
+      "Ténis"
+    ]
+  },
+  {
+    "id": 16,
+    "palavra": "Natação",
+    "proibidas": [
+      "Piscina",
+      "Água",
+      "Touca",
+      "Óculos"
+    ]
+  },
+  {
+    "id": 17,
+    "palavra": "Surf",
+    "proibidas": [
+      "Prancha",
+      "Onda",
+      "Mar",
+      "Praia"
+    ]
+  },
+  {
+    "id": 18,
+    "palavra": "Bodyboard",
+    "proibidas": [
+      "Onda",
+      "Prancha",
+      "Mar",
+      "Barbatanas"
+    ]
+  },
+  {
+    "id": 19,
+    "palavra": "Canoagem",
+    "proibidas": [
+      "Remo",
+      "Rio",
+      "Barco",
+      "Água"
+    ]
+  },
+  {
+    "id": 20,
+    "palavra": "Ciclismo",
+    "proibidas": [
+      "Bicicleta",
+      "Pedalar",
+      "Capacete",
+      "Corrida"
+    ]
+  },
+  {
+    "id": 21,
+    "palavra": "Fórmula 1",
+    "proibidas": [
+      "Carro",
+      "Rápido",
+      "Pista",
+      "Voltas"
+    ]
+  },
+  {
+    "id": 22,
+    "palavra": "Boxe",
+    "proibidas": [
+      "Luvas",
+      "Ringue",
+      "Soco",
+      "Nocaute"
+    ]
+  },
+  {
+    "id": 23,
+    "palavra": "Karaté",
+    "proibidas": [
+      "Cinto",
+      "Arte marcial",
+      "Pontapé",
+      "Japão"
+    ]
+  },
+  {
+    "id": 24,
+    "palavra": "Judo",
+    "proibidas": [
+      "Quimono",
+      "Queda",
+      "Tatami",
+      "Cinto"
+    ]
+  },
+  {
+    "id": 25,
+    "palavra": "Esgrima",
+    "proibidas": [
+      "Espada",
+      "Máscara",
+      "Tocar",
+      "Branco"
+    ]
+  },
+  {
+    "id": 26,
+    "palavra": "Golfe",
+    "proibidas": [
+      "Buraco",
+      "Taco",
+      "Bola",
+      "Verde"
+    ]
+  },
+  {
+    "id": 27,
+    "palavra": "Bowling",
+    "proibidas": [
+      "Pinos",
+      "Bola",
+      "Strike",
+      "Pista"
+    ]
+  },
+  {
+    "id": 28,
+    "palavra": "Bilhar",
+    "proibidas": [
+      "Taco",
+      "Bolas",
+      "Mesa",
+      "Buracos"
+    ]
+  },
+  {
+    "id": 29,
+    "palavra": "Ginástica",
+    "proibidas": [
+      "Mortal",
+      "Argolas",
+      "Flexibilidade",
+      "Solo"
+    ]
+  },
+  {
+    "id": 30,
+    "palavra": "Atletismo",
+    "proibidas": [
+      "Correr",
+      "Pista",
+      "Saltar",
+      "Lançar"
+    ]
+  },
+  {
+    "id": 31,
+    "palavra": "Maratona",
+    "proibidas": [
+      "Correr",
+      "42",
+      "Km",
+      "Longo"
+    ]
+  },
+  {
+    "id": 32,
+    "palavra": "Escalada",
+    "proibidas": [
+      "Parede",
+      "Subir",
+      "Corda",
+      "Montanha"
+    ]
+  },
+  {
+    "id": 33,
+    "palavra": "Esqui",
+    "proibidas": [
+      "Neve",
+      "Bastões",
+      "Montanha",
+      "Descer"
+    ]
+  },
+  {
+    "id": 34,
+    "palavra": "Snowboard",
+    "proibidas": [
+      "Neve",
+      "Prancha",
+      "Montanha",
+      "Inverno"
+    ]
+  },
+  {
+    "id": 35,
+    "palavra": "Skate",
+    "proibidas": [
+      "Rodas",
+      "Prancha",
+      "Rua",
+      "Manobra"
+    ]
+  },
+  {
+    "id": 36,
+    "palavra": "Patins",
+    "proibidas": [
+      "Rodas",
+      "Gelo",
+      "Calçar",
+      "Deslizar"
+    ]
+  },
+  {
+    "id": 37,
+    "palavra": "Râguebi",
+    "proibidas": [
+      "Ovo",
+      "Placagem",
+      "Ensaio",
+      "Bola"
+    ]
+  },
+  {
+    "id": 38,
+    "palavra": "Futsal",
+    "proibidas": [
+      "Pavilhão",
+      "Cinco",
+      "Futebol",
+      "Bola"
+    ]
+  },
+  {
+    "id": 39,
+    "palavra": "Andebol",
+    "proibidas": [
+      "Mão",
+      "Baliza",
+      "Sete",
+      "Bola"
+    ]
+  },
+  {
+    "id": 40,
+    "palavra": "Hóquei em patins",
+    "proibidas": [
+      "Stick",
+      "Patins",
+      "Bola",
+      "Baliza"
+    ]
+  },
+  {
+    "id": 41,
+    "palavra": "Tiro com arco",
+    "proibidas": [
+      "Flecha",
+      "Alvo",
+      "Arco",
+      "Corda"
+    ]
+  },
+  {
+    "id": 42,
+    "palavra": "Yoga",
+    "proibidas": [
+      "Tapete",
+      "Postura",
+      "Respirar",
+      "Alongar"
+    ]
+  },
+  {
+    "id": 43,
+    "palavra": "CrossFit",
+    "proibidas": [
+      "Ginásio",
+      "Pesos",
+      "Treino",
+      "Intenso"
+    ]
+  },
+  {
+    "id": 44,
+    "palavra": "Camping",
+    "proibidas": [
+      "Tenda",
+      "Natureza",
+      "Fogueira",
+      "Dormir"
+    ]
+  },
+  {
+    "id": 45,
+    "palavra": "Pesca",
+    "proibidas": [
+      "Cana",
+      "Peixe",
+      "Anzol",
+      "Rio"
+    ]
+  },
+  {
+    "id": 46,
+    "palavra": "Mergulho",
+    "proibidas": [
+      "Oxigénio",
+      "Máscara",
+      "Mar",
+      "Fundo"
+    ]
+  },
+  {
+    "id": 47,
+    "palavra": "Paraquedismo",
+    "proibidas": [
+      "Avião",
+      "Saltar",
+      "Céu",
+      "Abrir"
+    ]
+  },
+  {
+    "id": 48,
+    "palavra": "Medalha",
+    "proibidas": [
+      "Ouro",
+      "Prata",
+      "Bronze",
+      "Pódio"
+    ]
+  },
+  {
+    "id": 49,
+    "palavra": "Troféu",
+    "proibidas": [
+      "Taça",
+      "Ganhar",
+      "Campeão",
+      "Prémio"
+    ]
+  },
+  {
+    "id": 50,
+    "palavra": "Apito",
+    "proibidas": [
+      "Árbitro",
+      "Som",
+      "Soprar",
+      "Parar"
+    ]
+  }
+]

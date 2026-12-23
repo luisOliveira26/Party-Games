@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Qual é o maior animal terrestre do mundo?",
+    "resposta": "Elefante-africano."
+  },
+  {
+    "id": 2,
+    "pergunta": "Qual é o único mamífero capaz de voar verdadeiramente?",
+    "resposta": "Morcego."
+  },
+  {
+    "id": 3,
+    "pergunta": "Quantas patas tem uma aranha?",
+    "resposta": "8 patas."
+  },
+  {
+    "id": 4,
+    "pergunta": "Qual é o animal mais alto do mundo?",
+    "resposta": "Girafa."
+  },
+  {
+    "id": 5,
+    "pergunta": "Como se chama o macho da abelha?",
+    "resposta": "Zangão."
+  },
+  {
+    "id": 6,
+    "pergunta": "Qual é a ave mais rápida do mundo em voo picado?",
+    "resposta": "Falcão-peregrino."
+  },
+  {
+    "id": 7,
+    "pergunta": "Quantos corações tem um polvo?",
+    "resposta": "3 corações."
+  },
+  {
+    "id": 8,
+    "pergunta": "Qual é o animal que muda de cor para se camuflar?",
+    "resposta": "Camaleão."
+  },
+  {
+    "id": 9,
+    "pergunta": "Como se chama a cria da vaca?",
+    "resposta": "Bezerro (ou vitela)."
+  },
+  {
+    "id": 10,
+    "pergunta": "Qual é o maior peixe do mundo?",
+    "resposta": "Tubarão-baleia."
+  },
+  {
+    "id": 11,
+    "pergunta": "De que país é originário o canguru?",
+    "resposta": "Austrália."
+  },
+  {
+    "id": 12,
+    "pergunta": "Qual é o animal conhecido como o 'Rei da Selva'?",
+    "resposta": "Leão."
+  },
+  {
+    "id": 13,
+    "pergunta": "Quantos estômagos (compartimentos) tem uma vaca?",
+    "resposta": "4."
+  },
+  {
+    "id": 14,
+    "pergunta": "Qual é o nome do grupo de lobos que vivem e caçam juntos?",
+    "resposta": "Alcateia."
+  },
+  {
+    "id": 15,
+    "pergunta": "Qual é o animal terrestre mais lento do mundo?",
+    "resposta": "Preguiça."
+  },
+  {
+    "id": 16,
+    "pergunta": "Que inseto produz mel?",
+    "resposta": "Abelha."
+  },
+  {
+    "id": 17,
+    "pergunta": "Como se chama o sono profundo de alguns animais durante o inverno?",
+    "resposta": "Hibernação."
+  },
+  {
+    "id": 18,
+    "pergunta": "Qual é a única ave capaz de voar para trás?",
+    "resposta": "Beija-flor (ou colibri)."
+  },
+  {
+    "id": 19,
+    "pergunta": "Qual é o animal símbolo da WWF (Fundo Mundial para a Natureza)?",
+    "resposta": "Panda-gigante."
+  },
+  {
+    "id": 20,
+    "pergunta": "De que cor é o sangue de um polvo?",
+    "resposta": "Azul."
+  },
+  {
+    "id": 21,
+    "pergunta": "Quantas patas tem um inseto?",
+    "resposta": "6 patas."
+  },
+  {
+    "id": 22,
+    "pergunta": "Qual é o maior felino do mundo?",
+    "resposta": "Tigre."
+  },
+  {
+    "id": 23,
+    "pergunta": "Como se chama a cria da ovelha?",
+    "resposta": "Cordeiro (ou borrego)."
+  },
+  {
+    "id": 24,
+    "pergunta": "Qual é o mamífero com a maior esperança média de vida?",
+    "resposta": "Baleia-da-Gronelândia (ou baleia-boreal)."
+  },
+  {
+    "id": 25,
+    "pergunta": "Que animal é famoso por carregar os seus filhos numa bolsa na barriga?",
+    "resposta": "Canguru (ou marsupiais como o coala)."
+  },
+  {
+    "id": 26,
+    "pergunta": "Qual é o nome da ciência que estuda os animais?",
+    "resposta": "Zoologia."
+  },
+  {
+    "id": 27,
+    "pergunta": "Qual é o maior réptil do mundo?",
+    "resposta": "Crocodilo-de-água-salgada."
+  },
+  {
+    "id": 28,
+    "pergunta": "De que cor é a pele de um urso polar por baixo do pelo branco?",
+    "resposta": "Preta."
+  },
+  {
+    "id": 29,
+    "pergunta": "Qual é o animal mais venenoso do mar conhecido como vespa-do-mar?",
+    "resposta": "Água-viva (medusa/cubomedusa)."
+  },
+  {
+    "id": 30,
+    "pergunta": "Como se chama o processo de transformação de uma lagarta em borboleta?",
+    "resposta": "Metamorfose."
+  },
+  {
+    "id": 31,
+    "pergunta": "Qual é o único animal que não consegue saltar entre os grandes mamíferos terrestres?",
+    "resposta": "Elefante."
+  },
+  {
+    "id": 32,
+    "pergunta": "Que ave é símbolo da paz?",
+    "resposta": "Pomba."
+  },
+  {
+    "id": 33,
+    "pergunta": "Quantos dentes tem um caracol aproximadamente (na rádula)?",
+    "resposta": "Milhares (entre 14 000 e 20 000)."
+  },
+  {
+    "id": 34,
+    "pergunta": "Qual é o nome do grupo de peixes que nadam juntos?",
+    "resposta": "Cardume."
+  },
+  {
+    "id": 35,
+    "pergunta": "Qual é o animal doméstico que ronrona?",
+    "resposta": "Gato."
+  },
+  {
+    "id": 36,
+    "pergunta": "Que animal põe os maiores ovos do mundo?",
+    "resposta": "Avestruz."
+  },
+  {
+    "id": 37,
+    "pergunta": "Qual é a língua mais comprida em proporção ao corpo no reino animal?",
+    "resposta": "Camaleão."
+  },
+  {
+    "id": 38,
+    "pergunta": "Como se chama a cria do cavalo?",
+    "resposta": "Potro (ou poldro)."
+  },
+  {
+    "id": 39,
+    "pergunta": "Qual é o mamífero marinho mais inteligente depois dos humanos?",
+    "resposta": "Golfinho."
+  },
+  {
+    "id": 40,
+    "pergunta": "Que animal constrói teias para apanhar insetos?",
+    "resposta": "Aranha."
+  },
+  {
+    "id": 41,
+    "pergunta": "Qual é o nome do grupo de leões?",
+    "resposta": "Bando (ou alcateia/manada, mas em Portugal usa-se geralmente bando)."
+  },
+  {
+    "id": 42,
+    "pergunta": "Que animal é famoso por dormir de pé?",
+    "resposta": "Cavalo (também elefante ou flamingo)."
+  },
+  {
+    "id": 43,
+    "pergunta": "Qual é o roedor mais pesado do mundo?",
+    "resposta": "Capivara."
+  },
+  {
+    "id": 44,
+    "pergunta": "De que cor são as riscas da pele de uma zebra?",
+    "resposta": "Pretas (com listras brancas)."
+  },
+  {
+    "id": 45,
+    "pergunta": "Qual é o animal que tem a mordida mais forte do reino animal?",
+    "resposta": "Crocodilo."
+  },
+  {
+    "id": 46,
+    "pergunta": "Que ave não voa e corre mais rápido que qualquer outra ave?",
+    "resposta": "Avestruz."
+  },
+  {
+    "id": 47,
+    "pergunta": "Qual é o nome do animal que tem bico de pato, cauda de castor e põe ovos?",
+    "resposta": "Ornitorrinco."
+  },
+  {
+    "id": 48,
+    "pergunta": "Como se chama a cria da cabra?",
+    "resposta": "Cabrito."
+  },
+  {
+    "id": 49,
+    "pergunta": "Qual é o único continente onde não existem cobras nativas?",
+    "resposta": "Antártida."
+  },
+  {
+    "id": 50,
+    "pergunta": "Que animal tem o olfato até cerca de 10 000 a 100 000 vezes mais apurado que o humano?",
+    "resposta": "Cão."
+  }
+]

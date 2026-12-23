@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "palavra": "Torre Eiffel",
+    "proibidas": [
+      "Paris",
+      "França",
+      "Ferro",
+      "Monumento"
+    ]
+  },
+  {
+    "id": 2,
+    "palavra": "Gravidade",
+    "proibidas": [
+      "Newton",
+      "Maçã",
+      "Cair",
+      "Terra"
+    ]
+  },
+  {
+    "id": 3,
+    "palavra": "Óscar",
+    "proibidas": [
+      "Cinema",
+      "Prémio",
+      "Estátua",
+      "Hollywood"
+    ]
+  },
+  {
+    "id": 4,
+    "palavra": "Mona Lisa",
+    "proibidas": [
+      "Da Vinci",
+      "Sorriso",
+      "Quadro",
+      "Louvre"
+    ]
+  },
+  {
+    "id": 5,
+    "palavra": "Coliseu",
+    "proibidas": [
+      "Roma",
+      "Gladiadores",
+      "Itália",
+      "Arena"
+    ]
+  },
+  {
+    "id": 6,
+    "palavra": "Pirâmides",
+    "proibidas": [
+      "Egito",
+      "Faraó",
+      "Deserto",
+      "Triângulo"
+    ]
+  },
+  {
+    "id": 7,
+    "palavra": "Muralha da China",
+    "proibidas": [
+      "Pedra",
+      "Ásia",
+      "Longa",
+      "Construção"
+    ]
+  },
+  {
+    "id": 8,
+    "palavra": "Estátua da Liberdade",
+    "proibidas": [
+      "Nova Iorque",
+      "EUA",
+      "Tocha",
+      "Verde"
+    ]
+  },
+  {
+    "id": 9,
+    "palavra": "Titanic",
+    "proibidas": [
+      "Navio",
+      "Iceberg",
+      "Afundar",
+      "Filme"
+    ]
+  },
+  {
+    "id": 10,
+    "palavra": "Bússola",
+    "proibidas": [
+      "Norte",
+      "Agulha",
+      "Orientação",
+      "Mapa"
+    ]
+  },
+  {
+    "id": 11,
+    "palavra": "Telescópio",
+    "proibidas": [
+      "Estrelas",
+      "Espaço",
+      "Longe",
+      "Observar"
+    ]
+  },
+  {
+    "id": 12,
+    "palavra": "Microscópio",
+    "proibidas": [
+      "Pequeno",
+      "Células",
+      "Laboratório",
+      "Lente"
+    ]
+  },
+  {
+    "id": 13,
+    "palavra": "Imprensa",
+    "proibidas": [
+      "Gutenberg",
+      "Livros",
+      "Papel",
+      "Jornal"
+    ]
+  },
+  {
+    "id": 14,
+    "palavra": "Eletricidade",
+    "proibidas": [
+      "Luz",
+      "Lâmpada",
+      "Energia",
+      "Fio"
+    ]
+  },
+  {
+    "id": 15,
+    "palavra": "Internet",
+    "proibidas": [
+      "Rede",
+      "Computador",
+      "Wi-Fi",
+      "Site"
+    ]
+  },
+  {
+    "id": 16,
+    "palavra": "Satélite",
+    "proibidas": [
+      "Espaço",
+      "Órbita",
+      "Terra",
+      "Sinal"
+    ]
+  },
+  {
+    "id": 17,
+    "palavra": "Foguetão",
+    "proibidas": [
+      "Espaço",
+      "Astronauta",
+      "Lua",
+      "Lançar"
+    ]
+  },
+  {
+    "id": 18,
+    "palavra": "Vulcão",
+    "proibidas": [
+      "Lava",
+      "Erupção",
+      "Magma",
+      "Montanha"
+    ]
+  },
+  {
+    "id": 19,
+    "palavra": "Terramoto",
+    "proibidas": [
+      "Tremer",
+      "Terra",
+      "Richter",
+      "Sismo"
+    ]
+  },
+  {
+    "id": 20,
+    "palavra": "Tsunami",
+    "proibidas": [
+      "Onda",
+      "Mar",
+      "Gigante",
+      "Água"
+    ]
+  },
+  {
+    "id": 21,
+    "palavra": "Fóssil",
+    "proibidas": [
+      "Dinossauro",
+      "Pedra",
+      "Antigo",
+      "Osso"
+    ]
+  },
+  {
+    "id": 22,
+    "palavra": "Dinossauro",
+    "proibidas": [
+      "Extinto",
+      "Jurássico",
+      "T-Rex",
+      "Fóssil"
+    ]
+  },
+  {
+    "id": 23,
+    "palavra": "Faraó",
+    "proibidas": [
+      "Egito",
+      "Pirâmide",
+      "Múmia",
+      "Rei"
+    ]
+  },
+  {
+    "id": 24,
+    "palavra": "Viking",
+    "proibidas": [
+      "Barco",
+      "Escandinávia",
+      "Guerreiro",
+      "Capacete"
+    ]
+  },
+  {
+    "id": 25,
+    "palavra": "Samurai",
+    "proibidas": [
+      "Japão",
+      "Espada",
+      "Katana",
+      "Guerreiro"
+    ]
+  },
+  {
+    "id": 26,
+    "palavra": "Cavaleiro",
+    "proibidas": [
+      "Armadura",
+      "Espada",
+      "Cavalo",
+      "Medieval"
+    ]
+  },
+  {
+    "id": 27,
+    "palavra": "Castelo",
+    "proibidas": [
+      "Rei",
+      "Torre",
+      "Muralha",
+      "Princesa"
+    ]
+  },
+  {
+    "id": 28,
+    "palavra": "Bandeira",
+    "proibidas": [
+      "País",
+      "Pano",
+      "Cores",
+      "Mastro"
+    ]
+  },
+  {
+    "id": 29,
+    "palavra": "Hino",
+    "proibidas": [
+      "Música",
+      "País",
+      "Cantar",
+      "Nacional"
+    ]
+  },
+  {
+    "id": 30,
+    "palavra": "Passaporte",
+    "proibidas": [
+      "Viagem",
+      "Aeroporto",
+      "Fronteira",
+      "Documento"
+    ]
+  },
+  {
+    "id": 31,
+    "palavra": "Dicionário",
+    "proibidas": [
+      "Palavras",
+      "Significado",
+      "Ordem",
+      "Livro"
+    ]
+  },
+  {
+    "id": 32,
+    "palavra": "Enciclopédia",
+    "proibidas": [
+      "Conhecimento",
+      "Livros",
+      "Informação",
+      "Estudar"
+    ]
+  },
+  {
+    "id": 33,
+    "palavra": "Xadrez",
+    "proibidas": [
+      "Tabuleiro",
+      "Rei",
+      "Peão",
+      "Xeque-mate"
+    ]
+  },
+  {
+    "id": 34,
+    "palavra": "Olimpíadas",
+    "proibidas": [
+      "Medalha",
+      "Anéis",
+      "Desporto",
+      "Quatro"
+    ]
+  },
+  {
+    "id": 35,
+    "palavra": "Maratona",
+    "proibidas": [
+      "Correr",
+      "42",
+      "Km",
+      "Grécia"
+    ]
+  },
+  {
+    "id": 36,
+    "palavra": "Cinema",
+    "proibidas": [
+      "Filme",
+      "Ecrã",
+      "Pipocas",
+      "Ator"
+    ]
+  },
+  {
+    "id": 37,
+    "palavra": "Teatro",
+    "proibidas": [
+      "Palco",
+      "Peça",
+      "Atores",
+      "Cortina"
+    ]
+  },
+  {
+    "id": 38,
+    "palavra": "Orquestra",
+    "proibidas": [
+      "Maestro",
+      "Violino",
+      "Música",
+      "Concerto"
+    ]
+  },
+  {
+    "id": 39,
+    "palavra": "Museu",
+    "proibidas": [
+      "Quadros",
+      "Arte",
+      "Exposição",
+      "História"
+    ]
+  },
+  {
+    "id": 40,
+    "palavra": "Biblioteca",
+    "proibidas": [
+      "Livros",
+      "Silêncio",
+      "Ler",
+      "Requisitar"
+    ]
+  },
+  {
+    "id": 41,
+    "palavra": "Universidade",
+    "proibidas": [
+      "Estudar",
+      "Curso",
+      "Professor",
+      "Diploma"
+    ]
+  },
+  {
+    "id": 42,
+    "palavra": "Democracia",
+    "proibidas": [
+      "Votar",
+      "Eleições",
+      "Povo",
+      "Política"
+    ]
+  },
+  {
+    "id": 43,
+    "palavra": "Constituição",
+    "proibidas": [
+      "Lei",
+      "País",
+      "Direitos",
+      "Documento"
+    ]
+  },
+  {
+    "id": 44,
+    "palavra": "Moeda",
+    "proibidas": [
+      "Dinheiro",
+      "Euro",
+      "Pagar",
+      "Metal"
+    ]
+  },
+  {
+    "id": 45,
+    "palavra": "Mapa",
+    "proibidas": [
+      "País",
+      "Mundo",
+      "Geografia",
+      "Papel"
+    ]
+  },
+  {
+    "id": 46,
+    "palavra": "Roda",
+    "proibidas": [
+      "Redonda",
+      "Carro",
+      "Invenção",
+      "Girar"
+    ]
+  },
+  {
+    "id": 47,
+    "palavra": "Relógio de sol",
+    "proibidas": [
+      "Sombra",
+      "Horas",
+      "Astro",
+      "Tempo"
+    ]
+  },
+  {
+    "id": 48,
+    "palavra": "Globo terrestre",
+    "proibidas": [
+      "Mundo",
+      "Mapa",
+      "Redondo",
+      "Países"
+    ]
+  },
+  {
+    "id": 49,
+    "palavra": "Prémio Nobel",
+    "proibidas": [
+      "Paz",
+      "Suécia",
+      "Ciência",
+      "Medalha"
+    ]
+  },
+  {
+    "id": 50,
+    "palavra": "Bíblia",
+    "proibidas": [
+      "Livro",
+      "Religião",
+      "Igreja",
+      "Deus"
+    ]
+  }
+]

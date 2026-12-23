@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "palavra": "Nostalgia",
+    "proibidas": [
+      "Passado",
+      "Saudade",
+      "Lembrança",
+      "Tempo"
+    ]
+  },
+  {
+    "id": 2,
+    "palavra": "Sarcasmo",
+    "proibidas": [
+      "Ironia",
+      "Gozo",
+      "Brincadeira",
+      "Contrário"
+    ]
+  },
+  {
+    "id": 3,
+    "palavra": "Déjà vu",
+    "proibidas": [
+      "Repetir",
+      "Acontecer",
+      "Memória",
+      "Antes"
+    ]
+  },
+  {
+    "id": 4,
+    "palavra": "Algoritmo",
+    "proibidas": [
+      "Código",
+      "Computador",
+      "Internet",
+      "Fórmula"
+    ]
+  },
+  {
+    "id": 5,
+    "palavra": "Inflação",
+    "proibidas": [
+      "Dinheiro",
+      "Preços",
+      "Subir",
+      "Economia"
+    ]
+  },
+  {
+    "id": 6,
+    "palavra": "Fotossíntese",
+    "proibidas": [
+      "Planta",
+      "Sol",
+      "Folha",
+      "Oxigénio"
+    ]
+  },
+  {
+    "id": 7,
+    "palavra": "Efeito dominó",
+    "proibidas": [
+      "Cair",
+      "Peça",
+      "Reação",
+      "Cadeia"
+    ]
+  },
+  {
+    "id": 8,
+    "palavra": "Procrastinação",
+    "proibidas": [
+      "Adiar",
+      "Depois",
+      "Preguiça",
+      "Fazer"
+    ]
+  },
+  {
+    "id": 9,
+    "palavra": "Claustrofobia",
+    "proibidas": [
+      "Medo",
+      "Pequeno",
+      "Fechado",
+      "Espaço"
+    ]
+  },
+  {
+    "id": 10,
+    "palavra": "Camuflagem",
+    "proibidas": [
+      "Esconder",
+      "Cor",
+      "Militar",
+      "Camaleão"
+    ]
+  },
+  {
+    "id": 11,
+    "palavra": "Erosão",
+    "proibidas": [
+      "Desgaste",
+      "Rocha",
+      "Vento",
+      "Água"
+    ]
+  },
+  {
+    "id": 12,
+    "palavra": "Paradoxo",
+    "proibidas": [
+      "Contradição",
+      "Lógica",
+      "Impossível",
+      "Verdade"
+    ]
+  },
+  {
+    "id": 13,
+    "palavra": "Empatia",
+    "proibidas": [
+      "Sentir",
+      "Outro",
+      "Lugar",
+      "Compreender"
+    ]
+  },
+  {
+    "id": 14,
+    "palavra": "Utopia",
+    "proibidas": [
+      "Perfeito",
+      "Sociedade",
+      "Sonho",
+      "Imaginário"
+    ]
+  },
+  {
+    "id": 15,
+    "palavra": "Censura",
+    "proibidas": [
+      "Proibir",
+      "Liberdade",
+      "Expressão",
+      "Cortar"
+    ]
+  },
+  {
+    "id": 16,
+    "palavra": "Metamorfose",
+    "proibidas": [
+      "Transformação",
+      "Borboleta",
+      "Lagarta",
+      "Mudar"
+    ]
+  },
+  {
+    "id": 17,
+    "palavra": "Hipnose",
+    "proibidas": [
+      "Dormir",
+      "Mente",
+      "Transe",
+      "Relógio"
+    ]
+  },
+  {
+    "id": 18,
+    "palavra": "Mimetismo",
+    "proibidas": [
+      "Imitar",
+      "Animal",
+      "Parecer",
+      "Natureza"
+    ]
+  },
+  {
+    "id": 19,
+    "palavra": "Anarquia",
+    "proibidas": [
+      "Sem",
+      "Governo",
+      "Regras",
+      "Caos"
+    ]
+  },
+  {
+    "id": 20,
+    "palavra": "Burocracia",
+    "proibidas": [
+      "Papéis",
+      "Demorado",
+      "Regras",
+      "Estado"
+    ]
+  },
+  {
+    "id": 21,
+    "palavra": "Efeito de estufa",
+    "proibidas": [
+      "Aquecimento",
+      "Planeta",
+      "Gases",
+      "Calor"
+    ]
+  },
+  {
+    "id": 22,
+    "palavra": "Simbiose",
+    "proibidas": [
+      "Juntos",
+      "Espécies",
+      "Benefício",
+      "Natureza"
+    ]
+  },
+  {
+    "id": 23,
+    "palavra": "Ironia",
+    "proibidas": [
+      "Contrário",
+      "Humor",
+      "Dizer",
+      "Sarcasmo"
+    ]
+  },
+  {
+    "id": 24,
+    "palavra": "Amnésia",
+    "proibidas": [
+      "Esquecer",
+      "Memória",
+      "Perder",
+      "Cabeça"
+    ]
+  },
+  {
+    "id": 25,
+    "palavra": "Holograma",
+    "proibidas": [
+      "3D",
+      "Luz",
+      "Imagem",
+      "Projeção"
+    ]
+  },
+  {
+    "id": 26,
+    "palavra": "Telepatia",
+    "proibidas": [
+      "Mente",
+      "Pensamento",
+      "Ler",
+      "Falar"
+    ]
+  },
+  {
+    "id": 27,
+    "palavra": "Miragem",
+    "proibidas": [
+      "Deserto",
+      "Água",
+      "Ilusão",
+      "Calor"
+    ]
+  },
+  {
+    "id": 28,
+    "palavra": "Subconsciente",
+    "proibidas": [
+      "Mente",
+      "Sonho",
+      "Pensar",
+      "Escondido"
+    ]
+  },
+  {
+    "id": 29,
+    "palavra": "Labirinto",
+    "proibidas": [
+      "Perder",
+      "Saída",
+      "Caminho",
+      "Paredes"
+    ]
+  },
+  {
+    "id": 30,
+    "palavra": "Eclipses",
+    "proibidas": [
+      "Sol",
+      "Lua",
+      "Sombra",
+      "Tapar"
+    ]
+  },
+  {
+    "id": 31,
+    "palavra": "Estalactite",
+    "proibidas": [
+      "Caverna",
+      "Teto",
+      "Água",
+      "Pedra"
+    ]
+  },
+  {
+    "id": 32,
+    "palavra": "Aurora boreal",
+    "proibidas": [
+      "Luzes",
+      "Céu",
+      "Norte",
+      "Cores"
+    ]
+  },
+  {
+    "id": 33,
+    "palavra": "Recessão",
+    "proibidas": [
+      "Crise",
+      "Economia",
+      "Cair",
+      "Dinheiro"
+    ]
+  },
+  {
+    "id": 34,
+    "palavra": "Monopólio",
+    "proibidas": [
+      "Sozinho",
+      "Empresa",
+      "Mercado",
+      "Controlar"
+    ]
+  },
+  {
+    "id": 35,
+    "palavra": "Falsificação",
+    "proibidas": [
+      "Cópia",
+      "Original",
+      "Mentira",
+      "Falso"
+    ]
+  },
+  {
+    "id": 36,
+    "palavra": "Plágio",
+    "proibidas": [
+      "Copiar",
+      "Texto",
+      "Autor",
+      "Ideia"
+    ]
+  },
+  {
+    "id": 37,
+    "palavra": "Álibi",
+    "proibidas": [
+      "Prova",
+      "Crime",
+      "Estava",
+      "Inocente"
+    ]
+  },
+  {
+    "id": 38,
+    "palavra": "Quarentena",
+    "proibidas": [
+      "Isolar",
+      "Doença",
+      "Dias",
+      "Casa"
+    ]
+  },
+  {
+    "id": 39,
+    "palavra": "Insónia",
+    "proibidas": [
+      "Dormir",
+      "Noite",
+      "Cama",
+      "Acordado"
+    ]
+  },
+  {
+    "id": 40,
+    "palavra": "Adrenalina",
+    "proibidas": [
+      "Emoção",
+      "Medo",
+      "Rápido",
+      "Coração"
+    ]
+  },
+  {
+    "id": 41,
+    "palavra": "Karma",
+    "proibidas": [
+      "Destino",
+      "Volta",
+      "Ação",
+      "Consequência"
+    ]
+  },
+  {
+    "id": 42,
+    "palavra": "Mártir",
+    "proibidas": [
+      "Morrer",
+      "Causa",
+      "Sacrifício",
+      "Crença"
+    ]
+  },
+  {
+    "id": 43,
+    "palavra": "Bode expiatório",
+    "proibidas": [
+      "Culpa",
+      "Outro",
+      "Assumir",
+      "Castigo"
+    ]
+  },
+  {
+    "id": 44,
+    "palavra": "Círculo vicioso",
+    "proibidas": [
+      "Repetir",
+      "Problema",
+      "Sair",
+      "Ciclo"
+    ]
+  },
+  {
+    "id": 45,
+    "palavra": "Sexto sentido",
+    "proibidas": [
+      "Intuição",
+      "Prever",
+      "Sentir",
+      "Extra"
+    ]
+  },
+  {
+    "id": 46,
+    "palavra": "Alquimista",
+    "proibidas": [
+      "Ouro",
+      "Metal",
+      "Antigo",
+      "Química"
+    ]
+  },
+  {
+    "id": 47,
+    "palavra": "Astrologia",
+    "proibidas": [
+      "Signos",
+      "Estrelas",
+      "Horóscopo",
+      "Futuro"
+    ]
+  },
+  {
+    "id": 48,
+    "palavra": "Criptografia",
+    "proibidas": [
+      "Código",
+      "Segredo",
+      "Mensagem",
+      "Proteger"
+    ]
+  },
+  {
+    "id": 49,
+    "palavra": "Dissonância",
+    "proibidas": [
+      "Som",
+      "Desafinado",
+      "Música",
+      "Conflito"
+    ]
+  },
+  {
+    "id": 50,
+    "palavra": "Epifania",
+    "proibidas": [
+      "Descoberta",
+      "Ideia",
+      "Momento",
+      "Repente"
+    ]
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "palavra": "Futebol"
+  },
+  {
+    "id": 2,
+    "palavra": "Basquetebol"
+  },
+  {
+    "id": 3,
+    "palavra": "Voleibol"
+  },
+  {
+    "id": 4,
+    "palavra": "Ténis"
+  },
+  {
+    "id": 5,
+    "palavra": "Padel"
+  },
+  {
+    "id": 6,
+    "palavra": "Badminton"
+  },
+  {
+    "id": 7,
+    "palavra": "Ping-pong"
+  },
+  {
+    "id": 8,
+    "palavra": "Natação"
+  },
+  {
+    "id": 9,
+    "palavra": "Polo aquático"
+  },
+  {
+    "id": 10,
+    "palavra": "Saltos para a água"
+  },
+  {
+    "id": 11,
+    "palavra": "Surf"
+  },
+  {
+    "id": 12,
+    "palavra": "Bodyboard"
+  },
+  {
+    "id": 13,
+    "palavra": "Canoagem"
+  },
+  {
+    "id": 14,
+    "palavra": "Remo"
+  },
+  {
+    "id": 15,
+    "palavra": "Vela"
+  },
+  {
+    "id": 16,
+    "palavra": "Ciclismo"
+  },
+  {
+    "id": 17,
+    "palavra": "Fórmula 1"
+  },
+  {
+    "id": 18,
+    "palavra": "MotoGP"
+  },
+  {
+    "id": 19,
+    "palavra": "Ralis"
+  },
+  {
+    "id": 20,
+    "palavra": "Boxe"
+  },
+  {
+    "id": 21,
+    "palavra": "Karaté"
+  },
+  {
+    "id": 22,
+    "palavra": "Judo"
+  },
+  {
+    "id": 23,
+    "palavra": "Taekwondo"
+  },
+  {
+    "id": 24,
+    "palavra": "Esgrima"
+  },
+  {
+    "id": 25,
+    "palavra": "Tiro com arco"
+  },
+  {
+    "id": 26,
+    "palavra": "Dardos"
+  },
+  {
+    "id": 27,
+    "palavra": "Golfe"
+  },
+  {
+    "id": 28,
+    "palavra": "Bowling"
+  },
+  {
+    "id": 29,
+    "palavra": "Bilhar"
+  },
+  {
+    "id": 30,
+    "palavra": "Ginástica"
+  },
+  {
+    "id": 31,
+    "palavra": "Atletismo"
+  },
+  {
+    "id": 32,
+    "palavra": "Salto com vara"
+  },
+  {
+    "id": 33,
+    "palavra": "Lançamento do peso"
+  },
+  {
+    "id": 34,
+    "palavra": "Escalada"
+  },
+  {
+    "id": 35,
+    "palavra": "Esqui"
+  },
+  {
+    "id": 36,
+    "palavra": "Snowboard"
+  },
+  {
+    "id": 37,
+    "palavra": "Patinagem no gelo"
+  },
+  {
+    "id": 38,
+    "palavra": "Skate"
+  },
+  {
+    "id": 39,
+    "palavra": "Râguebi"
+  },
+  {
+    "id": 40,
+    "palavra": "Futebol americano"
+  },
+  {
+    "id": 41,
+    "palavra": "Basebol"
+  },
+  {
+    "id": 42,
+    "palavra": "Futsal"
+  },
+  {
+    "id": 43,
+    "palavra": "Andebol"
+  },
+  {
+    "id": 44,
+    "palavra": "Hóquei em patins"
+  },
+  {
+    "id": 45,
+    "palavra": "Hóquei no gelo"
+  },
+  {
+    "id": 46,
+    "palavra": "Halterofilismo"
+  },
+  {
+    "id": 47,
+    "palavra": "Yoga"
+  },
+  {
+    "id": 48,
+    "palavra": "Tiro ao alvo"
+  },
+  {
+    "id": 49,
+    "palavra": "Hipismo"
+  },
+  {
+    "id": 50,
+    "palavra": "Curling"
+  }
+]

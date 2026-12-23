@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "palavra": "Cão",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 2,
+    "palavra": "Gato",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 3,
+    "palavra": "Leão",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 4,
+    "palavra": "Elefante",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 5,
+    "palavra": "Girafa",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 6,
+    "palavra": "Macaco",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 7,
+    "palavra": "Peixe",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 8,
+    "palavra": "Pinguim",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 9,
+    "palavra": "Vaca",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 10,
+    "palavra": "Coelho",
+    "dica_categoria": "Animal"
+  },
+  {
+    "id": 11,
+    "palavra": "Pizza",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 12,
+    "palavra": "Hambúrguer",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 13,
+    "palavra": "Gelado",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 14,
+    "palavra": "Chocolate",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 15,
+    "palavra": "Batatas fritas",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 16,
+    "palavra": "Banana",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 17,
+    "palavra": "Maçã",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 18,
+    "palavra": "Bolo de aniversário",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 19,
+    "palavra": "Pipocas",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 20,
+    "palavra": "Pão",
+    "dica_categoria": "Comida"
+  },
+  {
+    "id": 21,
+    "palavra": "Telemóvel",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 22,
+    "palavra": "Televisão",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 23,
+    "palavra": "Computador",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 24,
+    "palavra": "Cama",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 25,
+    "palavra": "Sofá",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 26,
+    "palavra": "Guarda-chuva",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 27,
+    "palavra": "Chave",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 28,
+    "palavra": "Escova de dentes",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 29,
+    "palavra": "Óculos",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 30,
+    "palavra": "Relógio",
+    "dica_categoria": "Objeto"
+  },
+  {
+    "id": 31,
+    "palavra": "Carro",
+    "dica_categoria": "Transporte"
+  },
+  {
+    "id": 32,
+    "palavra": "Autocarro",
+    "dica_categoria": "Transporte"
+  },
+  {
+    "id": 33,
+    "palavra": "Avião",
+    "dica_categoria": "Transporte"
+  },
+  {
+    "id": 34,
+    "palavra": "Bicicleta",
+    "dica_categoria": "Transporte"
+  },
+  {
+    "id": 35,
+    "palavra": "Comboio",
+    "dica_categoria": "Transporte"
+  },
+  {
+    "id": 36,
+    "palavra": "Praia",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 37,
+    "palavra": "Escola",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 38,
+    "palavra": "Hospital",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 39,
+    "palavra": "Supermercado",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 40,
+    "palavra": "Cinema",
+    "dica_categoria": "Lugar"
+  },
+  {
+    "id": 41,
+    "palavra": "Médico",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 42,
+    "palavra": "Polícia",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 43,
+    "palavra": "Bombeiro",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 44,
+    "palavra": "Professor",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 45,
+    "palavra": "Cozinheiro",
+    "dica_categoria": "Profissão"
+  },
+  {
+    "id": 46,
+    "palavra": "Pai Natal",
+    "dica_categoria": "Figura / Natal"
+  },
+  {
+    "id": 47,
+    "palavra": "Homem-Aranha",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 48,
+    "palavra": "Batman",
+    "dica_categoria": "Super-herói"
+  },
+  {
+    "id": 49,
+    "palavra": "Mickey Mouse",
+    "dica_categoria": "Animação"
+  },
+  {
+    "id": 50,
+    "palavra": "Cristiano Ronaldo",
+    "dica_categoria": "Futebolista"
+  }
+]

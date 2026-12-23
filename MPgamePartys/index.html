@@ -1,0 +1,2488 @@
+<!DOCTYPE html>
+<html lang="pt-PT" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1120" id="meta-theme-color" />
+  <meta name="description" content="Hub de Jogos de Festa em Português de Portugal: Party Game (5 categorias + tabuleiro) e Na Escala (0–20 ao estilo Wavelength). Funciona offline." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Jogos de Festa" />
+
+  <title>Party Hub — Jogos de Festa</title>
+
+  <script>
+    (function () {
+      try {
+        var savedTheme = null;
+        var raw = localStorage.getItem('party_equipas_state_v1');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && parsed.prefs && (parsed.prefs.theme === 'light' || parsed.prefs.theme === 'dark')) {
+            savedTheme = parsed.prefs.theme;
+          }
+        }
+        var theme = savedTheme || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('meta-theme-color');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f4f6fb' : '#090d1a');
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Confetti global canvas para vitórias -->
+    <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+    <!-- Cabeçalho fixo -->
+    <header class="topbar">
+      <div class="brand" id="brand-home" role="banner">
+        <button id="btn-go-hub" class="btn btn-ghost btn-xs hidden" type="button" aria-label="Voltar ao Menu Principal" title="Voltar ao Menu Principal">
+          <svg class="ui-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          <span>Menu</span>
+        </button>
+        <div class="brand-dots" aria-hidden="true">
+          <span class="dot dot-verde"></span>
+          <span class="dot dot-amarelo"></span>
+          <span class="dot dot-azul"></span>
+          <span class="dot dot-rosa"></span>
+          <span class="dot dot-roxo"></span>
+        </div>
+        <div class="brand-text">
+          <h1 id="topbar-title">Party Hub</h1>
+          <span id="offline-indicator" class="status-pill hidden">Modo Offline</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="btn-install-app" class="btn btn-install" type="button" aria-label="Instalar Aplicação">
+          <svg class="ui-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
+          <span>Instalar</span>
+        </button>
+        <button id="btn-open-stats" class="btn btn-icon-only" type="button" aria-label="Estatísticas e Nicknames" title="Estatísticas e Nicknames">
+          <svg class="ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+        </button>
+        <button id="btn-open-history" class="btn btn-icon-only btn-history-trigger" type="button" aria-label="Histórico de Partidas" title="Histórico de Partidas">
+          <svg class="ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+          <span id="history-count-badge" class="history-count-badge hidden">0</span>
+        </button>
+        <button id="btn-theme-toggle" class="btn btn-icon-only" type="button" aria-label="Mudar tema claro/escuro" title="Mudar tema">
+          <span id="theme-toggle-icon" class="theme-icon-wrap" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+        </button>
+        <button id="btn-open-rules" class="btn btn-icon-only" type="button" aria-label="Regras e Definições" title="Regras e Definições">
+          <svg class="ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Toast de notificações -->
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- ==================== ECRÃ 0: HUB PRINCIPAL ==================== -->
+    <main id="screen-hub" class="screen">
+      <section class="hub-hero">
+        <span class="badge badge-accent hub-eyebrow-badge">🎉 Hub de Jogos de Festa</span>
+        <h2>Escolhe o jogo para hoje!</h2>
+        <p class="muted">Jogos em grupo num único telemóvel — 100% offline em Português de Portugal.</p>
+      </section>
+
+      <section class="hub-grid" aria-label="Jogos disponíveis">
+        <!-- Cartão Jogo 1: Party Game -->
+        <article class="card hub-game-card hub-card-party">
+          <div class="hub-card-top">
+            <div class="hub-game-icon hub-icon-party" aria-hidden="true">🎲</div>
+            <div class="hub-card-badges">
+              <span id="hub-badge-party-active" class="badge badge-gold hidden">▶ Partida em curso</span>
+              <span class="badge badge-players">Equipas · 2–6</span>
+            </div>
+          </div>
+
+          <div class="hub-card-body">
+            <h3>Party Game</h3>
+            <p class="hub-card-desc">Desenho, mímica, perguntas e tabuleiro interativo com cronómetro.</p>
+            <div class="hub-feature-pills" aria-hidden="true">
+              <span class="mini-tag"><i class="legend-dot dot-verde"></i>Desenho</span>
+              <span class="mini-tag"><i class="legend-dot dot-amarelo"></i>Mímica</span>
+              <span class="mini-tag"><i class="legend-dot dot-azul"></i>Perguntas</span>
+              <span class="mini-tag"><i class="legend-dot dot-rosa"></i>Proibidas</span>
+              <span class="mini-tag"><i class="legend-dot dot-roxo"></i>Quem Sou Eu?</span>
+            </div>
+          </div>
+
+          <button id="btn-hub-open-party" class="btn btn-primary btn-lg btn-block" type="button">
+            🎲 Jogar Party Game
+          </button>
+        </article>
+
+        <!-- Cartão Jogo 2: Na Escala (0–20) -->
+        <article class="card hub-game-card hub-card-escala">
+          <div class="hub-card-top">
+            <div class="hub-game-icon hub-icon-escala" aria-hidden="true">🎯</div>
+            <div class="hub-card-badges">
+              <span id="hub-badge-escala-active" class="badge badge-gold hidden">▶ Partida em curso</span>
+              <span class="badge badge-players">Solo ou Equipas</span>
+            </div>
+          </div>
+
+          <div class="hub-card-body">
+            <h3>Na Escala (0–20)</h3>
+            <p class="hub-card-desc">Adivinha o número secreto no mostrador a partir de uma pista criativa.</p>
+            <div class="hub-feature-pills" aria-hidden="true">
+              <span class="mini-tag">🔥 Imperdoável</span>
+              <span class="mini-tag">🍽️ Comida</span>
+              <span class="mini-tag">😂 Memes</span>
+              <span class="mini-tag">✏️ Personalizado</span>
+            </div>
+          </div>
+
+          <button id="btn-hub-open-escala" class="btn btn-escala btn-lg btn-block" type="button">
+            🎯 Jogar Na Escala (0–20)
+          </button>
+        </article>
+
+        <!-- Cartão Jogo 3: Avalon (Modo Mesa / Baralho) -->
+        <article class="card hub-game-card hub-card-avalon">
+          <div class="hub-card-top">
+            <div class="hub-game-icon hub-icon-avalon" aria-hidden="true">⚔️</div>
+            <div class="hub-card-badges">
+              <span id="hub-badge-avalon-active" class="badge badge-gold hidden">▶ Partida em curso</span>
+              <span class="badge badge-players">5–10 Jogadores · Baralho</span>
+            </div>
+          </div>
+
+          <div class="hub-card-body">
+            <h3>Avalon (Baralho)</h3>
+            <p class="hub-card-desc">Assistente de mesa com 1 baralho normal, Noite Inicial e missões.</p>
+            <div class="hub-feature-pills" aria-hidden="true">
+              <span class="mini-tag">🃏 Mapeamento de Cartas</span>
+              <span class="mini-tag">🌙 Noite Inicial</span>
+              <span class="mini-tag">🛡️ Missões &amp; Assassino</span>
+            </div>
+          </div>
+
+          <button id="btn-hub-open-avalon" class="btn btn-avalon btn-lg btn-block" type="button">
+            ⚔️ Jogar Avalon (Baralho)
+          </button>
+        </article>
+
+        <!-- Cartão Jogo 4: Impostor -->
+        <article class="card hub-game-card hub-card-impostor">
+          <div class="hub-card-top">
+            <div class="hub-game-icon hub-icon-impostor" aria-hidden="true">🕵️</div>
+            <div class="hub-card-badges">
+              <span id="hub-badge-impostor-active" class="badge badge-gold hidden">▶ Partida em curso</span>
+              <span class="badge badge-players">3+ Jogadores · Dedução</span>
+            </div>
+          </div>
+
+          <div class="hub-card-body">
+            <h3>Impostor</h3>
+            <p class="hub-card-desc">Descobre quem não conhece a palavra secreta através de pistas subtis.</p>
+            <div class="hub-feature-pills" aria-hidden="true">
+              <span class="mini-tag">🍕 Comida</span>
+              <span class="mini-tag">😂 Memes</span>
+              <span class="mini-tag">🏠 Quotidiano</span>
+              <span class="mini-tag">🎬 Cultura</span>
+              <span class="mini-tag">✏️ Personalizado</span>
+            </div>
+          </div>
+
+          <button id="btn-hub-open-impostor" class="btn btn-impostor btn-lg btn-block" type="button">
+            🕵️ Jogar Impostor
+          </button>
+        </article>
+
+        <!-- Cartão Jogo 5: Duelos & Apostas -->
+        <article class="card hub-game-card hub-card-duelos">
+          <div class="hub-card-top">
+            <div class="hub-game-icon hub-icon-duelos" aria-hidden="true">⚡</div>
+            <div class="hub-card-badges">
+              <span id="hub-badge-duelos-active" class="badge badge-gold hidden">▶ Partida em curso</span>
+              <span class="badge badge-players">3+ Jogadores · Apostas</span>
+            </div>
+          </div>
+
+          <div class="hub-card-body">
+            <h3>Duelos &amp; Apostas</h3>
+            <p class="hub-card-desc">20 minijogos rápidos 1v1 onde o resto da mesa aposta moedas x2.0 — com vetos, goles e maldições.</p>
+            <div class="hub-feature-pills" aria-hidden="true">
+              <span class="mini-tag">🧠 Lógica</span>
+              <span class="mini-tag">🧩 Memória</span>
+              <span class="mini-tag">🎭 Bluff</span>
+              <span class="mini-tag">⚡ Ritmo</span>
+            </div>
+          </div>
+
+          <button id="btn-hub-open-duelos" class="btn btn-duelos btn-lg btn-block" type="button">
+            ⚡ Jogar Duelos &amp; Apostas
+          </button>
+        </article>
+      </section>
+
+      <section id="hub-history-card" class="card hub-history-card" aria-label="Histórico e Estatísticas">
+        <div class="hub-history-info">
+          <div class="hub-history-title-row">
+            <h3>🏆 Histórico &amp; Estatísticas</h3>
+            <span id="hub-history-count" class="badge badge-subtle">0 partidas</span>
+            <span id="hub-nicknames-count" class="badge badge-subtle">0 nicknames</span>
+          </div>
+          <p id="hub-history-subtitle" class="muted small">
+            O resultado de cada jogo (equipas, vencedor e pontos) é guardado automaticamente no final.
+          </p>
+        </div>
+        <div class="hub-history-actions">
+          <button id="btn-hub-open-stats" class="btn btn-primary" type="button">
+            📊 Estatísticas &amp; Nicknames
+          </button>
+          <button id="btn-hub-open-history" class="btn btn-secondary" type="button">
+            📜 Ver Histórico
+          </button>
+        </div>
+      </section>
+
+      <p id="hub-ios-install-hint" class="ios-hint">
+        📱 <strong>iPhone (Safari):</strong> toca em <em>Partilhar</em> (↑) e depois em <em>Adicionar ao Ecrã principal</em> para instalar o Hub e jogar offline.
+      </p>
+    </main>
+
+    <!-- ==================== ECRÃ: ESTATÍSTICAS & NICKNAMES ==================== -->
+    <main id="screen-stats" class="screen hidden">
+      <section class="hero-intro">
+        <h2>Estatísticas &amp; Nicknames 📊</h2>
+        <p class="muted">Cria nicknames permanentes e associa-os a qualquer nome nos jogos para acompanhar vitórias, partidas jogadas e pontos.</p>
+      </section>
+
+      <!-- Gestão de Nicknames -->
+      <section class="card setup-section">
+        <div class="section-header-stack">
+          <div class="hub-history-title-row">
+            <h3>🏷️ Nicknames</h3>
+            <span id="stats-nicknames-badge" class="badge badge-subtle">0 criados</span>
+          </div>
+          <p class="muted small">Podes usar nomes divertidos diferentes em cada partida e associar sempre ao mesmo nickname.</p>
+        </div>
+
+        <form id="form-add-nickname" class="nickname-create-form">
+          <input
+            id="input-new-nickname"
+            type="text"
+            class="text-input"
+            maxLength="22"
+            placeholder="Ex: Luis, Ana, Tiago..."
+            aria-label="Novo nickname"
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn-primary">➕ Criar</button>
+        </form>
+        <p id="nickname-form-error" class="error-text hidden" role="alert"></p>
+
+        <div id="nicknames-chips-list" class="nicknames-chips-list"></div>
+      </section>
+
+      <!-- Ranking & Estatísticas -->
+      <section class="card setup-section">
+        <div class="section-header-stack">
+          <div class="stats-header-row">
+            <h3>🏆 Ranking &amp; Estatísticas</h3>
+            <button id="btn-stats-open-history" class="btn btn-ghost btn-xs" type="button">📜 Ver Histórico</button>
+          </div>
+          <div id="stats-game-filter-pills" class="pill-group history-filter-pills" role="tablist" aria-label="Filtrar estatísticas por jogo">
+            <button type="button" class="pill-btn active" data-stats-filter="all">Todos</button>
+            <button type="button" class="pill-btn" data-stats-filter="party">🎲 Party</button>
+            <button type="button" class="pill-btn" data-stats-filter="escala">🎯 Na Escala</button>
+            <button type="button" class="pill-btn" data-stats-filter="impostor">🕵️ Impostor</button>
+            <button type="button" class="pill-btn" data-stats-filter="duelos">⚡ Duelos</button>
+          </div>
+        </div>
+
+        <div id="stats-empty-state" class="history-empty-state">
+          <div class="history-empty-icon" aria-hidden="true">📊</div>
+          <p><strong>Sem estatísticas ainda.</strong></p>
+          <p class="muted small">Cria um nickname acima, associa-o a um jogador ao configurar uma partida e conclui o jogo para ver os resultados aqui.</p>
+        </div>
+
+        <div id="stats-leaderboard" class="stats-leaderboard"></div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         JOGO 1: PARTY GAME (ECRÃS ORIGINAIS PRESERVADOS)
+         ==================================================================== -->
+
+    <!-- PARTY: CONFIGURAÇÃO -->
+    <main id="screen-setup" class="screen hidden">
+      <section id="resume-banner" class="card resume-banner hidden" aria-label="Partida em curso">
+        <div class="resume-info">
+          <span class="badge badge-accent">Partida em curso</span>
+          <h2 id="resume-title">Continuar jogo guardado?</h2>
+          <p id="resume-subtitle" class="muted"></p>
+        </div>
+        <div class="resume-actions">
+          <button id="btn-resume-game" class="btn btn-primary btn-lg" type="button">Retomar Partida</button>
+          <button id="btn-discard-game" class="btn btn-ghost" type="button">Descartar</button>
+        </div>
+      </section>
+
+      <section class="hero-intro">
+        <h2>Party Game 🎲</h2>
+        <p class="muted">Define equipas, jogadores e regras antes de começar. Durante a partida as regras ficam bloqueadas para evitar batota.</p>
+      </section>
+
+      <!-- Passo 1: Equipas -->
+      <section class="card setup-section">
+        <div class="section-header">
+          <div>
+            <h3>1. Equipas</h3>
+            <p class="muted small">Escolhe entre 2 e 6 equipas, os seus nomes e cores.</p>
+          </div>
+          <div class="stepper" role="group" aria-label="Número de equipas">
+            <button id="btn-teams-minus" class="stepper-btn" type="button" aria-label="Menos uma equipa">−</button>
+            <span id="teams-count-display" class="stepper-value">2</span>
+            <button id="btn-teams-plus" class="stepper-btn" type="button" aria-label="Mais uma equipa">+</button>
+          </div>
+        </div>
+        <div id="teams-list" class="teams-config-list"></div>
+      </section>
+
+      <!-- Passo 2: Jogadores -->
+      <section class="card setup-section">
+        <div class="section-header">
+          <div>
+            <h3>2. Jogadores</h3>
+            <p class="muted small">Aceita números pares ou ímpares (ex: 9 jogadores em 3 equipas ou 4 e 5).</p>
+          </div>
+          <div class="stepper" role="group" aria-label="Número total de jogadores">
+            <button id="btn-players-minus" class="stepper-btn" type="button" aria-label="Menos um jogador">−</button>
+            <span id="players-count-display" class="stepper-value">4</span>
+            <button id="btn-players-plus" class="stepper-btn" type="button" aria-label="Mais um jogador">+</button>
+          </div>
+        </div>
+
+        <div class="distribution-bar">
+          <div class="segmented" role="tablist" aria-label="Modo de distribuição de jogadores">
+            <button id="btn-dist-auto" class="segmented-btn active" type="button" data-mode="auto">Automática</button>
+            <button id="btn-dist-manual" class="segmented-btn" type="button" data-mode="manual">Manual</button>
+          </div>
+          <button id="btn-shuffle-players" class="btn btn-secondary btn-sm" type="button" title="Sortear jogadores pelas equipas">
+            🔀 Baralhar
+          </button>
+        </div>
+
+        <div id="team-balance-summary" class="team-balance-summary"></div>
+        <div id="players-list" class="players-config-list"></div>
+        <p id="setup-validation-error" class="error-text hidden" role="alert"></p>
+      </section>
+
+      <!-- Passo 3: Opções da Partida & Anti-Batota -->
+      <section id="setup-rules-card" class="card setup-section">
+        <div class="section-header-stack">
+          <h3>3. Opções da Partida</h3>
+          <p id="setup-options-lock-banner" class="lock-note hidden">
+            🔒 Regras bloqueadas durante a partida em curso. Descarta a partida para alterar.
+          </p>
+        </div>
+
+        <div id="board-mode-option-row" class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>Usar Tabuleiro com Peões</strong>
+            <span class="muted small">O dado move o peão no tabuleiro e a cor da casa define a carta.</span>
+          </div>
+          <label class="switch" aria-label="Ativar modo com Tabuleiro e Peões">
+            <input type="checkbox" id="toggle-board-mode" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- Seleção de Temas das Cartas -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Temas das Cartas</strong>
+            <span id="party-themes-summary" class="muted small">Escolhe «Todos» ou seleciona apenas os temas que queres jogar.</span>
+          </div>
+          <div class="theme-picker-wrap">
+            <button id="btn-party-themes-all" type="button" class="pill-btn theme-chip active">✨ Todos os Temas</button>
+            <div id="party-theme-chips" class="pill-group"></div>
+          </div>
+        </div>
+
+        <!-- Quantas vezes completar cada categoria -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Meta por Categoria</strong>
+            <span id="party-target-summary" class="muted small">Quantas vezes acertar em cada uma das 5 cores (total: 5 discos).</span>
+          </div>
+          <div class="pill-group" id="setup-category-target-options" role="group" aria-label="Quantas vezes completar cada categoria">
+            <button type="button" class="pill-btn active" data-cat-target="1">1×</button>
+            <button type="button" class="pill-btn" data-cat-target="2">2×</button>
+            <button type="button" class="pill-btn" data-cat-target="3">3×</button>
+            <button type="button" class="pill-btn" data-cat-target="4">4×</button>
+            <button type="button" class="pill-btn" data-cat-target="5">5×</button>
+          </div>
+        </div>
+
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Tempo do Cronómetro</strong>
+            <span class="muted small">Fixo durante toda a partida. Inclui aviso aos 50% e aos 10s.</span>
+          </div>
+          <div class="pill-group" id="setup-timer-options">
+            <button type="button" class="pill-btn active" data-seconds="30">30s</button>
+            <button type="button" class="pill-btn" data-seconds="45">45s</button>
+            <button type="button" class="pill-btn" data-seconds="60">60s</button>
+          </div>
+        </div>
+
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>Auto-início do Cronómetro</strong>
+            <span class="muted small">Arranca a contagem assim que o jogador fecha a primeira leitura.</span>
+          </div>
+          <label class="switch" aria-label="Ativar arranque automático do cronómetro">
+            <input type="checkbox" id="toggle-timer-autostart" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>Contagem falada 5–4–3–2–1 (Inglês)</strong>
+            <span class="muted small">Fala «Five, four, three, two, one» nos últimos 5s (fallback de bipes se sem voz).</span>
+          </div>
+          <label class="switch" aria-label="Ativar contagem falada 5-4-3-2-1 em inglês">
+            <input type="checkbox" id="toggle-speech-countdown" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>Modo Árbitro (Opcional)</strong>
+            <span class="muted small">Um árbitro neutro valida as respostas e controla o cronómetro.</span>
+          </div>
+          <label class="switch" aria-label="Ativar Modo Árbitro">
+            <input type="checkbox" id="toggle-referee" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div id="referee-name-wrap" class="referee-input-wrap hidden">
+          <label for="input-referee-name" class="small muted">Nome do Árbitro (opcional)</label>
+          <input type="text" id="input-referee-name" class="text-input" placeholder="Ex: Árbitro / Tiago" maxlength="28" />
+        </div>
+
+        <div class="anticheat-block">
+          <div class="anticheat-header">
+            <span class="badge badge-accent">🛡️ Modo Anti-Batota</span>
+            <p class="muted small">Por defeito tudo fica bloqueado a meio da ronda. Ativa apenas se o grupo quiser exceções:</p>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <div class="option-label">
+              <span>Permitir trocas ilimitadas de carta</span>
+              <span class="muted small">Por defeito já existe 1 Skip gratuito por ronda.</span>
+            </div>
+            <label class="switch" aria-label="Permitir trocas ilimitadas de carta durante a ronda">
+              <input type="checkbox" id="toggle-allow-swap-card" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <div class="option-label">
+              <span>Permitir voltar / anular jogada</span>
+            </div>
+            <label class="switch" aria-label="Permitir voltar atrás ou anular jogada">
+              <input type="checkbox" id="toggle-allow-undo-card" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <div class="option-label">
+              <span>Permitir reiniciar cronómetro</span>
+            </div>
+            <label class="switch" aria-label="Permitir reiniciar cronómetro durante a ronda">
+              <input type="checkbox" id="toggle-allow-reset-timer" />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <div class="setup-footer">
+        <button id="btn-start-game" class="btn btn-primary btn-xl btn-block" type="button">
+          🎲 Começar Party Game!
+        </button>
+
+        <p id="ios-install-hint" class="ios-hint">
+          📱 <strong>iPhone (Safari):</strong> toca em <em>Partilhar</em> (↑) e depois em <em>Adicionar ao Ecrã principal</em> para instalar e jogar offline.
+        </p>
+      </div>
+    </main>
+
+    <!-- PARTY: JOGO -->
+    <main id="screen-game" class="screen hidden">
+      <section id="turn-banner" class="card turn-banner">
+        <div class="turn-top-row">
+          <div class="turn-team-meta">
+            <span id="turn-team-dot" class="team-color-dot"></span>
+            <div>
+              <span class="turn-eyebrow">Vez da equipa</span>
+              <h2 id="turn-team-name">Equipa 1</h2>
+            </div>
+          </div>
+          <div class="turn-badges">
+            <span id="turn-final-badge" class="badge badge-gold hidden">
+              <svg class="ui-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              FASE FINAL
+            </span>
+            <span id="turn-discs-count" class="badge badge-subtle">0 / 5 discos</span>
+          </div>
+        </div>
+
+        <div class="turn-player-row">
+          <div class="player-callout">
+            <span class="player-callout-label" id="turn-player-role">Jogador desta ronda:</span>
+            <strong id="turn-player-name" class="player-callout-name">—</strong>
+          </div>
+        </div>
+
+        <div id="referee-active-bar" class="referee-bar hidden">
+          <span>⚖️ Modo Árbitro ativo: <strong id="referee-active-name">Árbitro</strong> valida a ronda.</span>
+        </div>
+      </section>
+
+      <section class="card scoreboard-card" aria-label="Placar das equipas">
+        <div class="scoreboard-header">
+          <h3>Placar</h3>
+          <span id="scoreboard-goal-label" class="muted small">Objetivo: reunir os 5 discos + Desafio Final</span>
+        </div>
+        <div id="scoreboard-list" class="scoreboard-list"></div>
+      </section>
+
+      <section id="phase-choose" class="phase-section">
+        <div id="final-challenge-notice" class="card final-notice hidden">
+          <div class="final-notice-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+          </div>
+          <div class="final-notice-body">
+            <h3>Desafio Final!</h3>
+            <p id="final-notice-text" class="small">
+              Esta equipa já reuniu os 5 discos! As <strong>outras equipas</strong> escolhem abaixo a categoria do desafio decisivo.
+            </p>
+          </div>
+        </div>
+
+        <section id="board-section" class="card board-card hidden" aria-label="Tabuleiro em mapa interativo">
+          <div class="board-header">
+            <div>
+              <h3>Mapa de Jogo</h3>
+              <span id="board-status-caption" class="muted small">Lança o dado para avançar no mapa.</span>
+            </div>
+            <div class="board-header-badges">
+              <span class="badge badge-subtle map-legend-badge"><svg class="map-icon map-icon-star" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8 6.8 19.5l1-5.8-4.2-4.1 5.8-.8z" fill="currentColor"/></svg>Disco</span>
+              <span class="badge badge-accent map-legend-badge"><svg class="map-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-7"/><path d="M12 14L6.5 7.5"/><path d="M12 14l5.5-6.5"/><path d="M6 11.5V7h4.5"/><path d="M18 11.5V7h-4.5"/></svg>Bifurcação</span>
+            </div>
+          </div>
+
+          <div class="board-stage board-graph-stage">
+            <svg
+              id="board-graph-svg"
+              class="board-graph-svg"
+              viewBox="0 0 420 400"
+              role="img"
+              aria-label="Mapa de jogo assimétrico com anel principal, circuito panorâmico, rotunda e bifurcações"
+            >
+              <defs>
+                <filter id="map-soft-shadow" x="-40%" y="-40%" width="180%" height="180%">
+                  <feDropShadow dx="0" dy="2.4" stdDeviation="2.2" flood-color="#020617" flood-opacity="0.28" />
+                </filter>
+                <filter id="road-blur" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="3" />
+                </filter>
+              </defs>
+              <g id="board-bg-layer"></g>
+              <g id="board-edges-layer"></g>
+              <g id="board-center-layer"></g>
+              <g id="board-nodes-layer"></g>
+              <g id="board-pawns-svg-layer"></g>
+            </svg>
+          </div>
+
+          <!-- Painel de Escolha de Bifurcação (Caminho A vs Caminho B) -->
+          <div id="board-fork-panel" class="board-fork-panel hidden" aria-live="polite">
+            <div class="board-fork-head">
+              <span class="badge badge-gold map-legend-badge"><svg class="map-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-7"/><path d="M12 14L6.5 7.5"/><path d="M12 14l5.5-6.5"/><path d="M6 11.5V7h4.5"/><path d="M18 11.5V7h-4.5"/></svg>BIFURCAÇÃO!</span>
+              <strong id="board-fork-steps-label">Faltam 3 passos — escolhe o caminho:</strong>
+            </div>
+            <div class="board-fork-buttons">
+              <button id="btn-fork-choice-a" class="fork-choice-btn" type="button"></button>
+              <button id="btn-fork-choice-b" class="fork-choice-btn" type="button"></button>
+            </div>
+          </div>
+
+          <div id="board-pawns-legend" class="board-pawns-legend"></div>
+        </section>
+
+        <div id="dice-section" class="card dice-card">
+          <div class="dice-layout">
+            <div class="die-wrapper">
+              <div id="digital-die" class="die face-1" aria-live="polite" aria-label="Dado digital">
+                <span class="pip p1"></span>
+                <span class="pip p2"></span>
+                <span class="pip p3"></span>
+                <span class="pip p4"></span>
+                <span class="pip p5"></span>
+                <span class="pip p6"></span>
+                <span class="pip p7"></span>
+                <span class="pip p8"></span>
+                <span class="pip p9"></span>
+              </div>
+            </div>
+            <div class="dice-controls">
+              <h3>Dado Digital</h3>
+              <p id="dice-result-text" class="muted small">
+                Lança o dado (1 a 6) para sortear a categoria. O <strong>6</strong> dá escolha livre!
+              </p>
+              <button id="btn-roll-dice" class="btn btn-primary btn-lg btn-block" type="button">
+                🎲 Lançar Dado
+              </button>
+            </div>
+          </div>
+          <div id="dice-legend" class="dice-legend" aria-hidden="true">
+            <span><i class="legend-dot dot-verde"></i>1</span>
+            <span><i class="legend-dot dot-amarelo"></i>2</span>
+            <span><i class="legend-dot dot-azul"></i>3</span>
+            <span><i class="legend-dot dot-rosa"></i>4</span>
+            <span><i class="legend-dot dot-roxo"></i>5</span>
+            <span>⭐ 6 Livre</span>
+          </div>
+        </div>
+
+        <div id="manual-category-card" class="card manual-category-card">
+          <div class="manual-header">
+            <h3 id="manual-category-title">Ou escolhe a categoria</h3>
+            <span id="manual-category-subtitle" class="muted small">Útil para jogar com tabuleiro físico ou no 6 livre.</span>
+          </div>
+          <div id="category-buttons" class="category-grid"></div>
+        </div>
+      </section>
+
+      <section id="phase-card" class="phase-section hidden">
+        <article id="active-card" class="card game-card">
+          <div class="game-card-header">
+            <div class="game-card-cat">
+              <span id="card-cat-icon" class="card-cat-icon" aria-hidden="true">🎨</span>
+              <div>
+                <div class="card-cat-title-row">
+                  <span id="card-cat-name" class="card-cat-name">DESENHO</span>
+                  <span id="card-source-badge" class="badge badge-dark hidden"></span>
+                </div>
+                <span id="card-deck-counter" class="card-deck-counter">Carta 1 de 20</span>
+              </div>
+            </div>
+
+            <div class="game-card-tools">
+              <button id="btn-cancel-card" class="btn btn-ghost btn-xs hidden" type="button" title="Anular jogada e voltar">
+                ↩ Voltar
+              </button>
+            </div>
+          </div>
+
+          <div id="card-final-banner" class="card-final-banner hidden">
+            🏆 DESAFIO FINAL — Acertar garante a vitória!
+          </div>
+
+          <div id="card-rule-box" class="card-rule-box"></div>
+
+          <div id="card-peek-viewport" class="card-peek-viewport">
+            <div id="card-content" class="card-content card-secret-layer" aria-hidden="true"></div>
+
+            <div
+              id="card-peek-curtain"
+              class="card-peek-curtain"
+              role="button"
+              tabindex="0"
+              aria-label="Desliza para cima e segura para ver a carta secreta"
+            >
+              <div class="curtain-top-badge">
+                <svg class="ui-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                CARTA SECRETA
+              </div>
+              <div id="curtain-viewer-name" class="curtain-viewer-name">Só Jogador 1 pode ver</div>
+              <p id="curtain-viewer-sub" class="curtain-viewer-sub">Passa o telemóvel antes de abrir.</p>
+              <div class="curtain-drag-cue" aria-hidden="true">
+                <svg class="curtain-chevrons-svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/><path d="m18 9-6-6-6 6" opacity="0.5"/></svg>
+                <span>Arrasta para cima e segura para ler</span>
+              </div>
+              <div class="curtain-handle" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div id="azul-answer-control" class="azul-answer-control hidden">
+            <button id="btn-toggle-azul-answer" class="btn btn-secondary btn-sm btn-block" type="button">
+              👁 Ver Resposta (ao deslizar)
+            </button>
+          </div>
+
+          <div id="card-meta-actions" class="card-meta-actions">
+            <button id="btn-draw-another" class="btn btn-ghost btn-xs" type="button">
+              ⏭ Skip (1/1 disponível nesta ronda)
+            </button>
+          </div>
+        </article>
+
+        <section id="timer-card" class="card timer-card" aria-label="Cronómetro">
+          <div class="timer-top">
+            <div class="timer-display-group">
+              <div id="timer-display" class="timer-display">00:30</div>
+              <span id="timer-status-text" class="timer-status-text">Pronto</span>
+            </div>
+            <div class="timer-meta-pills">
+              <span id="timer-cue-badge" class="badge badge-gold hidden" aria-live="polite"></span>
+              <span id="timer-duration-badge" class="badge badge-subtle">30s</span>
+            </div>
+          </div>
+
+          <div class="timer-progress-track" aria-hidden="true">
+            <div id="timer-progress-bar" class="timer-progress-bar"></div>
+          </div>
+
+          <div id="timer-expired-alert" class="timer-expired-alert hidden" role="alert">
+            ⏰ Tempo esgotado!
+          </div>
+
+          <div id="timer-controls" class="timer-controls single-btn">
+            <button id="btn-timer-toggle" class="btn btn-secondary btn-lg" type="button">▶ Iniciar</button>
+            <button id="btn-timer-reset" class="btn btn-ghost btn-lg hidden" type="button">↺ Reiniciar</button>
+          </div>
+        </section>
+
+        <section id="round-actions-primary" class="round-actions">
+          <button id="btn-round-hit" class="btn btn-success btn-xl" type="button">
+            ✓ Acertou!
+          </button>
+          <button id="btn-round-miss" class="btn btn-danger-soft btn-xl" type="button">
+            ✕ Falhou / Passar
+          </button>
+        </section>
+      </section>
+    </main>
+
+    <!-- PARTY: VITÓRIA -->
+    <main id="screen-victory" class="screen hidden">
+      <section class="card victory-card">
+        <div class="victory-trophy" aria-hidden="true">🏆</div>
+        <span class="badge badge-gold">CAMPEÕES DA FESTA!</span>
+        <h2 id="victory-team-name" class="victory-team-name">Equipa Vencedora</h2>
+        <p id="victory-players-list" class="victory-players"></p>
+        <p class="muted">Reuniram os 5 discos coloridos e superaram o Desafio Final!</p>
+
+        <div id="victory-scoreboard" class="victory-scoreboard"></div>
+
+        <div class="victory-actions">
+          <button id="btn-play-again-same" class="btn btn-primary btn-xl btn-block" type="button">
+            🔄 Novo Jogo (Mesmas Equipas)
+          </button>
+          <button id="btn-new-game-setup" class="btn btn-secondary btn-lg btn-block" type="button">
+            ⚙ Configurar Novo Jogo
+          </button>
+          <button id="btn-party-victory-hub" class="btn btn-ghost btn-lg btn-block" type="button">
+            🏠 Voltar ao Menu Principal
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         JOGO 2: NA ESCALA (0–20) — ESTILO WAVELENGTH
+         ==================================================================== -->
+
+    <!-- ESCALA: CONFIGURAÇÃO PRÉ-JOGO -->
+    <main id="screen-escala-setup" class="screen hidden">
+      <section id="escala-resume-banner" class="card resume-banner hidden" aria-label="Partida Na Escala em curso">
+        <div class="resume-info">
+          <span class="badge badge-accent">Partida em curso</span>
+          <h2>Continuar Na Escala (0–20)?</h2>
+          <p id="escala-resume-subtitle" class="muted"></p>
+        </div>
+        <div class="resume-actions">
+          <button id="btn-escala-resume" class="btn btn-escala btn-lg" type="button">Retomar Partida</button>
+          <button id="btn-escala-discard" class="btn btn-ghost" type="button">Descartar</button>
+        </div>
+      </section>
+
+      <section class="hero-intro">
+        <h2>Na Escala (0–20) 🎯</h2>
+        <p class="muted">Acerta no número secreto através de pistas! <strong>4 pts</strong> exato · <strong>2 pts</strong> (±1) · <strong>1 pt</strong> (±2).</p>
+      </section>
+
+      <section id="escala-setup-rules-card" class="card setup-section">
+        <div class="section-header-stack">
+          <h3>1. Modo e Regras</h3>
+          <p id="escala-lock-banner" class="lock-note hidden">
+            🔒 Opções bloqueadas durante a partida em curso. Descarta a partida para alterar.
+          </p>
+        </div>
+
+        <!-- Modo: Solo ou Equipas -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Modo de Jogo</strong>
+            <span class="muted small">Solo pontua individualmente; Equipas jogam em grupo uma de cada vez.</span>
+          </div>
+          <div class="segmented" role="tablist" aria-label="Modo de jogo Na Escala">
+            <button id="btn-escala-mode-solo" class="segmented-btn active" type="button" data-escala-mode="solo">👤 Solo</button>
+            <button id="btn-escala-mode-teams" class="segmented-btn" type="button" data-escala-mode="teams">👥 Equipas</button>
+          </div>
+        </div>
+
+        <!-- Seleção de Temas das Escalas / Modo Personalizado -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Temas das Escalas</strong>
+            <span id="escala-themes-summary" class="muted small">Joga com todos os temas, escolhe só os que quiseres ou usa o modo Personalizado.</span>
+          </div>
+          <div class="theme-picker-wrap">
+            <div class="pill-group">
+              <button id="btn-escala-themes-all" type="button" class="pill-btn theme-chip active">✨ Todos os Temas</button>
+              <button id="btn-escala-theme-custom" type="button" class="pill-btn theme-chip">✏️ Personalizado</button>
+            </div>
+            <div id="escala-theme-chips" class="pill-group"></div>
+          </div>
+        </div>
+
+        <!-- Pontuação Alvo -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Condição de Vitória (Pontuação Alvo)</strong>
+            <span class="muted small">Vence quem atingir ou ultrapassar este total de pontos.</span>
+          </div>
+          <div class="target-score-row">
+            <div class="pill-group" id="escala-target-presets">
+              <button type="button" class="pill-btn" data-target="15">15 pts</button>
+              <button type="button" class="pill-btn active" data-target="20">20 pts</button>
+              <button type="button" class="pill-btn" data-target="30">30 pts</button>
+            </div>
+            <div class="custom-target-wrap">
+              <label for="input-escala-target" class="small muted">Outro:</label>
+              <input id="input-escala-target" type="number" class="text-input target-number-input" min="4" max="200" value="20" aria-label="Pontuação alvo personalizada" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Passo 2A: Jogadores Solo (com ordem ↑ / ↓) -->
+      <section id="escala-solo-card" class="card setup-section">
+        <div class="section-header">
+          <div>
+            <h3>2. Jogadores e Ordem</h3>
+            <p class="muted small">Usa as setas ↑ / ↓ para definir a ordem de jogo e de votação.</p>
+          </div>
+          <div class="stepper" role="group" aria-label="Número de jogadores Solo">
+            <button id="btn-escala-solo-minus" class="stepper-btn" type="button" aria-label="Menos um jogador">−</button>
+            <span id="escala-solo-count" class="stepper-value">3</span>
+            <button id="btn-escala-solo-plus" class="stepper-btn" type="button" aria-label="Mais um jogador">+</button>
+          </div>
+        </div>
+        <div id="escala-solo-players-list" class="players-config-list"></div>
+      </section>
+
+      <!-- Passo 2B: Equipas (Modo Equipas) -->
+      <section id="escala-teams-card" class="card setup-section hidden">
+        <div class="section-header">
+          <div>
+            <h3>2. Equipas</h3>
+            <p class="muted small">Mínimo 2 equipas e pelo menos 2 jogadores por equipa.</p>
+          </div>
+          <div class="stepper" role="group" aria-label="Número de equipas Na Escala">
+            <button id="btn-escala-teams-minus" class="stepper-btn" type="button" aria-label="Menos uma equipa">−</button>
+            <span id="escala-teams-count" class="stepper-value">2</span>
+            <button id="btn-escala-teams-plus" class="stepper-btn" type="button" aria-label="Mais uma equipa">+</button>
+          </div>
+        </div>
+        <div id="escala-teams-list" class="teams-config-list"></div>
+
+        <div class="section-header" style="margin-top:6px;">
+          <div>
+            <h3>3. Jogadores nas Equipas</h3>
+            <p class="muted small">Distribui automaticamente ou manualmente pelos grupos.</p>
+          </div>
+          <div class="stepper" role="group" aria-label="Número de jogadores em equipas">
+            <button id="btn-escala-tplayers-minus" class="stepper-btn" type="button" aria-label="Menos um jogador">−</button>
+            <span id="escala-tplayers-count" class="stepper-value">4</span>
+            <button id="btn-escala-tplayers-plus" class="stepper-btn" type="button" aria-label="Mais um jogador">+</button>
+          </div>
+        </div>
+
+        <div class="distribution-bar">
+          <div class="segmented" role="tablist" aria-label="Modo de distribuição Na Escala">
+            <button id="btn-escala-dist-auto" class="segmented-btn active" type="button">Automática</button>
+            <button id="btn-escala-dist-manual" class="segmented-btn" type="button">Manual</button>
+          </div>
+          <button id="btn-escala-shuffle" class="btn btn-secondary btn-sm" type="button">🔀 Baralhar</button>
+        </div>
+
+        <div id="escala-team-balance" class="team-balance-summary"></div>
+        <div id="escala-team-players-list" class="players-config-list"></div>
+      </section>
+
+      <p id="escala-validation-error" class="error-text hidden" role="alert"></p>
+
+      <div class="setup-footer">
+        <button id="btn-escala-start" class="btn btn-escala btn-xl btn-block" type="button">
+          🎯 Começar Na Escala!
+        </button>
+      </div>
+    </main>
+
+    <!-- ESCALA: ECRÃ DE JOGO -->
+    <main id="screen-escala-game" class="screen hidden">
+      <!-- Barra de Ronda & Placar Compacto -->
+      <section class="card escala-topbar-card">
+        <div class="escala-round-meta">
+          <span id="escala-round-badge" class="badge badge-accent">Ronda 1</span>
+          <span id="escala-target-badge" class="badge badge-gold">🎯 Alvo: 20 pts</span>
+        </div>
+        <div id="escala-scoreboard" class="escala-scoreboard"></div>
+      </section>
+
+      <!-- Cartão da Escala da Ronda (sempre visível após definida) -->
+      <section id="escala-active-scale-banner" class="card escala-scale-banner hidden">
+        <div id="escala-scale-banner-eyebrow" class="scale-banner-eyebrow">Escala desta ronda</div>
+        <div class="scale-endpoints">
+          <div class="scale-end scale-end-left">
+            <span class="scale-end-num">0</span>
+            <strong id="escala-banner-left">Imperdoável</strong>
+          </div>
+          <span class="scale-arrow" aria-hidden="true">⟷</span>
+          <div class="scale-end scale-end-right">
+            <span class="scale-end-num">20</span>
+            <strong id="escala-banner-right">Perdoável</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- FASE 1 (Opcional): Inserir Escala Personalizada -->
+      <section id="escala-phase-custom" class="card escala-phase-card hidden">
+        <span class="badge badge-accent">✏️ Modo Personalizado</span>
+        <h3>Cria a escala desta ronda</h3>
+        <p class="muted small">Define o extremo <strong>0 (Esquerda)</strong> e o extremo <strong>20 (Direita)</strong> antes de revelar o número secreto.</p>
+
+        <div class="custom-scale-inputs">
+          <div>
+            <label for="input-custom-left" class="small muted">Extremo Esquerdo (0)</label>
+            <input id="input-custom-left" type="text" class="text-input" placeholder="Ex: Pior Filme de Sempre" maxlength="42" />
+          </div>
+          <div>
+            <label for="input-custom-right" class="small muted">Extremo Direito (20)</label>
+            <input id="input-custom-right" type="text" class="text-input" placeholder="Ex: Obra-Prima do Cinema" maxlength="42" />
+          </div>
+        </div>
+        <p id="escala-custom-error" class="error-text hidden" role="alert"></p>
+        <button id="btn-escala-confirm-custom" class="btn btn-escala btn-xl btn-block" type="button">
+          ✓ Confirmar Escala
+        </button>
+      </section>
+
+      <!-- FASE 2: Ecrã de Privacidade do Pista / Narrador -->
+      <section id="escala-phase-narrator-pass" class="card escala-phase-card escala-privacy-card hidden">
+        <div class="privacy-lock-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <span id="escala-narrator-team-pill" class="badge badge-subtle hidden"></span>
+        <span class="turn-eyebrow">Pista / Narrador desta ronda</span>
+        <h2 id="escala-narrator-pass-name" class="privacy-big-name">Jogador 1</h2>
+        <p class="muted">
+          Passa o telemóvel a <strong id="escala-narrator-pass-inline">Jogador 1</strong>. Os restantes jogadores <strong>não podem</strong> olhar para o ecrã!
+        </p>
+        <button id="btn-escala-show-secret" class="btn btn-escala btn-xl btn-block" type="button">
+          👁 Ver Número Secreto (0–20)
+        </button>
+      </section>
+
+      <!-- FASE 3: Número Secreto (Só o Narrador Vê) -->
+      <section id="escala-phase-narrator-secret" class="card escala-phase-card hidden">
+        <div class="secret-header">
+          <span class="badge badge-gold">🤫 SÓ PARA <span id="escala-secret-narrator-name">JOGADOR</span></span>
+          <div class="secret-number-display">
+            <span>Número Secreto:</span>
+            <strong id="escala-secret-number-value">14</strong>
+          </div>
+        </div>
+
+        <div id="escala-secret-dial-mount" class="dial-mount"></div>
+
+        <p class="muted small center-text">
+          Memoriza a posição na escala e pensa numa pista/exemplo. Clica em baixo para esconder o número antes de falares em voz alta!
+        </p>
+
+        <button id="btn-escala-hide-secret" class="btn btn-primary btn-xl btn-block" type="button">
+          🙈 Esconder e Começar Ronda
+        </button>
+      </section>
+
+      <!-- FASE 4A (Solo): Ecrã de Privacidade de Cada Votante -->
+      <section id="escala-phase-voter-pass" class="card escala-phase-card escala-privacy-card hidden">
+        <div class="privacy-lock-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+        </div>
+        <span id="escala-voter-progress" class="badge badge-accent">Palpite 1 de 2</span>
+        <p id="escala-clue-reminder" class="clue-reminder-box"></p>
+        <span class="turn-eyebrow">Passa o telemóvel a</span>
+        <h2 id="escala-voter-pass-name" class="privacy-big-name">Jogador 2</h2>
+        <p class="muted small">Cada jogador regista o seu palpite (0–20) em segredo.</p>
+        <button id="btn-escala-open-vote" class="btn btn-escala btn-xl btn-block" type="button">
+          🎯 Escolher o Meu Palpite
+        </button>
+      </section>
+
+      <!-- FASE 4B: Votação com Mostrador Interativo 0–20 -->
+      <section id="escala-phase-vote" class="card escala-phase-card hidden">
+        <div class="vote-header">
+          <span id="escala-vote-actor-badge" class="badge badge-accent">Palpite de Jogador 2</span>
+          <h3 id="escala-vote-heading">Onde achas que está a pista?</h3>
+          <p id="escala-vote-subtitle" class="muted small"></p>
+        </div>
+
+        <!-- Mostrador Semicircular Interativo -->
+        <div id="escala-vote-dial-mount" class="dial-mount"></div>
+
+        <!-- Controlos sincronizados: Botões - / Valor / + e Slider -->
+        <div class="dial-controls-box">
+          <div class="dial-stepper-row">
+            <button id="btn-dial-minus" class="btn btn-secondary dial-step-btn" type="button" aria-label="Diminuir palpite">− 1</button>
+            <div class="dial-current-readout">
+              <span class="small muted">Palpite</span>
+              <strong id="dial-current-value">10</strong>
+            </div>
+            <button id="btn-dial-plus" class="btn btn-secondary dial-step-btn" type="button" aria-label="Aumentar palpite">+ 1</button>
+          </div>
+          <input id="escala-vote-slider" class="dial-range-slider" type="range" min="0" max="20" step="1" value="10" aria-label="Selecionar número de 0 a 20" />
+          <div class="dial-range-ends" aria-hidden="true">
+            <span>0</span>
+            <span>5</span>
+            <span>10</span>
+            <span>15</span>
+            <span>20</span>
+          </div>
+        </div>
+
+        <button id="btn-escala-submit-vote" class="btn btn-success btn-xl btn-block" type="button">
+          ✓ Confirmar Palpite (10)
+        </button>
+      </section>
+
+      <!-- FASE 5: Revelação & Pontuação -->
+      <section id="escala-phase-reveal" class="card escala-phase-card hidden">
+        <div class="reveal-header">
+          <span class="badge badge-gold">✨ REVELAÇÃO DA RONDA</span>
+          <h3>Número Secreto: <span id="escala-reveal-secret-num" class="reveal-big-num">14</span></h3>
+          <div class="scoring-legend-row" aria-label="Legenda de pontuação">
+            <span class="score-pill score-pill-4">Exato: +4 pts</span>
+            <span class="score-pill score-pill-2">±1: +2 pts</span>
+            <span class="score-pill score-pill-1">±2: +1 pt</span>
+          </div>
+        </div>
+
+        <div id="escala-reveal-dial-mount" class="dial-mount"></div>
+
+        <div id="escala-reveal-results" class="reveal-results-list"></div>
+
+        <button id="btn-escala-next-round" class="btn btn-escala btn-xl btn-block" type="button">
+          ➡ Próxima Ronda
+        </button>
+      </section>
+    </main>
+
+    <!-- ESCALA: ECRÃ DE VITÓRIA / PÓDIO -->
+    <main id="screen-escala-victory" class="screen hidden">
+      <section class="card victory-card">
+        <div class="victory-trophy" aria-hidden="true">🏆</div>
+        <span class="badge badge-gold">FIM DO JOGO — NA ESCALA (0–20)</span>
+        <h2 id="escala-victory-winner" class="victory-team-name">Vencedor!</h2>
+        <p id="escala-victory-subtitle" class="victory-players"></p>
+
+        <div id="escala-victory-podium" class="escala-podium-list"></div>
+
+        <div class="victory-actions">
+          <button id="btn-escala-play-again" class="btn btn-escala btn-xl btn-block" type="button">
+            🔄 Novo Jogo (Mesma Configuração)
+          </button>
+          <button id="btn-escala-victory-setup" class="btn btn-secondary btn-lg btn-block" type="button">
+            ⚙ Configurar Novo Jogo
+          </button>
+          <button id="btn-escala-victory-hub" class="btn btn-ghost btn-lg btn-block" type="button">
+            🏠 Voltar ao Menu Principal
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         JOGO 3: AVALON (MODO MESA / BARALHO NORMAL DE CARTAS)
+         ==================================================================== -->
+
+    <!-- AVALON: CONFIGURAÇÃO PRÉ-JOGO + PREPARAÇÃO DAS CARTAS -->
+    <main id="screen-avalon-setup" class="screen hidden">
+      <section id="avalon-resume-banner" class="card resume-banner hidden" aria-label="Partida Avalon em curso">
+        <div class="resume-info">
+          <span class="badge badge-accent">Partida em curso</span>
+          <h2>Continuar Avalon (Baralho)?</h2>
+          <p id="avalon-resume-subtitle" class="muted"></p>
+        </div>
+        <div class="resume-actions">
+          <button id="btn-avalon-resume" class="btn btn-avalon btn-lg" type="button">Retomar Partida</button>
+          <button id="btn-avalon-discard" class="btn btn-ghost" type="button">Descartar</button>
+        </div>
+      </section>
+
+      <section class="hero-intro">
+        <h2>Avalon (Modo Baralho) ⚔️</h2>
+        <p class="muted">1 telemóvel + 1 baralho normal (Copas/Ouros = Vermelhas · Espadas/Paus = Pretas · Joker = Líder).</p>
+      </section>
+
+      <!-- Passo 1: Jogadores & Papéis (Bloqueado Após Iniciar) -->
+      <section id="avalon-setup-rules-card" class="card setup-section">
+        <div class="section-header-stack">
+          <h3>1. Jogadores e Papéis</h3>
+          <p id="avalon-lock-banner" class="lock-note hidden">
+            🔒 Opções bloqueadas durante a partida em curso. Descarta a partida para alterar.
+          </p>
+        </div>
+
+        <!-- Seletor 5 a 10 jogadores -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Número de Jogadores</strong>
+            <span id="avalon-balance-text" class="muted small">6 jogadores: 4 do Bem · 2 do Mal · Maioria: 4+ votos</span>
+          </div>
+          <div class="pill-group avalon-player-pills" id="avalon-player-count-pills" role="group" aria-label="Número de jogadores">
+            <button type="button" class="pill-btn" data-players="5">5</button>
+            <button type="button" class="pill-btn active" data-players="6">6</button>
+            <button type="button" class="pill-btn" data-players="7">7</button>
+            <button type="button" class="pill-btn" data-players="8">8</button>
+            <button type="button" class="pill-btn" data-players="9">9</button>
+            <button type="button" class="pill-btn" data-players="10">10</button>
+          </div>
+        </div>
+
+        <!-- Papéis do Bem -->
+        <div class="avalon-role-group">
+          <div class="avalon-role-group-header">
+            <span class="badge avalon-badge-good">🛡️ Lado do Bem (<span id="avalon-good-count">4</span>)</span>
+            <button id="btn-avalon-preset" class="btn btn-ghost btn-xs" type="button" title="Aplicar papéis equilibrados recomendados">
+              ✨ Sugestão Equilibrada
+            </button>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <div class="option-label">
+              <span><strong class="suit-red">K♥</strong> Merlin <em class="muted small">(obrigatório)</em></span>
+              <span class="muted small">Vê os Maus na Noite Inicial (exceto Mordred).</span>
+            </div>
+            <label class="switch" aria-label="Merlin obrigatório">
+              <input type="checkbox" checked disabled />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <div class="option-label">
+              <span><strong class="suit-red">Q♥</strong> Percival</span>
+              <span class="muted small">Vê Merlin e Morgana, sem saber qual é qual.</span>
+            </div>
+            <label class="switch" aria-label="Ativar Percival">
+              <input type="checkbox" id="toggle-avalon-percival" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="avalon-filler-note" id="avalon-servants-note">
+            + 2 Servos Leais de Artur (cartas vermelhas normais)
+          </div>
+        </div>
+
+        <!-- Papéis do Mal -->
+        <div class="avalon-role-group">
+          <div class="avalon-role-group-header">
+            <span class="badge avalon-badge-evil">⚔️ Lado do Mal (<span id="avalon-evil-count">2</span>)</span>
+            <span id="avalon-evil-slots-note" class="muted small">Especiais: 1 / 1</span>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <div class="option-label">
+              <span><strong class="suit-black">K♠</strong> Assassino <em class="muted small">(obrigatório)</em></span>
+              <span class="muted small">Tenta eliminar o Merlin se o Bem vencer 3 missões.</span>
+            </div>
+            <label class="switch" aria-label="Assassino obrigatório">
+              <input type="checkbox" checked disabled />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <div class="option-label">
+              <span><strong class="suit-black">Q♠</strong> Morgana</span>
+              <span class="muted small">Finge ser o Merlin perante o Percival.</span>
+            </div>
+            <label class="switch" aria-label="Ativar Morgana">
+              <input type="checkbox" id="toggle-avalon-morgana" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <div class="option-label">
+              <span><strong class="suit-black">J♠</strong> Mordred</span>
+              <span class="muted small">Invisível para o Merlin (não levanta o polegar).</span>
+            </div>
+            <label class="switch" aria-label="Ativar Mordred">
+              <input type="checkbox" id="toggle-avalon-mordred" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <div class="option-label">
+              <span><strong class="suit-black">A♠</strong> Oberon</span>
+              <span class="muted small">Não vê os outros Maus e não é visto por eles.</span>
+            </div>
+            <label class="switch" aria-label="Ativar Oberon">
+              <input type="checkbox" id="toggle-avalon-oberon" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="avalon-filler-note" id="avalon-minions-note">
+            + 0 Lacaios de Mordred
+          </div>
+        </div>
+
+        <p id="avalon-role-warning" class="lock-note hidden"></p>
+
+        <!-- House Rule 6 Jogadores -->
+        <div id="avalon-houserule-row" class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>House Rule: 2 falhas na Missão 4 com 6 jog.</strong>
+            <span class="muted small">Por defeito desligado (regra oficial: 2 falhas só em 7+ jogadores).</span>
+          </div>
+          <label class="switch" aria-label="Ativar 2 falhas na Missão 4 com 6 jogadores">
+            <input type="checkbox" id="toggle-avalon-m4-six" />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Passo 2: Preparação Automática das Cartas -->
+      <section class="card setup-section">
+        <div class="section-header-stack">
+          <div class="avalon-deck-header-row">
+            <h3>2. Preparação das Cartas 🃏</h3>
+            <span id="avalon-total-cards-badge" class="badge badge-gold">Total: 27 cartas</span>
+          </div>
+          <p id="avalon-total-cards-formula" class="muted small">6 identidades + 12 votação + 8 missão + 1 Joker</p>
+        </div>
+
+        <div id="avalon-setup-cards-guide" class="avalon-cards-guide"></div>
+      </section>
+
+      <!-- Pré-visualização da Tabela de Missões -->
+      <section class="card setup-section">
+        <div class="section-header-stack">
+          <h3>3. Resumo das 5 Missões</h3>
+          <p id="avalon-setup-missions-note" class="muted small"></p>
+        </div>
+        <div id="avalon-setup-missions-preview" class="avalon-missions-track"></div>
+      </section>
+
+      <div class="setup-footer">
+        <button id="btn-avalon-start" class="btn btn-avalon btn-xl btn-block" type="button">
+          🌙 Começar: Guião da Noite Inicial
+        </button>
+      </div>
+    </main>
+
+    <!-- AVALON: ECRÃ DE JOGO (NOITE INICIAL, PAINEL DE MISSÕES & ASSASSINO) -->
+    <main id="screen-avalon-game" class="screen hidden">
+      <!-- Barra Superior de Estado: Bem vs Mal + Rejeições -->
+      <section class="card avalon-status-card">
+        <div class="avalon-scores-row">
+          <div class="avalon-score-box avalon-score-good">
+            <span class="avalon-score-eyebrow">
+              <svg class="ui-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Bem
+            </span>
+            <strong id="avalon-good-score">0</strong>
+            <span class="muted small">/ 3</span>
+          </div>
+
+          <div class="avalon-meta-center">
+            <span id="avalon-players-badge" class="badge badge-subtle">6 jogadores</span>
+            <span id="avalon-majority-badge" class="badge badge-accent">Maioria: 4+ votos</span>
+          </div>
+
+          <div class="avalon-score-box avalon-score-evil">
+            <span class="avalon-score-eyebrow">
+              <svg class="ui-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/></svg>
+              Mal
+            </span>
+            <strong id="avalon-evil-score">0</strong>
+            <span class="muted small">/ 3</span>
+          </div>
+        </div>
+
+        <!-- Tabela das 5 Missões -->
+        <div id="avalon-game-missions-track" class="avalon-missions-track"></div>
+
+        <!-- Botões de Consulta Rápida -->
+        <div class="avalon-quick-tools">
+          <button id="btn-avalon-open-night" class="btn btn-ghost btn-xs" type="button">
+            <svg class="ui-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            Noite Inicial
+          </button>
+          <button id="btn-avalon-open-cards" class="btn btn-ghost btn-xs" type="button">
+            <svg class="ui-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="12" height="16" rx="2"/><path d="M15 6h4a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-4"/></svg>
+            Cartas
+          </button>
+          <button id="btn-avalon-open-tutorial" class="btn btn-ghost btn-xs" type="button">
+            <svg class="ui-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            Como Jogar
+          </button>
+        </div>
+      </section>
+
+      <!-- FASE A: GUIÃO DINÂMICO DA NOITE INICIAL -->
+      <section id="avalon-phase-night" class="card avalon-phase-card hidden">
+        <div class="avalon-night-header">
+          <span class="badge badge-gold">🌙 NOITE INICIAL — LER EM VOZ ALTA</span>
+          <h3>Guião Adaptado aos Papéis</h3>
+          <p class="muted small">Um jogador (ou narrador) lê em voz alta com pausas de 3 segundos entre cada etapa.</p>
+        </div>
+
+        <!-- Controlo de Pausa de 3 Segundos -->
+        <div class="avalon-pause-bar">
+          <button id="btn-avalon-pause-3s" class="btn btn-secondary btn-sm" type="button">
+            ⏱ Pausa 3s
+          </button>
+          <span id="avalon-pause-status" class="muted small">Pronto para cronometrar 3 segundos de silêncio.</span>
+        </div>
+
+        <!-- Passos dinâmicos da Noite Inicial -->
+        <ol id="avalon-night-steps" class="avalon-night-steps"></ol>
+
+        <div class="avalon-night-nav">
+          <button id="btn-avalon-night-next-step" class="btn btn-secondary btn-lg" type="button">
+            ▶ Próxima Fala
+          </button>
+          <button id="btn-avalon-finish-night" class="btn btn-avalon btn-lg" type="button">
+            ☀️ Ir para a Missão
+          </button>
+        </div>
+      </section>
+
+      <!-- FASE B: PAINEL RONDA A RONDA (VOTAÇÃO & RESULTADO DA MISSÃO) -->
+      <section id="avalon-phase-round" class="phase-section hidden">
+        <!-- Informação da Missão Ativa & Limiar -->
+        <section class="card avalon-mission-panel">
+          <div class="avalon-mission-top">
+            <div>
+              <span class="turn-eyebrow">Missão Atual</span>
+              <h2 id="avalon-current-mission-title">Missão 1</h2>
+            </div>
+            <span id="avalon-mission-fail-rule" class="badge badge-subtle">1 falha sabota</span>
+          </div>
+
+          <div class="avalon-mission-callout">
+            <p id="avalon-mission-instruction">
+              O <strong>Líder (Joker)</strong> propõe <strong>2 jogadores</strong> para esta missão.
+            </p>
+            <p id="avalon-vote-threshold-text" class="muted small">
+              Votação na mesa: são precisos pelo menos <strong>4 votos Vermelhos</strong> (de 6) para aprovar a equipa.
+            </p>
+          </div>
+
+          <!-- Contador de Rejeições Seguidas (0/5) -->
+          <div class="avalon-rejections-box">
+            <div class="avalon-rejections-header">
+              <span>Rejeições seguidas</span>
+              <strong id="avalon-rejections-counter">0 / 5</strong>
+            </div>
+            <div id="avalon-rejections-dots" class="avalon-rejections-dots" aria-hidden="true"></div>
+            <p id="avalon-rejections-warning" class="error-text hidden" role="alert">
+              ⚠️ Atenção: 4 rejeições! Se a próxima proposta for rejeitada, o Mal vence imediatamente!
+            </p>
+          </div>
+
+          <!-- Ações de Votação da Equipa -->
+          <div id="avalon-vote-actions" class="avalon-actions-grid">
+            <button id="btn-avalon-team-approved" class="btn btn-success btn-xl" type="button">
+              ✓ Equipa Aprovada
+            </button>
+            <button id="btn-avalon-team-rejected" class="btn btn-danger-soft btn-xl" type="button">
+              ✕ Equipa Rejeitada (+1)
+            </button>
+          </div>
+
+          <!-- Sub-painel: Registo do Resultado da Missão (após Equipa Aprovada) -->
+          <div id="avalon-mission-outcome-panel" class="avalon-outcome-panel hidden">
+            <div class="avalon-outcome-header">
+              <span class="badge badge-gold">🃏 MISSÃO EM CURSO NA MESA</span>
+              <h3 id="avalon-outcome-title">Registar Resultado da Missão 1</h3>
+              <p id="avalon-outcome-hint" class="muted small">
+                Os jogadores da missão entregam secretamente 1 carta (Vermelha = Sucesso · Preta = Falha). Baralhem antes de revelar!
+              </p>
+            </div>
+            <div class="avalon-actions-grid">
+              <button id="btn-avalon-mission-success" class="btn btn-success btn-xl" type="button">
+                🛡️ Sucesso (Bem +1)
+              </button>
+              <button id="btn-avalon-mission-fail" class="btn btn-danger-soft btn-xl" type="button">
+                ⚔️ Falha (Mal +1)
+              </button>
+            </div>
+            <button id="btn-avalon-outcome-cancel" class="btn btn-ghost btn-sm btn-block" type="button">
+              ↩ Voltar à Votação
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <!-- FASE C: DISPARO DO ASSASSINO (BEM COM 3 MISSÕES) -->
+      <section id="avalon-phase-assassin" class="card avalon-phase-card avalon-assassin-card hidden">
+        <div class="privacy-lock-icon" aria-hidden="true">🗡️</div>
+        <span class="badge badge-gold">ÚLTIMA OPORTUNIDADE DO MAL</span>
+        <h2>Disparo do Assassino!</h2>
+        <p class="muted">
+          O <strong>Bem venceu 3 missões</strong>! Agora todos os jogadores do Mal revelam as suas cartas pretas e debatem livremente na mesa.
+        </p>
+        <div class="avalon-assassin-box">
+          O <strong class="suit-black">K♠ Assassino (Rei de Espadas)</strong> tem 1 disparo para apontar quem acredita ser o <strong class="suit-red">K♥ Merlin (Rei de Copas)</strong>.
+        </div>
+
+        <div class="avalon-actions-grid" style="width:100%;">
+          <button id="btn-avalon-assassin-hit" class="btn btn-danger-soft btn-xl" type="button">
+            🗡️ Acertou no Merlin (Mal vence)
+          </button>
+          <button id="btn-avalon-assassin-miss" class="btn btn-success btn-xl" type="button">
+            🛡️ Falhou (Bem vence!)
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- AVALON: ECRÃ DE VITÓRIA -->
+    <main id="screen-avalon-victory" class="screen hidden">
+      <section class="card victory-card">
+        <div id="avalon-victory-icon" class="victory-trophy" aria-hidden="true">🏆</div>
+        <span class="badge badge-gold">FIM DA PARTIDA — AVALON</span>
+        <h2 id="avalon-victory-title" class="victory-team-name">Vitória do Bem!</h2>
+        <p id="avalon-victory-reason" class="victory-players"></p>
+
+        <div id="avalon-victory-missions" class="avalon-missions-track" style="width:100%;"></div>
+
+        <div class="victory-actions">
+          <button id="btn-avalon-play-again" class="btn btn-avalon btn-xl btn-block" type="button">
+            🔄 Novo Jogo (Mesma Configuração)
+          </button>
+          <button id="btn-avalon-victory-setup" class="btn btn-secondary btn-lg btn-block" type="button">
+            ⚙ Configurar Novo Jogo
+          </button>
+          <button id="btn-avalon-victory-hub" class="btn btn-ghost btn-lg btn-block" type="button">
+            🏠 Voltar ao Menu Principal
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         JOGO 4: IMPOSTOR (REVELAÇÃO ANTI-RELANCE, DISCUSSÃO & VOTAÇÃO)
+         ==================================================================== -->
+
+    <!-- IMPOSTOR: CONFIGURAÇÃO PRÉ-JOGO -->
+    <main id="screen-impostor-setup" class="screen hidden">
+      <section id="impostor-resume-banner" class="card resume-banner hidden" aria-label="Partida Impostor em curso">
+        <div class="resume-info">
+          <span class="badge badge-accent">Partida em curso</span>
+          <h2>Continuar Impostor?</h2>
+          <p id="impostor-resume-subtitle" class="muted"></p>
+        </div>
+        <div class="resume-actions">
+          <button id="btn-impostor-resume" class="btn btn-impostor btn-lg" type="button">Retomar Partida</button>
+          <button id="btn-impostor-discard" class="btn btn-ghost" type="button">Descartar</button>
+        </div>
+      </section>
+
+      <section class="hero-intro">
+        <h2>Impostor 🕵️</h2>
+        <p class="muted">Configura os jogadores, os temas e as regras antes de começar. Cada pessoa arrasta a cortina para ver o seu papel em segredo.</p>
+      </section>
+
+      <!-- Passo 1: Jogadores & Ordem -->
+      <section id="impostor-players-card" class="card setup-section">
+        <div class="section-header">
+          <div>
+            <h3>1. Jogadores (mín. 3)</h3>
+            <p class="muted small">Define os nomes e a ordem de passagem do telemóvel.</p>
+          </div>
+          <div class="stepper" role="group" aria-label="Número de jogadores Impostor">
+            <button id="btn-impostor-players-minus" class="stepper-btn" type="button" aria-label="Menos um jogador">−</button>
+            <span id="impostor-players-count" class="stepper-value">4</span>
+            <button id="btn-impostor-players-plus" class="stepper-btn" type="button" aria-label="Mais um jogador">+</button>
+          </div>
+        </div>
+        <div id="impostor-players-list" class="players-config-list"></div>
+      </section>
+
+      <!-- Passo 2: Regras, Impostores & Temas (Bloqueado Após Iniciar) -->
+      <section id="impostor-setup-rules-card" class="card setup-section">
+        <div class="section-header-stack">
+          <h3>2. Opções e Temas</h3>
+          <p id="impostor-lock-banner" class="lock-note hidden">
+            🔒 Opções bloqueadas durante a partida em curso. Descarta a partida para alterar.
+          </p>
+        </div>
+
+        <!-- Número de Impostores -->
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>Número de Impostores</strong>
+            <span id="impostor-count-hint" class="muted small">Máximo 1 para 4 jogadores (mantém maioria de civis).</span>
+          </div>
+          <div class="stepper" role="group" aria-label="Número de impostores">
+            <button id="btn-impostor-count-minus" class="stepper-btn" type="button" aria-label="Menos um impostor">−</button>
+            <span id="impostor-count-display" class="stepper-value">1</span>
+            <button id="btn-impostor-count-plus" class="stepper-btn" type="button" aria-label="Mais um impostor">+</button>
+          </div>
+        </div>
+
+        <!-- Fonte das Palavras / Temas -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Temas das Palavras</strong>
+            <span id="impostor-themes-summary" class="muted small">Escolhe «Todos», seleciona só os temas que quiseres ou usa o modo Personalizado.</span>
+          </div>
+          <div class="theme-picker-wrap">
+            <div class="pill-group">
+              <button id="btn-impostor-themes-all" type="button" class="pill-btn theme-chip active">✨ Todos os Temas</button>
+              <button id="btn-impostor-theme-custom" type="button" class="pill-btn theme-chip">✏️ Personalizado</button>
+            </div>
+            <div id="impostor-theme-chips" class="pill-group"></div>
+          </div>
+        </div>
+
+        <!-- Dica para o Impostor -->
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>Dica para o Impostor</strong>
+            <span class="muted small">Ativo: o impostor vê o tema e 1 dica. Desligado: vê apenas «IMPOSTOR».</span>
+          </div>
+          <label class="switch" aria-label="Ativar dica para o impostor">
+            <input type="checkbox" id="toggle-impostor-hint" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- Quem Começa Aleatório -->
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>Quem começa a falar aleatório</strong>
+            <span class="muted small">Sorteia quem inicia a ronda de pistas na mesa.</span>
+          </div>
+          <label class="switch" aria-label="Sortear quem começa a falar">
+            <input type="checkbox" id="toggle-impostor-random-starter" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- Cronómetro de Discussão -->
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>Cronómetro de Discussão</strong>
+            <span class="muted small">Limita o tempo de debate antes da votação.</span>
+          </div>
+          <label class="switch" aria-label="Ativar cronómetro de discussão">
+            <input type="checkbox" id="toggle-impostor-timer" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div id="impostor-timer-duration-wrap" class="option-row">
+          <span class="small muted">Duração da discussão</span>
+          <div class="pill-group" id="impostor-timer-pills">
+            <button type="button" class="pill-btn" data-seconds="60">60s</button>
+            <button type="button" class="pill-btn active" data-seconds="90">90s</button>
+            <button type="button" class="pill-btn" data-seconds="120">120s</button>
+          </div>
+        </div>
+      </section>
+
+      <p id="impostor-validation-error" class="error-text hidden" role="alert"></p>
+
+      <div class="setup-footer">
+        <button id="btn-impostor-start" class="btn btn-impostor btn-xl btn-block" type="button">
+          🕵️ Começar Impostor!
+        </button>
+      </div>
+    </main>
+
+    <!-- IMPOSTOR: ECRÃ DE JOGO -->
+    <main id="screen-impostor-game" class="screen hidden">
+      <!-- Barra de Ronda -->
+      <section class="card impostor-meta-card">
+        <div class="escala-round-meta">
+          <span id="impostor-round-badge" class="badge badge-accent">Ronda 1</span>
+          <span id="impostor-counts-badge" class="badge badge-subtle">3 Civis · 1 Impostor</span>
+        </div>
+      </section>
+
+      <!-- FASE 1 (Opcional): Palavra Personalizada -->
+      <section id="impostor-phase-custom" class="card escala-phase-card hidden">
+        <span class="badge badge-accent">✏️ Modo Personalizado</span>
+        <h3>Define a palavra secreta desta ronda</h3>
+        <p class="muted small">Alguém de fora (ou um moderador) escreve a palavra secreta e, opcionalmente, uma dica para o impostor.</p>
+        <div class="custom-scale-inputs">
+          <div>
+            <label for="input-impostor-custom-word" class="small muted">Palavra Secreta *</label>
+            <input id="input-impostor-custom-word" type="text" class="text-input" placeholder="Ex: Francesinha" maxlength="40" />
+          </div>
+          <div>
+            <label for="input-impostor-custom-hint" class="small muted">Dica para o Impostor (opcional)</label>
+            <input id="input-impostor-custom-hint" type="text" class="text-input" placeholder="Ex: Porto" maxlength="40" />
+          </div>
+        </div>
+        <p id="impostor-custom-error" class="error-text hidden" role="alert"></p>
+        <button id="btn-impostor-confirm-custom" class="btn btn-impostor btn-xl btn-block" type="button">
+          ✓ Guardar e Começar Revelação
+        </button>
+      </section>
+
+      <!-- FASE 2: REVELAÇÃO POR ARRASTAR (ANTI-OLHAR DE RELANCE) -->
+      <section id="impostor-phase-reveal" class="card impostor-reveal-card hidden">
+        <div class="impostor-reveal-head">
+          <span id="impostor-reveal-progress" class="badge badge-accent">Jogador 1 de 4</span>
+          <span class="turn-eyebrow">Passa o telemóvel a</span>
+          <h2 id="impostor-reveal-player-name" class="privacy-big-name">Jogador 1</h2>
+        </div>
+
+        <!-- Cortina Anti-Relance (arrastar para cima ou para o lado >= 60%) -->
+        <div id="impostor-peek-viewport" class="impostor-peek-viewport">
+          <div id="impostor-role-secret" class="impostor-role-secret" aria-hidden="true"></div>
+
+          <div
+            id="impostor-peek-curtain"
+            class="impostor-peek-curtain"
+            role="button"
+            tabindex="0"
+            aria-label="Arrasta para cima ou para o lado e segura para ver o teu papel secreto"
+          >
+            <div class="curtain-top-badge">
+              <svg class="ui-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              PAPEL SECRETO
+            </div>
+            <strong id="impostor-curtain-who" class="curtain-viewer-name">Só Jogador 1 pode ver</strong>
+            <p class="curtain-viewer-sub">Arrasta para cima e mantém. Ao soltar fecha de imediato!</p>
+            <div class="curtain-drag-cue" aria-hidden="true">
+              <svg class="curtain-chevrons-svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/><path d="m18 9-6-6-6 6" opacity="0.5"/></svg>
+              <span>Arrasta para cima</span>
+            </div>
+            <div class="curtain-handle" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <p id="impostor-peek-gate-hint" class="muted small center-text">
+          Arrasta a cortina até revelar o teu papel para desbloquear o botão abaixo.
+        </p>
+
+        <button id="btn-impostor-next-player" class="btn btn-impostor btn-xl btn-block hidden" type="button">
+          ✓ Já vi — Próximo Jogador
+        </button>
+      </section>
+
+      <!-- FASE 3: DISCUSSÃO NA MESA -->
+      <section id="impostor-phase-discuss" class="phase-section hidden">
+        <section class="card impostor-discuss-card">
+          <div class="impostor-discuss-header">
+            <span id="impostor-discuss-theme-badge" class="badge badge-gold">🍕 Tema: Comida</span>
+            <h3>Hora da Discussão! 🗣️</h3>
+            <div id="impostor-starter-box" class="impostor-starter-box">
+              Começa a falar: <strong id="impostor-starter-name">Jogador 1</strong>
+            </div>
+            <p class="muted small">
+              Cada jogador diz 1 palavra ou pista subtil relacionada com o segredo. Os civis tentam descobrir o impostor sem entregar a palavra!
+            </p>
+          </div>
+
+          <div id="impostor-discuss-players" class="impostor-roster-chips"></div>
+        </section>
+
+        <!-- Cronómetro Opcional de Discussão -->
+        <section id="impostor-timer-card" class="card timer-card hidden" aria-label="Cronómetro de discussão">
+          <div class="timer-top">
+            <div class="timer-display-group">
+              <div id="impostor-timer-display" class="timer-display">01:30</div>
+              <span id="impostor-timer-status" class="timer-status-text">Pronto</span>
+            </div>
+            <span id="impostor-timer-badge" class="badge badge-subtle">90s</span>
+          </div>
+          <div class="timer-progress-track" aria-hidden="true">
+            <div id="impostor-timer-bar" class="timer-progress-bar"></div>
+          </div>
+          <div id="impostor-timer-expired" class="timer-expired-alert hidden" role="alert">
+            ⏰ Tempo de discussão terminado! Passem à votação!
+          </div>
+          <div class="timer-controls">
+            <button id="btn-impostor-timer-toggle" class="btn btn-secondary btn-lg" type="button">▶ Iniciar</button>
+            <button id="btn-impostor-timer-reset" class="btn btn-ghost btn-lg" type="button">↺ Reiniciar</button>
+          </div>
+        </section>
+
+        <button id="btn-impostor-go-vote" class="btn btn-impostor btn-xl btn-block" type="button">
+          🗳️ Ir para Votação
+        </button>
+      </section>
+
+      <!-- FASE 4: VOTAÇÃO -->
+      <section id="impostor-phase-vote" class="card escala-phase-card hidden">
+        <div class="vote-header">
+          <span class="badge badge-accent">🗳️ VOTAÇÃO NA MESA</span>
+          <h3>Quem é o mais suspeito?</h3>
+          <p class="muted small">Depois de votarem na mesa, seleciona abaixo o jogador mais votado para revelar a verdade.</p>
+        </div>
+
+        <div id="impostor-vote-grid" class="impostor-vote-grid"></div>
+
+        <div class="impostor-vote-actions">
+          <button id="btn-impostor-confirm-vote" class="btn btn-impostor btn-xl btn-block" type="button" disabled>
+            ✓ Revelar Suspeito Selecionado
+          </button>
+          <div class="impostor-tie-row">
+            <button id="btn-impostor-tie-discuss" class="btn btn-secondary btn-sm" type="button">
+              ⚖️ Empate (Mais Debate)
+            </button>
+            <button id="btn-impostor-tie-reveal" class="btn btn-ghost btn-sm" type="button">
+              ⚖️ Empate (Revelar Já)
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FASE 5: REVELAÇÃO FINAL -->
+      <section id="impostor-phase-result" class="card victory-card hidden">
+        <div id="impostor-result-icon" class="victory-trophy" aria-hidden="true">🕵️</div>
+        <span id="impostor-result-badge" class="badge badge-gold">FIM DA RONDA</span>
+        <h2 id="impostor-result-title" class="victory-team-name">Civis Venceram!</h2>
+        <p id="impostor-result-subtitle" class="victory-players"></p>
+
+        <div class="impostor-secret-summary">
+          <div class="impostor-summary-row">
+            <span class="muted small">Palavra Secreta</span>
+            <strong id="impostor-result-word" class="impostor-result-word">Francesinha</strong>
+          </div>
+          <div class="impostor-summary-row">
+            <span class="muted small">Tema &amp; Dica</span>
+            <strong id="impostor-result-theme-hint">🍕 Comida · Dica: Porto</strong>
+          </div>
+          <div class="impostor-summary-row">
+            <span class="muted small">Impostor(es)</span>
+            <div id="impostor-result-impostors" class="impostor-badge-list"></div>
+          </div>
+        </div>
+
+        <div class="victory-actions">
+          <button id="btn-impostor-new-round" class="btn btn-impostor btn-xl btn-block" type="button">
+            🔄 Nova Ronda (Mesmos Jogadores)
+          </button>
+          <button id="btn-impostor-change-players" class="btn btn-secondary btn-lg btn-block" type="button">
+            👥 Trocar Jogadores / Opções
+          </button>
+          <button id="btn-impostor-result-hub" class="btn btn-ghost btn-lg btn-block" type="button">
+            🏠 Voltar ao Hub
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         JOGO 5: DUELOS & APOSTAS (BETTING / PARTY MODE)
+         ==================================================================== -->
+
+    <!-- DUELOS: CONFIGURAÇÃO -->
+    <main id="screen-duelos-setup" class="screen hidden">
+      <section id="duelos-resume-banner" class="card resume-banner hidden" aria-label="Partida de Duelos & Apostas em curso">
+        <div class="resume-info">
+          <span class="badge badge-duelos">Partida em curso</span>
+          <h2>Continuar Duelos &amp; Apostas?</h2>
+          <p id="duelos-resume-subtitle" class="muted"></p>
+        </div>
+        <div class="resume-actions">
+          <button id="btn-duelos-resume" class="btn btn-duelos btn-lg" type="button">Retomar Partida</button>
+          <button id="btn-duelos-discard" class="btn btn-ghost" type="button">Descartar</button>
+        </div>
+      </section>
+
+      <section class="hero-intro">
+        <h2>Duelos &amp; Apostas ⚡</h2>
+        <p class="muted">Duelos rápidos de 30–90s enquanto a mesa aposta moedas (odds x2.0). Configura jogadores e modos antes de começar.</p>
+      </section>
+
+      <!-- Passo 1: Jogadores -->
+      <section id="duelos-players-card" class="card setup-section">
+        <div class="section-header">
+          <div>
+            <h3>1. Jogadores</h3>
+            <p class="muted small">Mínimo 3 jogadores (2 em duelo + apostadores). Cada duelista tem 1 veto por partida.</p>
+          </div>
+          <div class="stepper" role="group" aria-label="Número de jogadores">
+            <button id="btn-duelos-players-minus" class="stepper-btn" type="button" aria-label="Menos um jogador">−</button>
+            <span id="duelos-players-count" class="stepper-value">4</span>
+            <button id="btn-duelos-players-plus" class="stepper-btn" type="button" aria-label="Mais um jogador">+</button>
+          </div>
+        </div>
+        <div id="duelos-players-list" class="players-config-list"></div>
+      </section>
+
+      <!-- Passo 2: Regras & Modos -->
+      <section id="duelos-setup-rules-card" class="card setup-section">
+        <div class="section-header-stack">
+          <h3>2. Regras &amp; Modos</h3>
+          <p id="duelos-lock-banner" class="lock-note hidden">
+            🔒 Opções bloqueadas durante a partida em curso. Descarta a partida para alterar.
+          </p>
+        </div>
+
+        <div class="option-row">
+          <div class="option-label">
+            <strong>💰 Moedas Iniciais</strong>
+            <span class="muted small">Saldo inicial de cada jogador (12 por defeito).</span>
+          </div>
+          <div class="stepper" role="group" aria-label="Moedas iniciais">
+            <button id="btn-duelos-coins-minus" class="stepper-btn" type="button" aria-label="Menos moedas">−</button>
+            <span id="duelos-coins-display" class="stepper-value">12</span>
+            <button id="btn-duelos-coins-plus" class="stepper-btn" type="button" aria-label="Mais moedas">+</button>
+          </div>
+        </div>
+
+        <div class="option-row">
+          <div class="option-label">
+            <strong>⚔️ Número de Rondas (Duelos)</strong>
+            <span class="muted small">Quantos duelos compõem a partida (3 por defeito).</span>
+          </div>
+          <div class="stepper" role="group" aria-label="Número de rondas">
+            <button id="btn-duelos-rounds-minus" class="stepper-btn" type="button" aria-label="Menos uma ronda">−</button>
+            <span id="duelos-rounds-display" class="stepper-value">3</span>
+            <button id="btn-duelos-rounds-plus" class="stepper-btn" type="button" aria-label="Mais uma ronda">+</button>
+          </div>
+        </div>
+
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>🔥 Modo Castigo (Punishment Mode)</strong>
+            <span class="muted small">No final, o último classificado paga o castigo ou desafio da mesa.</span>
+          </div>
+          <label class="switch" aria-label="Ativar Modo Castigo">
+            <input type="checkbox" id="toggle-duelos-punishment" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>🍻 Modo Festa (Goles)</strong>
+            <span class="muted small">Quem perder o duelo — e quem apostou no perdedor — soma +1 gole.</span>
+          </div>
+          <label class="switch" aria-label="Ativar Modo Festa">
+            <input type="checkbox" id="toggle-duelos-party" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>🧿 Maldições Opcionais (Curses)</strong>
+            <span class="muted small">Ativa 1 regra extra em cada ronda que todos têm de cumprir (+1 gole se quebrar).</span>
+          </div>
+          <label class="switch" aria-label="Ativar Maldições Opcionais">
+            <input type="checkbox" id="toggle-duelos-curses" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <p id="duelos-validation-error" class="error-text hidden" role="alert"></p>
+      </section>
+
+      <div class="setup-cta-wrap">
+        <button id="btn-duelos-start" class="btn btn-duelos btn-xl btn-block" type="button">
+          ⚡ Começar Duelos &amp; Apostas
+        </button>
+      </div>
+    </main>
+
+    <!-- DUELOS: JOGO EM CURSO -->
+    <main id="screen-duelos-game" class="screen hidden">
+      <!-- Barra de Estado da Partida -->
+      <section class="card duelos-meta-card">
+        <div class="duelos-meta-top">
+          <span id="duelos-round-badge" class="badge badge-duelos">Ronda 1 / 3</span>
+          <span id="duelos-phase-badge" class="badge badge-lime">Duelo &amp; Veto</span>
+        </div>
+        <div id="duelos-scoreboard-strip" class="duelos-scoreboard-strip" aria-label="Saldo dos jogadores"></div>
+      </section>
+
+      <!-- Banner de Maldição da Ronda (se ativo) -->
+      <section id="duelos-curse-banner" class="card duelos-curse-card hidden" aria-live="polite">
+        <div class="duelos-curse-header">
+          <div class="duelos-curse-info">
+            <span class="badge badge-duelos">🧿 Maldição da Ronda</span>
+            <h3 id="duelos-curse-title">Tabu das Respostas</h3>
+            <p id="duelos-curse-desc" class="small"></p>
+          </div>
+          <button id="btn-duelos-curse-penalty" class="btn btn-lime-soft btn-sm" type="button">
+            +1 Gole
+          </button>
+        </div>
+        <div id="duelos-curse-penalty-panel" class="duelos-curse-penalty-panel hidden">
+          <p class="muted small">Quem quebrou a maldição? Toca no nome para somar +1 gole:</p>
+          <div id="duelos-curse-players" class="duelos-curse-players"></div>
+        </div>
+      </section>
+
+      <!-- FASE 0: APRESENTAÇÃO DO DUELO & VETO -->
+      <section id="duelos-phase-matchup" class="card duelos-stage-card hidden">
+        <div class="duelos-stage-header">
+          <span class="badge badge-duelos">⚔️ Próximo Duelo</span>
+          <h3>Os Duelistas Frente a Frente</h3>
+        </div>
+
+        <div id="duelos-matchup-vs" class="duelos-vs-arena"></div>
+
+        <div class="duelos-minigame-preview">
+          <div class="duelos-mg-badges">
+            <span id="duelos-matchup-cat-badge" class="badge badge-duelos">🧠 Lógica</span>
+            <span id="duelos-matchup-duration" class="badge badge-subtle">⏱ 45s</span>
+          </div>
+          <h3 id="duelos-matchup-name">As da Matemática</h3>
+          <p id="duelos-matchup-preview" class="muted small"></p>
+        </div>
+
+        <div id="duelos-veto-bar" class="duelos-veto-box">
+          <p class="muted small"><strong>🚫 Veto de Minijogo</strong> (cada duelista tem 1 veto em toda a partida):</p>
+          <div class="duelos-veto-actions">
+            <button id="btn-duelos-veto-a" class="btn btn-secondary btn-sm" type="button">🚫 Veto Jogador A</button>
+            <button id="btn-duelos-veto-b" class="btn btn-secondary btn-sm" type="button">🚫 Veto Jogador B</button>
+          </div>
+          <p id="duelos-veto-status" class="muted small hidden"></p>
+        </div>
+
+        <button id="btn-duelos-start-betting" class="btn btn-duelos btn-xl btn-block" type="button">
+          💰 Avançar para Apostas
+        </button>
+      </section>
+
+      <!-- FASE 1: APOSTAS (PASSAGEM DISCRETA) -->
+      <section id="duelos-phase-betting" class="card duelos-stage-card hidden">
+        <div class="duelos-stage-header">
+          <span id="duelos-bet-progress" class="badge badge-lime">Apostador 1/2</span>
+          <h3 id="duelos-bet-heading">Fase de Apostas</h3>
+        </div>
+
+        <!-- Ecrã intermédio de passagem privada -->
+        <div id="duelos-bet-gate" class="duelos-bet-gate">
+          <div class="duelos-gate-icon" aria-hidden="true">🤫</div>
+          <p class="muted">Passa o telemóvel discretamente para:</p>
+          <h2 id="duelos-bet-gate-name" class="duelos-gate-name">Jogador</h2>
+          <p class="muted small">Os outros jogadores não podem espreitar a aposta!</p>
+          <button id="btn-duelos-bet-reveal" class="btn btn-duelos btn-xl btn-block" type="button">
+            👀 Sou eu — Fazer Aposta
+          </button>
+        </div>
+
+        <!-- Painel de seleção da aposta -->
+        <div id="duelos-bet-panel" class="duelos-bet-panel hidden">
+          <div class="duelos-bettor-banner">
+            <div>
+              <span class="muted small">A apostar como</span>
+              <strong id="duelos-bettor-name" class="duelos-bettor-name">Jogador</strong>
+            </div>
+            <span id="duelos-bettor-coins" class="duelos-coin-pill">🪙 12 moedas</span>
+          </div>
+
+          <p class="duelos-bet-label">1. Quem achas que vai vencer <strong id="duelos-bet-mg-name">este duelo</strong>?</p>
+          <div id="duelos-bet-targets" class="duelos-bet-targets"></div>
+
+          <div id="duelos-bet-amount-section">
+            <p class="duelos-bet-label">2. Quanto apostas? <span class="badge badge-lime">Odds x2.0</span></p>
+            <div id="duelos-bet-amounts" class="duelos-bet-amounts"></div>
+            <p id="duelos-bet-payout-preview" class="duelos-payout-preview muted small"></p>
+          </div>
+
+          <div id="duelos-bet-broke-notice" class="duelos-broke-notice hidden">
+            <p><strong>Sem moedas disponíveis!</strong> Podes assistir ao duelo sem apostar nesta ronda.</p>
+          </div>
+
+          <button id="btn-duelos-confirm-bet" class="btn btn-duelos btn-xl btn-block" type="button" disabled>
+            ✅ Confirmar Aposta
+          </button>
+        </div>
+      </section>
+
+      <!-- FASE 2: ECRÃ DO ÁRBITRO & FERRAMENTA INTERATIVA -->
+      <section id="duelos-phase-referee" class="card duelos-stage-card hidden">
+        <div class="duelos-ref-alert" role="note">
+          <span class="duelos-ref-alert-icon" aria-hidden="true">🧑‍⚖️</span>
+          <div>
+            <strong>Modo Árbitro</strong>
+            <p>Entrega o telemóvel a alguém que <strong>não</strong> esteja a jogar.</p>
+          </div>
+        </div>
+
+        <div class="duelos-mg-header">
+          <div class="duelos-mg-badges">
+            <span id="duelos-ref-cat-badge" class="badge badge-duelos">🧠 Lógica</span>
+            <span id="duelos-ref-duration" class="badge badge-subtle">⏱ 45s</span>
+          </div>
+          <h2 id="duelos-ref-title">As da Matemática</h2>
+        </div>
+
+        <div id="duelos-ref-duelists" class="duelos-ref-duelists"></div>
+
+        <div class="duelos-rules-box">
+          <h4>📋 Regras do Minijogo</h4>
+          <ol id="duelos-ref-rules" class="duelos-rules-ol"></ol>
+        </div>
+
+        <button id="btn-duelos-open-tool" class="btn btn-lime btn-xl btn-block" type="button">
+          ▶ Começar o Jogo
+        </button>
+
+        <!-- Ferramenta Interativa do Minijogo -->
+        <div id="duelos-tool-stage" class="duelos-tool-stage hidden"></div>
+
+        <!-- Veredito do Árbitro -->
+        <div id="duelos-verdict-box" class="duelos-verdict-box">
+          <div class="duelos-verdict-type-row">
+            <span class="muted small">Como foi ganho o duelo?</span>
+            <div id="duelos-win-type-pills" class="pill-group" role="group" aria-label="Tipo de vitória">
+              <button type="button" class="pill-btn active" data-win-type="skill">🎯 Skill</button>
+              <button type="button" class="pill-btn" data-win-type="bluff">🎭 Bluff / Leitura</button>
+            </div>
+          </div>
+
+          <p class="duelos-bet-label" style="margin-top:10px;">Marca o vencedor do duelo:</p>
+          <div class="duelos-verdict-buttons">
+            <button id="btn-duelos-win-a" class="btn btn-duelos btn-lg" type="button">🏆 Jogador A Venceu</button>
+            <button id="btn-duelos-win-b" class="btn btn-lime btn-lg" type="button">🏆 Jogador B Venceu</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FASE 3: LIQUIDAÇÃO E RESUMO DA RONDA -->
+      <section id="duelos-phase-summary" class="card duelos-stage-card hidden">
+        <div class="duelos-summary-hero">
+          <span id="duelos-sum-winner-badge" class="badge badge-lime">🏆 Duelo Concluído</span>
+          <h2 id="duelos-sum-winner-name">Jogador Venceu!</h2>
+          <p id="duelos-sum-meta" class="muted small"></p>
+        </div>
+
+        <div id="duelos-sum-payouts" class="duelos-payout-list"></div>
+
+        <button id="btn-duelos-next-round" class="btn btn-duelos btn-xl btn-block" type="button">
+          ▶ Próximo Duelo
+        </button>
+      </section>
+
+      <!-- FASE 4: PÓDIO FINAL -->
+      <section id="duelos-phase-podium" class="card victory-card hidden">
+        <div class="victory-trophy" aria-hidden="true">🏆</div>
+        <span class="badge badge-lime">FIM DA PARTIDA</span>
+        <h2 id="duelos-podium-winner-name" class="victory-team-name">Campeão!</h2>
+        <p id="duelos-podium-subtitle" class="victory-players"></p>
+
+        <div id="duelos-punishment-card" class="duelos-punishment-card hidden" role="alert">
+          <span class="duelos-punishment-icon" aria-hidden="true">🔥</span>
+          <div>
+            <strong>Modo Castigo — Último Classificado!</strong>
+            <p id="duelos-punishment-text"></p>
+          </div>
+        </div>
+
+        <div id="duelos-podium-standings" class="duelos-podium-standings"></div>
+
+        <div id="duelos-podium-history-wrap" class="duelos-podium-history-wrap">
+          <h4>📜 Resumo dos Duelos</h4>
+          <div id="duelos-podium-history-log" class="duelos-podium-history-log"></div>
+        </div>
+
+        <div class="victory-actions">
+          <button id="btn-duelos-play-again" class="btn btn-duelos btn-xl btn-block" type="button">
+            🔄 Nova Partida (Mesmos Jogadores)
+          </button>
+          <button id="btn-duelos-new-config" class="btn btn-secondary btn-lg btn-block" type="button">
+            ⚙️ Configurar Novo Jogo
+          </button>
+          <button id="btn-duelos-podium-hub" class="btn btn-ghost btn-lg btn-block" type="button">
+            🏠 Voltar ao Hub
+          </button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ==================== MODAL: CONFIRMAR VOLTAR AO HUB ==================== -->
+  <div id="modal-confirm-hub" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-confirm-hub-title">
+    <div class="modal-sheet modal-sheet-sm">
+      <div class="modal-header">
+        <h2 id="modal-confirm-hub-title">Voltar ao Menu Principal?</h2>
+        <button class="btn btn-icon-only modal-close" type="button" data-close-modal="modal-confirm-hub" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted">Tens uma partida em curso. O progresso fica guardado automaticamente neste telemóvel para retomares quando quiseres.</p>
+        <div class="confirm-modal-actions">
+          <button id="btn-confirm-hub-stay" class="btn btn-secondary btn-lg" type="button">Continuar a Jogar</button>
+          <button id="btn-confirm-hub-leave" class="btn btn-primary btn-lg" type="button">🏠 Ir para o Menu</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: REGRAS E DEFINIÇÕES ==================== -->
+  <div id="modal-rules" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-rules-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2 id="modal-rules-title">Regras e Definições</h2>
+        <button class="btn btn-icon-only modal-close" type="button" data-close-modal="modal-rules" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modal-body">
+        <!-- Preferências globais (tema/som/vibração) -->
+        <div class="modal-settings-block">
+          <div class="option-row compact">
+            <span>Tema da Aplicação</span>
+            <div class="pill-group" id="modal-theme-options">
+              <button type="button" class="pill-btn" data-theme="dark">🌙 Escuro</button>
+              <button type="button" class="pill-btn" data-theme="light">☀️ Claro</button>
+            </div>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <span>Som e avisos</span>
+            <label class="switch">
+              <input type="checkbox" id="toggle-sound" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="option-row option-row-switch compact">
+            <span>Vibração</span>
+            <label class="switch">
+              <input type="checkbox" id="toggle-vibration" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Conteúdo contextual: Party Game -->
+        <div id="modal-rules-party-section">
+          <div id="modal-locked-rules-summary" class="locked-summary-card hidden">
+            <div class="locked-summary-title">🔒 Regras do Party Game em Curso</div>
+            <div id="modal-locked-rules-list" class="locked-summary-grid"></div>
+          </div>
+
+          <h3 class="modal-subtitle" style="margin-top:10px;">Party Game — As 5 Categorias</h3>
+          <ul class="rules-list" style="margin-top:8px;">
+            <li>
+              <span class="rule-badge bg-verde">🎨 Desenho</span>
+              <p>Desenha a palavra ou personagem no papel sem escrever letras nem números. A equipa tem de adivinhar.</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-amarelo">🎭 Mímica</span>
+              <p>Representa a palavra apenas com gestos e movimentos, sem falar nem fazer sons.</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-azul">🧠 Perguntas</span>
+              <p>Um jogador lê a pergunta e a equipa tenta acertar. A resposta fica oculta atrás da cortina.</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-rosa">🚫 Palavras Proibidas</span>
+              <p>Descreve a palavra da carta sem dizer nenhuma das 4 palavras proibidas.</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-roxo">❓ Quem Sou Eu?</span>
+              <p>Apenas um jogador vê a palavra secreta. Os restantes colegas da equipa fazem perguntas para tentar adivinhar — o jogador só pode responder «SIM» ou «NÃO».</p>
+            </li>
+          </ul>
+
+          <div class="rule-final-box" style="margin-top:10px;">
+            <strong>🏆 Turnos &amp; Desafio Final:</strong> Quer a equipa acerte quer falhe, o turno passa sempre para a equipa seguinte. Quando uma equipa reúne os 5 discos coloridos, entra na Fase Final: as outras equipas escolhem a categoria do último desafio — se acertar, vence!
+          </div>
+
+          <div id="modal-game-controls" class="modal-game-controls hidden" style="margin-top:12px;">
+            <button id="btn-modal-edit-setup" class="btn btn-secondary btn-block" type="button">
+              ⚙ Ver Configuração
+            </button>
+            <button id="btn-modal-new-game" class="btn btn-danger-soft btn-block" type="button">
+              🗑 Terminar Partida / Novo Jogo
+            </button>
+          </div>
+        </div>
+
+        <!-- Conteúdo contextual: Na Escala (0–20) -->
+        <div id="modal-rules-escala-section" class="hidden">
+          <div id="modal-escala-locked-summary" class="locked-summary-card hidden">
+            <div class="locked-summary-title">🔒 Regras de Na Escala em Curso</div>
+            <div id="modal-escala-locked-list" class="locked-summary-grid"></div>
+          </div>
+
+          <h3 class="modal-subtitle" style="margin-top:10px;">Na Escala (0–20) — Como Jogar</h3>
+          <ul class="rules-list" style="margin-top:8px;">
+            <li>
+              <span class="rule-badge bg-azul">1. Pista Secreta</span>
+              <p>O narrador vê em segredo um número de <strong>0 a 20</strong> numa escala (ex.: <em>Imperdoável</em> a <em>Perdoável</em>), esconde o ecrã e diz uma pista em voz alta.</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-roxo">2. Palpites</span>
+              <p>No modo <strong>Solo</strong>, cada jogador vota em segredo. No modo <strong>Equipas</strong>, apenas os colegas da equipa ativa combinam 1 único palpite.</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-verde">3. Pontuação</span>
+              <p><strong>Exato (dif. 0):</strong> +4 pts · <strong>±1:</strong> +2 pts · <strong>±2:</strong> +1 pt · <strong>≥3:</strong> 0 pts. Vence quem atingir primeiro os pontos alvo!</p>
+            </li>
+          </ul>
+
+          <div id="modal-escala-controls" class="modal-game-controls hidden" style="margin-top:12px;">
+            <button id="btn-modal-escala-setup" class="btn btn-secondary btn-block" type="button">
+              ⚙ Ver Configuração
+            </button>
+            <button id="btn-modal-escala-new-game" class="btn btn-danger-soft btn-block" type="button">
+              🗑 Terminar Partida / Novo Jogo
+            </button>
+          </div>
+        </div>
+
+        <!-- Conteúdo contextual: Avalon (Baralho) -->
+        <div id="modal-rules-avalon-section" class="hidden">
+          <div id="modal-avalon-locked-summary" class="locked-summary-card hidden">
+            <div class="locked-summary-title">🔒 Partida de Avalon em Curso</div>
+            <div id="modal-avalon-locked-list" class="locked-summary-grid"></div>
+          </div>
+
+          <h3 class="modal-subtitle" style="margin-top:10px;">📖 Como Jogar Avalon (Ronda a Ronda)</h3>
+          <ul class="rules-list" style="margin-top:8px;">
+            <li>
+              <span class="rule-badge bg-azul">1. Proposta de Equipa</span>
+              <p>Quem tem o <strong>Joker (Líder)</strong> escolhe o número exato de jogadores para a missão atual (pode incluir-se a si próprio).</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-amarelo">2. Votação da Mesa</span>
+              <p>Todos revelam ao mesmo tempo 1 carta de voto: <strong>Vermelha = Aprovo</strong> · <strong>Preta = Rejeito</strong>. Precisa de maioria simples estrita para aprovar. Se rejeitada, o Joker passa à esquerda (+1 rejeição; <strong>5 seguidas = vitória do Mal</strong>).</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-verde">3. Cartas de Missão</span>
+              <p>Apenas os membros da equipa aprovada recebem 1 Vermelha (Sucesso) e 1 Preta (Falha). O <strong>Bem</strong> só pode jogar Sucesso; o <strong>Mal</strong> pode jogar Sucesso ou Falha. Baralham-se as cartas jogadas antes de revelar!</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-roxo">4. Vitória &amp; Assassino</span>
+              <p>Ganha quem vencer 3 missões. Se o <strong>Bem</strong> fizer 3 sucessos, o Mal ainda pode virar o jogo se o <strong>Assassino (K♠)</strong> acertar em quem é o <strong>Merlin (K♥)</strong>!</p>
+            </li>
+          </ul>
+
+          <h3 class="modal-subtitle" style="margin-top:12px;">🃏 Mapeamento Atual das Cartas</h3>
+          <div id="modal-avalon-cards-ref" class="avalon-cards-guide" style="margin-top:8px;"></div>
+
+          <div id="modal-avalon-controls" class="modal-game-controls hidden" style="margin-top:12px;">
+            <button id="btn-modal-avalon-setup" class="btn btn-secondary btn-block" type="button">
+              ⚙ Ver Configuração
+            </button>
+            <button id="btn-modal-avalon-new-game" class="btn btn-danger-soft btn-block" type="button">
+              🗑 Terminar Partida / Novo Jogo
+            </button>
+          </div>
+        </div>
+
+        <!-- Conteúdo contextual: Impostor -->
+        <div id="modal-rules-impostor-section" class="hidden">
+          <div id="modal-impostor-locked-summary" class="locked-summary-card hidden">
+            <div class="locked-summary-title">🔒 Partida de Impostor em Curso</div>
+            <div id="modal-impostor-locked-list" class="locked-summary-grid"></div>
+          </div>
+
+          <h3 class="modal-subtitle" style="margin-top:10px;">🕵️ Impostor — Como Jogar</h3>
+          <ul class="rules-list" style="margin-top:8px;">
+            <li>
+              <span class="rule-badge bg-roxo">1. Revelação Secreta</span>
+              <p>O telemóvel passa por todos os jogadores. Cada pessoa <strong>arrasta a cortina</strong> para ver o papel em segredo — ao soltar fecha imediatamente!</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-azul">2. Civis vs. Impostor</span>
+              <p>Os <strong>Civis</strong> veem o tema e a palavra secreta. O(s) <strong>Impostor(es)</strong> veem apenas «IMPOSTOR» (e a dica, se estiver ativa).</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-rosa">3. Pistas &amp; Votação</span>
+              <p>Cada pessoa diz uma pista subtil em voz alta. No fim da discussão, votam em quem acham ser o impostor!</p>
+            </li>
+          </ul>
+
+          <div id="modal-impostor-controls" class="modal-game-controls hidden" style="margin-top:12px;">
+            <button id="btn-modal-impostor-setup" class="btn btn-secondary btn-block" type="button">
+              ⚙ Ver Configuração
+            </button>
+            <button id="btn-modal-impostor-new-game" class="btn btn-danger-soft btn-block" type="button">
+              🗑 Terminar Partida / Novo Jogo
+            </button>
+          </div>
+        </div>
+
+        <!-- Conteúdo contextual: Duelos & Apostas -->
+        <div id="modal-rules-duelos-section" class="hidden">
+          <div id="modal-duelos-locked-summary" class="locked-summary-card hidden">
+            <div class="locked-summary-title">🔒 Partida de Duelos &amp; Apostas em Curso</div>
+            <div id="modal-duelos-locked-list" class="locked-summary-grid"></div>
+          </div>
+
+          <h3 class="modal-subtitle" style="margin-top:10px;">⚡ Duelos &amp; Apostas — Como Jogar</h3>
+          <ul class="rules-list" style="margin-top:8px;">
+            <li>
+              <span class="rule-badge bg-roxo">1. Duelo &amp; Veto</span>
+              <p>A app escolhe 2 duelistas e 1 dos 20 minijogos rápidos (30–90s). Cada duelista tem <strong>1 veto por partida</strong> para trocar o minijogo antes das apostas.</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-verde">2. Apostas (x2.0)</span>
+              <p>Os restantes jogadores passam o telemóvel em segredo e apostam <strong>1, 2 ou 3 moedas</strong> em quem acham que vai ganhar.</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-azul">3. Árbitro &amp; Liquidação</span>
+              <p>Alguém fora do duelo arbitra com a ferramenta interativa. Quem acertou na aposta ganha <strong>+aposta × 2</strong>; quem errou perde a aposta. No Modo Festa, o perdedor e quem apostou nele somam <strong>+1 gole</strong>!</p>
+            </li>
+          </ul>
+
+          <div id="modal-duelos-controls" class="modal-game-controls hidden" style="margin-top:12px;">
+            <button id="btn-modal-duelos-setup" class="btn btn-secondary btn-block" type="button">
+              ⚙ Ver Configuração
+            </button>
+            <button id="btn-modal-duelos-new-game" class="btn btn-danger-soft btn-block" type="button">
+              🗑 Terminar Partida / Novo Jogo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: INSTALAR APP ==================== -->
+  <div id="modal-install" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-install-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2 id="modal-install-title">Instalar no Telemóvel 📲</h2>
+        <button class="btn btn-icon-only modal-close" type="button" data-close-modal="modal-install" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted">Instala o <strong>Party Hub</strong> no ecrã principal para abrir em ecrã inteiro e jogar mesmo sem internet!</p>
+
+        <div class="install-steps-card">
+          <h4>🍎 iPhone / iPad (Safari)</h4>
+          <ol>
+            <li>Abre esta página no navegador <strong>Safari</strong>.</li>
+            <li>Toca no botão <strong>Partilhar</strong> (ícone de quadrado com seta para cima ↑).</li>
+            <li>Desliza para baixo e toca em <strong>Adicionar ao Ecrã principal</strong>.</li>
+            <li>Toca em <strong>Adicionar</strong> no canto superior direito.</li>
+          </ol>
+        </div>
+
+        <div class="install-steps-card">
+          <h4>🤖 Android (Chrome / Edge)</h4>
+          <ol>
+            <li>Toca no menu <strong>⋮</strong> (três pontos) no canto superior direito.</li>
+            <li>Escolhe <strong>Instalar aplicação</strong> ou <strong>Adicionar ao ecrã principal</strong>.</li>
+            <li>Confirma tocando em <strong>Instalar</strong>.</li>
+          </ol>
+        </div>
+
+        <p id="install-local-note" class="muted small">
+          Nota: o botão de instalação direta aparece automaticamente quando a app é acedida via HTTPS (ex: Netlify) ou <code>localhost</code>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: HISTÓRICO DE PARTIDAS ==================== -->
+  <div id="modal-history" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-history-title">
+    <div class="modal-sheet modal-sheet-history">
+      <div class="modal-header">
+        <h2 id="modal-history-title">Histórico de Partidas 🏆</h2>
+        <button class="btn btn-icon-only modal-close" type="button" data-close-modal="modal-history" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modal-body history-modal-body">
+        <div id="history-filter-pills" class="pill-group history-filter-pills" role="tablist" aria-label="Filtrar histórico por jogo">
+          <button type="button" class="pill-btn active" data-history-filter="all">Todos</button>
+          <button type="button" class="pill-btn" data-history-filter="party">🎲 Party</button>
+          <button type="button" class="pill-btn" data-history-filter="escala">🎯 Na Escala</button>
+          <button type="button" class="pill-btn" data-history-filter="avalon">⚔️ Avalon</button>
+          <button type="button" class="pill-btn" data-history-filter="impostor">🕵️ Impostor</button>
+          <button type="button" class="pill-btn" data-history-filter="duelos">⚡ Duelos</button>
+        </div>
+
+        <div id="history-toolbar" class="history-toolbar">
+          <span id="history-summary-text" class="muted small">0 partidas guardadas</span>
+          <button id="btn-history-clear-all" class="btn btn-danger-soft btn-xs hidden" type="button">
+            🗑 Limpar Histórico
+          </button>
+        </div>
+
+        <div id="history-clear-confirm" class="history-confirm-bar hidden" role="alert">
+          <p class="small"><strong>Eliminar todo o histórico?</strong> Esta ação não pode ser anulada.</p>
+          <div class="history-confirm-actions">
+            <button id="btn-history-confirm-clear" class="btn btn-danger-soft btn-xs" type="button">Sim, eliminar tudo</button>
+            <button id="btn-history-cancel-clear" class="btn btn-ghost btn-xs" type="button">Cancelar</button>
+          </div>
+        </div>
+
+        <div id="history-empty-state" class="history-empty-state">
+          <div class="history-empty-icon" aria-hidden="true">📜</div>
+          <p><strong>Ainda não há partidas guardadas.</strong></p>
+          <p class="muted small">Quando terminares um jogo, as equipas participantes, o vencedor e os pontos serão guardados automaticamente aqui.</p>
+        </div>
+
+        <div id="history-list" class="history-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: CRIAR NICKNAME RÁPIDO ==================== -->
+  <div id="modal-quick-nickname" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-quick-nickname-title">
+    <div class="modal-sheet modal-sheet-sm">
+      <div class="modal-header">
+        <h2 id="modal-quick-nickname-title">Novo Nickname 🏷️</h2>
+        <button class="btn btn-icon-only modal-close" type="button" data-close-modal="modal-quick-nickname" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted small">Cria um nickname rápido para associar imediatamente a este jogador.</p>
+        <form id="form-quick-nickname" class="nickname-create-form" style="margin-top:10px;">
+          <input
+            id="input-quick-nickname"
+            type="text"
+            class="text-input"
+            maxLength="22"
+            placeholder="Ex: Luis, Ana, Tiago..."
+            aria-label="Nome do novo nickname"
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn-primary">Guardar</button>
+        </form>
+        <p id="quick-nickname-error" class="error-text hidden" role="alert" style="margin-top:6px;"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+  <script src="./escala.js"></script>
+  <script src="./avalon.js"></script>
+  <script src="./impostor.js"></script>
+  <script src="./duelos.js"></script>
+</body>
+</html>
