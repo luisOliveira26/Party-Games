@@ -1,0 +1,20 @@
+[
+  { "id": 1, "categoria": "Frutas que se descascam" },
+  { "id": 2, "categoria": "Pratos típicos portugueses" },
+  { "id": 3, "categoria": "Sobremesas e doces de pastelaria" },
+  { "id": 4, "categoria": "Ingredientes de pizza" },
+  { "id": 5, "categoria": "Coisas que há num pequeno-almoço" },
+  { "id": 6, "categoria": "Sabores de gelado" },
+  { "id": 7, "categoria": "Legumes e hortaliças" },
+  { "id": 8, "categoria": "Bebidas sem álcool" },
+  { "id": 9, "categoria": "Coisas que se comem à mão" },
+  { "id": 10, "categoria": "Peixes e mariscos" },
+  { "id": 11, "categoria": "Ervas aromáticas e especiarias" },
+  { "id": 12, "categoria": "Comidas que vão ao forno" },
+  { "id": 13, "categoria": "Queijos ou enchidos" },
+  { "id": 14, "categoria": "Snacks de cinema ou sofá" },
+  { "id": 15, "categoria": "Sopas ou acompanhamentos" },
+  { "id": 16, "categoria": "Coisas que se barram no pão" },
+  { "id": 17, "categoria": "Comidas de festa ou churrasco" },
+  { "id": 18, "categoria": "Coisas que estão sempre no frigorífico" }
+]

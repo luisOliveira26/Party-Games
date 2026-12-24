@@ -1,0 +1,22 @@
+[
+  { "id": 1, "palavra": "Bocejar" },
+  { "id": 2, "palavra": "Sussurrar" },
+  { "id": 3, "palavra": "Espirrar" },
+  { "id": 4, "palavra": "Tremer de frio" },
+  { "id": 5, "palavra": "Gaguejar" },
+  { "id": 6, "palavra": "Aplaudir" },
+  { "id": 7, "palavra": "Cheirar algo mau" },
+  { "id": 8, "palavra": "Piscar o olho" },
+  { "id": 9, "palavra": "Resmungar" },
+  { "id": 10, "palavra": "Tropeçar num degrau" },
+  { "id": 11, "palavra": "Escorregar no gelo" },
+  { "id": 12, "palavra": "Engasgar-se" },
+  { "id": 13, "palavra": "Espreguiçar-se" },
+  { "id": 14, "palavra": "Soluçar" },
+  { "id": 15, "palavra": "Rastejar" },
+  { "id": 16, "palavra": "Desmaiar" },
+  { "id": 17, "palavra": "Assobiar" },
+  { "id": 18, "palavra": "Gargalhar em silêncio" },
+  { "id": 19, "palavra": "Cochilar" },
+  { "id": 20, "palavra": "Procurar algo no escuro" }
+]

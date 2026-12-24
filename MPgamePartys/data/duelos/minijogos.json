@@ -238,5 +238,705 @@
       "Se o primeiro duelista cumprir em 5s, sorteia-se novo desafio para o adversário.",
       "Quem falhar primeiro a completar os 3 itens dentro dos 5 segundos perde!"
     ]
+  },
+  {
+    "id": "flexoes_20s",
+    "nome": "Flexões em 20 Segundos",
+    "categoria": "fisico",
+    "duracao_seg": 20,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Chão livre (1,5 m)",
+    "nota_seguranca": "Podem fazer com os joelhos apoiados se ambos concordarem antes de começar.",
+    "regras": [
+      "Os dois duelistas colocam-se em posição de flexões lado a lado.",
+      "O árbitro inicia o cronómetro de 20 segundos. Só contam flexões completas com o peito a baixar bem.",
+      "Quem fizer mais flexões válidas ao fim dos 20 segundos vence!"
+    ]
+  },
+  {
+    "id": "agachamentos_20s",
+    "nome": "Agachamentos Relâmpago",
+    "categoria": "fisico",
+    "duracao_seg": 20,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em pé junto à mesa",
+    "nota_seguranca": "Manter os pés à largura dos ombros e costas direitas.",
+    "regras": [
+      "Ambos os duelistas ficam de pé com espaço livre atrás.",
+      "Durante 20 segundos, fazem o máximo de agachamentos completos (anca abaixo da linha dos joelhos ou até ao toque leve numa cadeira).",
+      "Quem completar mais repetições válidas vence o duelo!"
+    ]
+  },
+  {
+    "id": "prancha_resistencia",
+    "nome": "Duelo de Prancha",
+    "categoria": "fisico",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Chão livre",
+    "nota_seguranca": "Parar de imediato se sentirem desconforto lombar.",
+    "regras": [
+      "Os dois duelistas entram em posição de prancha nos antebraços ao sinal do árbitro.",
+      "Não é permitido pousar os joelhos nem levantar demasiado a anca.",
+      "Quem aguentar mais tempo (ou chegar aos 45s com melhor postura) vence!"
+    ]
+  },
+  {
+    "id": "equilibrio_bicos_pes",
+    "nome": "Flamingo em Bicos de Pés",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em pé (longe de quinas)",
+    "nota_seguranca": "Sem apoiar mãos na mesa ou cadeiras.",
+    "regras": [
+      "Cada duelista levanta um pé do chão e sobe para a ponta do pé de apoio (bicos de pés).",
+      "Braços podem abrir para equilibrar, mas não podem tocar em nada nem ninguém.",
+      "O primeiro a pousar o calcanhar ou o outro pé perde!"
+    ]
+  },
+  {
+    "id": "luta_polegares",
+    "nome": "Luta de Polegares",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em cima da mesa",
+    "nota_seguranca": "Unhas curtas e sem apertar o pulso com força excessiva.",
+    "regras": [
+      "Os duelistas dão as mãos direitas em gancho com os polegares livres.",
+      "Dizem «1, 2, 3, 4, declaro guerra aos polegares!» e tentam imobilizar o polegar do rival durante 3 segundos.",
+      "Quem prender o polegar adversário primeiro (ou tiver mais controlo aos 30s) vence!"
+    ]
+  },
+  {
+    "id": "ppt_restricao",
+    "nome": "Pedra-Papel-Tesoura Proibido",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Jogar com a mão não dominante.",
+    "regras": [
+      "Melhor de 3 pontos em Pedra-Papel-Tesoura, mas com duas regras: usar a mão não dominante e nunca repetir a mesma jogada duas vezes seguidas.",
+      "Quem repetir a jogada anterior ou trocar de mão perde o ponto automaticamente.",
+      "Quem chegar primeiro a 2 pontos válidos vence!"
+    ]
+  },
+  {
+    "id": "olhar_serio",
+    "nome": "Duelo de Olhar Sério",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Frente a frente na mesa",
+    "nota_seguranca": "Sem contacto físico.",
+    "regras": [
+      "Os duelistas sentam-se frente a frente a olhar nos olhos um do outro.",
+      "Os restantes jogadores da mesa podem fazer caretas, piadas ou sons para os tentar desconcentrar (sem tocar).",
+      "O primeiro a sorrir, rir ou desviar o olhar perde!"
+    ]
+  },
+  {
+    "id": "soprar_tampa",
+    "nome": "Corrida de Sopro na Mesa",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Mesa desimpedida",
+    "nota_seguranca": "Afastar copos da trajetória antes de soprar.",
+    "regras": [
+      "Coloca-se uma tampa de garrafa ou bola de papel leve na ponta da mesa para cada duelista.",
+      "Ao sinal do árbitro, cada um sopra (sem tocar com mãos ou cara) para levar o objeto até à linha da outra ponta sem o deixar cair ao chão.",
+      "Quem cruzar a meta primeiro sem cair da mesa vence!"
+    ]
+  },
+  {
+    "id": "corrida_dedos",
+    "nome": "Corrida de Dedos na Mesa",
+    "categoria": "fisico",
+    "duracao_seg": 20,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Comprimento da mesa",
+    "nota_seguranca": "Apenas indicador e dedo médio podem tocar na mesa.",
+    "regras": [
+      "Os duelistas colocam apenas dois dedos (indicador e médio) na ponta da mesa como se fossem pernas.",
+      "Ao sinal, «correm» com os dedos em passadas alternadas até à outra ponta da mesa (sem arrastar a palma).",
+      "Quem chegar primeiro com os dedos à meta vence!"
+    ]
+  },
+  {
+    "id": "equilibrio_moeda_mao",
+    "nome": "Moeda nas Costas da Mão",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa ou de pé",
+    "nota_seguranca": "Usar moeda, tampa ou cartão leve.",
+    "regras": [
+      "Cada duelista estende o braço não dominante à frente e pousa uma moeda (ou tampa) nas costas da mão.",
+      "Ao sinal do árbitro, têm de rodar 360 graus sobre si próprios e voltar a sentar-se sem deixar cair o objeto.",
+      "Quem completar primeiro sem deixar cair vence (se ambos caírem, repete uma vez)!"
+    ]
+  },
+  {
+    "id": "cadeira_parede",
+    "nome": "Cadeira Invisível na Parede",
+    "categoria": "fisico",
+    "duracao_seg": 45,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Parede livre",
+    "nota_seguranca": "Apoiar bem as costas na parede; joelhos a 90 graus.",
+    "regras": [
+      "Os duelistas encostam as costas à parede e descem até os joelhos formarem um ângulo de 90 graus (posição de sentados).",
+      "Não podem apoiar as mãos nas pernas nem na parede.",
+      "O primeiro a desistir, subir ou apoiar as mãos perde!"
+    ]
+  },
+  {
+    "id": "braco_esticado",
+    "nome": "Peso no Braço Esticado",
+    "categoria": "fisico",
+    "duracao_seg": 40,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em pé",
+    "nota_seguranca": "Usar dois objetos idênticos e seguros (ex.: duas garrafas de água fechadas).",
+    "regras": [
+      "Cada duelista segura uma garrafa fechada (ou objeto igual) com o braço totalmente esticado à frente à altura do ombro.",
+      "Não é permitido dobrar o cotovelo nem baixar o braço abaixo da linha do ombro.",
+      "Quem aguentar mais tempo sem baixar ou dobrar o braço vence!"
+    ]
+  },
+  {
+    "id": "torre_tampas",
+    "nome": "Torre com Uma Só Mão",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Mesa estável",
+    "nota_seguranca": "Usar moedas, tampas, dados ou peças de jogo.",
+    "regras": [
+      "Cada duelista recebe 6 a 8 moedas/tampas iguais e só pode usar a mão não dominante.",
+      "Em 25 segundos, constroem a torre vertical mais alta possível sem a outra mão tocar na mesa.",
+      "A torre tem de aguentar 3 segundos de pé no final — vence a mais alta!"
+    ]
+  },
+  {
+    "id": "equilibrio_cabeca",
+    "nome": "Coroa na Cabeça",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Espaço livre de 2 passos",
+    "nota_seguranca": "Usar objeto leve e inquebrável (ex.: livro fino, pacote de lenços ou copo vazio de plástico).",
+    "regras": [
+      "Cada duelista equilibra um objeto leve e plano no topo da cabeça.",
+      "Ao sinal, têm de se levantar da cadeira, dar uma volta completa à própria cadeira e voltar a sentar-se sem usar as mãos.",
+      "Quem chegar sentado primeiro com o objeto intacto na cabeça vence!"
+    ]
+  },
+  {
+    "id": "sem_piscar",
+    "nome": "Olhos Secos (Sem Piscar)",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Não soprar para os olhos do adversário.",
+    "regras": [
+      "Os duelistas olham fixamente para a frente (ou um para o outro) à contagem de 3.",
+      "É estritamente proibido piscar os olhos ou tapar a cara.",
+      "O árbitro vigia os olhos — o primeiro a piscar perde de imediato!"
+    ]
+  },
+  {
+    "id": "sapo_saltos",
+    "nome": "Equilíbrio de Cócoras",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Chão livre",
+    "nota_seguranca": "Pousar as mãos no chão descalifica.",
+    "regras": [
+      "Os dois duelistas colocam-se de cócoras apenas nas pontas dos pés, com os braços cruzados ao peito.",
+      "Não podem apoiar os calcanhares nem tocar no chão com as mãos.",
+      "Quem perder o equilíbrio ou apoiar os calcanhares primeiro perde!"
+    ]
+  },
+  {
+    "id": "vira_copo_dedo",
+    "nome": "Flip Cup com Um Dedo",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Borda da mesa",
+    "nota_seguranca": "Usar copo de plástico vazio e limpo.",
+    "regras": [
+      "Cada duelista coloca um copo de plástico vazio na borda da mesa com a boca para cima.",
+      "Usando apenas o dedo indicador, tenta virar o copo no ar para que aterre de boca para baixo na mesa.",
+      "Quem conseguir primeiro 3 viragens bem-sucedidas vence!"
+    ]
+  },
+  {
+    "id": "apanhar_guardanapo",
+    "nome": "Reflexos do Guardanapo",
+    "categoria": "fisico",
+    "duracao_seg": 20,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em pé ou à mesa",
+    "nota_seguranca": "Usar guardanapo, lenço de papel ou carta.",
+    "regras": [
+      "O árbitro segura um guardanapo aberto no ar entre os dois duelistas e larga-o sem avisar.",
+      "Ambos mantêm as mãos atrás das costas até o árbitro largar o guardanapo.",
+      "Melhor de 3 quedas — quem apanhar o guardanapo no ar mais vezes antes de tocar na mesa vence!"
+    ]
+  },
+  {
+    "id": "desenho_olhos_fechados",
+    "nome": "Retrato às Cegas",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa (papel e caneta)",
+    "nota_seguranca": "Fechar mesmo os olhos; sem espreitar.",
+    "regras": [
+      "Cada duelista pega numa folha e caneta e fecha os olhos.",
+      "Em 25 segundos, têm de desenhar o rosto do adversário (ou um gato numa bicicleta) sem levantar a caneta da folha.",
+      "A mesa vota no desenho mais reconhecível (ou mais hilariante conforme critério do árbitro antes do início)!"
+    ]
+  },
+  {
+    "id": "aplauso_silencioso",
+    "nome": "Palmas em Câmara Lenta",
+    "categoria": "fisico",
+    "duracao_seg": 20,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Mãos têm de se afastar pelo menos 20 cm entre palmas.",
+    "regras": [
+      "O objetivo é dar o maior número de palmas possível em 10 segundos, mas apenas com os braços totalmente esticados acima da cabeça.",
+      "O árbitro conta as palmas em voz alta.",
+      "Quem fizer mais palmas válidas vence!"
+    ]
+  },
+  {
+    "id": "passar_carta_boca",
+    "nome": "Carta no Nariz",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Usar carta de jogar ou papel dobrado.",
+    "regras": [
+      "Cada duelista inclina a cabeça para trás e equilibra uma carta ou quadrado de papel na ponta do nariz.",
+      "Sem usar as mãos, tem de fazer expressões faciais para que a carta escorregue e caia dentro de um copo pousado à frente (ou no colo).",
+      "Quem acertar primeiro ou deixar a carta mais tempo no nariz (conforme espaço) vence!"
+    ]
+  },
+  {
+    "id": "pular_pe_coxinho",
+    "nome": "Pé-Coxinho Estático",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Chão livre",
+    "nota_seguranca": "Usar calçado estável ou meias antiderrapantes.",
+    "regras": [
+      "Cada duelista fica num pé só (pé-coxinho) de olhos fechados.",
+      "Ao sinal do árbitro, contam-se os segundos.",
+      "O primeiro a abrir os olhos ou a pousar o segundo pé perde!"
+    ]
+  },
+  {
+    "id": "desatar_no",
+    "nome": "Cirurgião de Nós",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Usar atacador, fio ou guardanapo de pano com 2 nós simples.",
+    "regras": [
+      "O árbitro dá dois nós simples idênticos em dois atacadores ou guardanapos.",
+      "Os duelistas só podem usar uma mão (a não dominante) para desatar os nós.",
+      "Quem desatar completamente primeiro vence!"
+    ]
+  },
+  {
+    "id": "aviao_papel",
+    "nome": "Engenheiro de Aviões",
+    "categoria": "fisico",
+    "duracao_seg": 40,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Corredor ou sala livre",
+    "nota_seguranca": "Apontar longe de caras e copos.",
+    "regras": [
+      "Cada duelista tem 25 segundos para dobrar um avião de papel com uma folha igual.",
+      "Depois lançam ao mesmo tempo a partir da mesma linha.",
+      "O avião que voar mais longe vence!"
+    ]
+  },
+  {
+    "id": "equilibrio_regua",
+    "nome": "Equilibrista de Dedo",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Espaço livre à frente",
+    "nota_seguranca": "Usar caneta comprida, colher de pau ou régua leve.",
+    "regras": [
+      "Cada duelista equilibra verticalmente uma caneta, colher ou régua na ponta de um único dedo.",
+      "Podem mexer-se no sítio para compensar, mas não podem agarrar o objeto.",
+      "Quem deixar o objeto cair primeiro perde!"
+    ]
+  },
+  {
+    "id": "estatua_absurda",
+    "nome": "Estátua em Pose Absurda",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em pé",
+    "nota_seguranca": "Pose escolhida pelo árbitro tem de ser segura para ambos.",
+    "regras": [
+      "O árbitro inventa uma pose cómica e exigente (ex.: um braço no ar, joelho dobrado e língua de fora).",
+      "Os duelistas congelam na pose exatamente ao mesmo tempo.",
+      "Quem mexer, rir ou desfazer a pose primeiro perde!"
+    ]
+  },
+  {
+    "id": "maos_presas_pegar",
+    "nome": "Ladrão de Moeda na Mesa",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Centro da mesa",
+    "nota_seguranca": "Sem puxar braços nem bater com força na mesa.",
+    "regras": [
+      "Uma tampa ou moeda fica exatamente no centro da mesa. Os duelistas colocam as mãos atrás das costas.",
+      "O árbitro diz partes do corpo («Cabeça! Ombros! Joelhos!») e de repente grita «AGARRA!».",
+      "Melhor de 3 rondas — quem agarrar o objeto mais vezes vence (falsa partida dá ponto ao rival)!"
+    ]
+  },
+  {
+    "id": "escrever_mao_trocada",
+    "nome": "Caligrafia Trocada",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa (papel e caneta)",
+    "nota_seguranca": "Usar obrigatoriamente a mão não dominante.",
+    "regras": [
+      "O árbitro dita uma frase curta (ex.: «O rato roeu a rolha da garrafa do rei»).",
+      "Os duelistas têm de a escrever completa com a mão não dominante.",
+      "Quem acabar primeiro com letra minimamente legível (validada pela mesa) vence!"
+    ]
+  },
+  {
+    "id": "torcer_orelha_nariz",
+    "nome": "Coordenação Cruzada",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa ou de pé",
+    "nota_seguranca": "Movimentos suaves, sem puxar orelhas.",
+    "regras": [
+      "Mão direita no nariz, mão esquerda na orelha direita. Ao sinal do árbitro: bater uma palma nos joelhos e trocar de lado (esquerda no nariz, direita na orelha esquerda).",
+      "O ritmo vai acelerando a cada «TROCA!» do árbitro.",
+      "O primeiro a falhar a troca ou a hesitar perde!"
+    ]
+  },
+  {
+    "id": "copo_na_testa",
+    "nome": "Biscoito / Papel da Testa à Boca",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Sentados à mesa",
+    "nota_seguranca": "Usar bolacha, gomo de fruta ou pedaço de papel limpo.",
+    "regras": [
+      "Cada duelista coloca uma bolacha (ou papel dobrado) na testa, inclinado ligeiramente para trás.",
+      "Sem usar as mãos, só mexendo os músculos da cara, têm de fazer o objeto descer até à boca.",
+      "Quem conseguir apanhar na boca primeiro (se cair, volta à testa) vence!"
+    ]
+  },
+  {
+    "id": "garrafa_flip",
+    "nome": "Bottle Flip Express",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Mesa firme",
+    "nota_seguranca": "Garrafa bem fechada com cerca de 1/3 de água.",
+    "regras": [
+      "Cada duelista faz tentativas alternadas (ou em simultâneo se houver duas garrafas) durante 30 segundos.",
+      "A garrafa tem de dar uma volta completa e ficar de pé na mesa.",
+      "Quem conseguir mais aterragens de pé (ou a primeira em morte súbita) vence!"
+    ]
+  },
+  {
+    "id": "assobio_seco",
+    "nome": "Corrida de Assobio",
+    "categoria": "fisico",
+    "duracao_seg": 20,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Sem risco físico.",
+    "regras": [
+      "Ao sinal do árbitro, ambos os duelistas inspiram fundo e começam a assobiar uma nota contínua.",
+      "Não podem parar para respirar nem transformar em som de garganta.",
+      "Quem conseguir manter o assobio contínuo durante mais tempo vence!"
+    ]
+  },
+  {
+    "id": "abdominais_15s",
+    "nome": "Abdominais em 15 Segundos",
+    "categoria": "fisico",
+    "duracao_seg": 15,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Chão livre",
+    "nota_seguranca": "Joelhos dobrados e pés apoiados no chão.",
+    "regras": [
+      "Os duelistas deitam-se com joelhos dobrados e mãos atrás das orelhas (sem puxar o pescoço).",
+      "Em 15 segundos, sobem o tronco até os cotovelos tocarem nos joelhos.",
+      "Quem completar mais abdominais válidos vence!"
+    ]
+  },
+  {
+    "id": "dancar_sem_mexer_pes",
+    "nome": "Dança dos Pés Colados",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em pé",
+    "nota_seguranca": "Pés não podem sair do sítio.",
+    "regras": [
+      "A mesa escolhe um ritmo/música (ou bate palmas). Os duelistas dançam com energia máxima.",
+      "Regra de ouro: os pés têm de ficar colados ao chão e a cara completamente séria!",
+      "Quem mexer os pés ou rir primeiro perde — se ambos aguentarem, a mesa vota na dança mais épica!"
+    ]
+  },
+  {
+    "id": "espiral_papel",
+    "nome": "Rasgar em Espiral",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Usar duas folhas ou guardanapos iguais.",
+    "regras": [
+      "Cada duelista recebe uma folha de papel ou guardanapo igual.",
+      "Em 25 segundos, têm de rasgar apenas com as mãos uma tira contínua o mais comprida possível sem a partir.",
+      "Medem-se as tiras lado a lado na mesa — a mais comprida inteira vence!"
+    ]
+  },
+  {
+    "id": "ponte_cartas_sopro",
+    "nome": "Carta no Copo por Sopro",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Mesa livre",
+    "nota_seguranca": "Usar baralho de cartas ou papéis leves.",
+    "regras": [
+      "Pousa-se uma pilha de 5 cartas em cima de um copo vazio. Os duelistas alternam soprando.",
+      "Cada jogador tem de soprar para derrubar pelo menos 1 carta, mas SEM deixar cair todas as cartas de uma vez.",
+      "Quem soprar a última carta e deixar o copo vazio perde!"
+    ]
+  },
+  {
+    "id": "toque_cotovelo_joelho",
+    "nome": "Duelo de Estalinhos",
+    "categoria": "fisico",
+    "duracao_seg": 20,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Usar apenas a mão não dominante.",
+    "regras": [
+      "Durante 15 segundos, cada duelista tenta dar o máximo de estalinhos audíveis com os dedos da mão não dominante.",
+      "O árbitro conta (ou a mesa valida se o som foi claro).",
+      "Quem fizer mais estalinhos válidos vence!"
+    ]
+  },
+  {
+    "id": "equilibrio_garrafa_pescoco",
+    "nome": "Ombro Firme",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em pé",
+    "nota_seguranca": "Objeto leve (rolo de papel, caixa pequena ou esponja).",
+    "regras": [
+      "Cada duelista equilibra um objeto leve nas costas da mão direita enquanto faz 5 agachamentos lentos.",
+      "Se o objeto cair, tem de o apanhar e recomeçar os 5 agachamentos.",
+      "Quem terminar os 5 agachamentos primeiro sem deixar cair vence!"
+    ]
+  },
+  {
+    "id": "corrida_caranguejo_dedos",
+    "nome": "Pinça com Lápis",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Usar objetos pequenos não cortantes (tampas, borrachas, dados).",
+    "regras": [
+      "Cada duelista usa duas canetas/lápis como se fossem pauzinhos chineses (hashis) numa só mão.",
+      "Têm 30 segundos para transferir o máximo de tampas/objetos pequenos de um prato para um copo.",
+      "Quem transferir mais objetos vence!"
+    ]
+  },
+  {
+    "id": "sincronia_cega",
+    "nome": "Salto em Câmara Lenta",
+    "categoria": "fisico",
+    "duracao_seg": 20,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Chão livre",
+    "nota_seguranca": "Sem saltos altos; movimento controlado.",
+    "regras": [
+      "Os duelistas ficam frente a frente e têm de simular uma luta épica de kung-fu em câmara super lenta durante 20 segundos.",
+      "Sem contacto físico real! A mesa avalia quem manteve melhor o controlo corporal, equilíbrio e expressão séria.",
+      "Quem rir, acelerar ou perder o equilíbrio perde!"
+    ]
+  },
+  {
+    "id": "aviao_mao_esquerda",
+    "nome": "Tiro ao Alvo de Papel",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Mesa (balde/copo a 1,5 m)",
+    "nota_seguranca": "Bolas de papel amassado apenas.",
+    "regras": [
+      "Cada duelista tem 5 bolas de papel e um copo/tigela a 1,5 metros de distância.",
+      "Atiram alternadamente usando apenas a mão não dominante e por cima do ombro oposto.",
+      "Quem encestar mais bolas de papel vence!"
+    ]
+  },
+  {
+    "id": "equilibrio_perna_fechada",
+    "nome": "Perna Esticada Sentado",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Sentados em cadeiras",
+    "nota_seguranca": "Manter costas apoiadas e sem forçar a lombar.",
+    "regras": [
+      "Sentados na ponta da cadeira, ambos os duelistas levantam as duas pernas esticadas a 15 cm do chão.",
+      "Braços cruzados no peito, sem segurar na cadeira.",
+      "O primeiro a deixar os pés tocarem no chão perde!"
+    ]
+  },
+  {
+    "id": "empilhar_dados_copo",
+    "nome": "Moeda no Copo à Distância",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Usar moedas ou tampas e copos de plástico.",
+    "regras": [
+      "Cada duelista tem 5 tentativas para fazer ricochetear uma moeda na mesa e cair dentro de um copo.",
+      "Alternam os lançamentos (1 de cada vez).",
+      "Quem encestar mais moedas em 5 tentativas vence!"
+    ]
+  },
+  {
+    "id": "mimica_sem_maos",
+    "nome": "Mímica Sem Braços",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em pé",
+    "nota_seguranca": "Mãos atrás das costas durante todo o desafio.",
+    "regras": [
+      "O árbitro sussurra uma ação/animal ao duelista (ex.: «pinguim a apanhar o autocarro»).",
+      "Cada duelista tem 15 segundos para representar com as mãos presas atrás das costas.",
+      "A mesa vota na representação mais engraçada e perceptível!"
+    ]
+  },
+  {
+    "id": "corrida_rolo_sopro",
+    "nome": "Elevador de Copos",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa",
+    "nota_seguranca": "Usar pilha de copos de plástico leves.",
+    "regras": [
+      "Cada duelista recebe 6 copos de plástico empilhados, com um copo de cor diferente (ou marcado) no fundo.",
+      "Com uma só mão, têm de passar o copo de cima para baixo da pilha repetidamente até o copo marcado voltar ao topo.",
+      "Quem completar o ciclo primeiro vence!"
+    ]
+  },
+  {
+    "id": "duelo_bocejo",
+    "nome": "Teste do Equilíbrio Lateral",
+    "categoria": "fisico",
+    "duracao_seg": 30,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em pé",
+    "nota_seguranca": "Espaço livre de 1 metro à volta.",
+    "regras": [
+      "Os duelistas ficam num pé só e desenham no ar o alfabeto com o outro pé (A, B, C...) enquanto dizem os meses do ano ao contrário.",
+      "O árbitro observa ritmo e equilíbrio.",
+      "O primeiro a pousar o pé no chão ou a bloquear na fala perde!"
+    ]
+  },
+  {
+    "id": "toque_nariz_rapido",
+    "nome": "Semáforo Corporal",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Em pé",
+    "nota_seguranca": "Sem empurrões.",
+    "regras": [
+      "O árbitro dá ordens rápidas: «VERDE» = correr no sítio, «AMARELO» = estátua num pé só, «VERMELHO» = baixar até tocar no chão.",
+      "O árbitro pode baralhar a ordem e acelerar.",
+      "O último a reagir ou quem fizer a ação errada perde (melhor de 3 erros)!"
+    ]
+  },
+  {
+    "id": "garfo_equilibrio",
+    "nome": "Caminhada de Talão-Ponta",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Linha reta de 3 metros",
+    "nota_seguranca": "Olhar sempre para a frente, não para os pés.",
+    "regras": [
+      "Os duelistas andam numa linha imaginária encostando sempre o calcanhar da frente à ponta do pé de trás, mas de costas!",
+      "Quem sair da linha ou perder o equilíbrio perde.",
+      "Quem chegar primeiro à meta de 3 metros vence!"
+    ]
+  },
+  {
+    "id": "bater_peito_cabeca",
+    "nome": "Cabeça vs Barriga",
+    "categoria": "fisico",
+    "duracao_seg": 20,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "À mesa ou de pé",
+    "nota_seguranca": "Batidas leves.",
+    "regras": [
+      "Os duelistas dão palmadinhas leves no topo da cabeça com uma mão enquanto fazem círculos na barriga com a outra.",
+      "A cada 5 segundos o árbitro grita «INVERTE!» e têm de trocar as funções das mãos sem parar.",
+      "Quem falhar a coordenação primeiro perde!"
+    ]
+  },
+  {
+    "id": "abracar_joelhos",
+    "nome": "Levantar Sem Mãos",
+    "categoria": "fisico",
+    "duracao_seg": 25,
+    "tipo_ferramenta": "fisico_timer",
+    "espaco": "Chão livre",
+    "nota_seguranca": "Fazer sobre tapete ou chão não escorregadio.",
+    "regras": [
+      "Ambos os duelistas sentam-se no chão de pernas cruzadas e braços cruzados ao peito.",
+      "Ao sinal, têm de se pôr totalmente de pé sem apoiar mãos, cotovelos nem joelhos no chão.",
+      "Quem ficar de pé primeiro sem fazer batota vence!"
+    ]
   }
 ]

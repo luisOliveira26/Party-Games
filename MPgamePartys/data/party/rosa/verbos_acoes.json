@@ -1,0 +1,22 @@
+[
+  { "id": 1, "palavra": "Queimar", "proibidas": ["Fogo", "Quente", "Chama", "Arder"] },
+  { "id": 2, "palavra": "Saltar", "proibidas": ["Pular", "Chão", "Alto", "Pés"] },
+  { "id": 3, "palavra": "Dormir", "proibidas": ["Cama", "Sono", "Sonhar", "Noite"] },
+  { "id": 4, "palavra": "Brilhar", "proibidas": ["Luz", "Sol", "Estrela", "Reluzir"] },
+  { "id": 5, "palavra": "Tropeçar", "proibidas": ["Cair", "Pé", "Pedra", "Equilíbrio"] },
+  { "id": 6, "palavra": "Bocejar", "proibidas": ["Sono", "Boca", "Cansado", "Abrir"] },
+  { "id": 7, "palavra": "Derreter", "proibidas": ["Gelo", "Calor", "Água", "Líquido"] },
+  { "id": 8, "palavra": "Escorregar", "proibidas": ["Cair", "Molhado", "Gelo", "Deslizar"] },
+  { "id": 9, "palavra": "Sussurrar", "proibidas": ["Falar", "Baixo", "Segredo", "Ouvido"] },
+  { "id": 10, "palavra": "Explodir", "proibidas": ["Bomba", "Rebentar", "Barulho", "Fogo"] },
+  { "id": 11, "palavra": "Mergulhar", "proibidas": ["Água", "Piscina", "Mar", "Nadar"] },
+  { "id": 12, "palavra": "Congelar", "proibidas": ["Frio", "Gelo", "Neve", "Frigorífico"] },
+  { "id": 13, "palavra": "Assobiar", "proibidas": ["Boca", "Lábios", "Soprar", "Música"] },
+  { "id": 14, "palavra": "Espirrar", "proibidas": ["Nariz", "Constipação", "Atchim", "Alergia"] },
+  { "id": 15, "palavra": "Aplaudir", "proibidas": ["Palmas", "Mãos", "Bater", "Espetáculo"] },
+  { "id": 16, "palavra": "Soluçar", "proibidas": ["Susto", "Água", "Garganta", "Ar"] },
+  { "id": 17, "palavra": "Espreguiçar", "proibidas": ["Acordar", "Esticar", "Braços", "Cama"] },
+  { "id": 18, "palavra": "Cochilar", "proibidas": ["Dormir", "Sesta", "Olhos", "Sofá"] },
+  { "id": 19, "palavra": "Rastejar", "proibidas": ["Chão", "Cobra", "Barriga", "Andar"] },
+  { "id": 20, "palavra": "Gaguejar", "proibidas": ["Falar", "Nervoso", "Repetir", "Palavras"] }
+]

@@ -11,11 +11,12 @@
   const NICKNAMES_STORAGE_KEY = 'party_hub_nicknames_v1';
   const MAX_HISTORY_ENTRIES = 100;
 
-  let currentHubArea = 'hub'; // 'hub' | 'party' | 'escala' | 'avalon' | 'impostor' | 'duelos'
+  let currentHubArea = 'hub'; // 'hub' | 'party' | 'escala' | 'avalon' | 'impostor' | 'duelos' | 'cadeia5s'
   let escalaController = null;
   let avalonController = null;
   let impostorController = null;
   let duelosController = null;
+  let cadeia5sController = null;
 
   const CATEGORY_ORDER = ['verde', 'amarelo', 'azul', 'rosa', 'roxo'];
   const PARTY_DECK_FILES = {
@@ -26,7 +27,8 @@
       { theme: 'desporto', file: 'desporto_desenho.json' },
       { theme: 'dia_a_dia', file: 'dia_a_dia.json' },
       { theme: 'bonus_facil', file: 'bonus_facil_desenho.json' },
-      { theme: 'bonus_dificil', file: 'bonus_dificil_desenho.json' }
+      { theme: 'bonus_dificil', file: 'bonus_dificil_desenho.json' },
+      { theme: 'verbos_acoes', file: 'verbos_acoes.json' }
     ],
     amarelo: [
       { theme: 'animais', file: 'animais.json' },
@@ -35,7 +37,8 @@
       { theme: 'desporto', file: 'desporto.json' },
       { theme: 'dia_a_dia', file: 'dia_a_dia.json' },
       { theme: 'bonus_facil', file: 'bonus_facil_mimica.json' },
-      { theme: 'bonus_dificil', file: 'bonus_dificil_mimica.json' }
+      { theme: 'bonus_dificil', file: 'bonus_dificil_mimica.json' },
+      { theme: 'verbos_acoes', file: 'verbos_acoes.json' }
     ],
     azul: [
       { theme: 'animais', file: 'animais.json' },
@@ -44,7 +47,8 @@
       { theme: 'desporto', file: 'desporto.json' },
       { theme: 'dia_a_dia', file: 'dia_a_dia.json' },
       { theme: 'bonus_facil', file: 'bonus_facil_perguntas.json' },
-      { theme: 'bonus_dificil', file: 'bonus_dificil_perguntas.json' }
+      { theme: 'bonus_dificil', file: 'bonus_dificil_perguntas.json' },
+      { theme: 'verbos_acoes', file: 'verbos_acoes.json' }
     ],
     rosa: [
       { theme: 'animais', file: 'animais.json' },
@@ -53,7 +57,8 @@
       { theme: 'desporto', file: 'desporto.json' },
       { theme: 'dia_a_dia', file: 'dia_a_dia.json' },
       { theme: 'bonus_facil', file: 'bonus_facil_palavras_proibidas.json' },
-      { theme: 'bonus_dificil', file: 'bonus_dificil_palavras_proibidas.json' }
+      { theme: 'bonus_dificil', file: 'bonus_dificil_palavras_proibidas.json' },
+      { theme: 'verbos_acoes', file: 'verbos_acoes.json' }
     ],
     roxo: [
       { theme: 'animais', file: 'animais.json' },
@@ -62,7 +67,8 @@
       { theme: 'dia_a_dia', file: 'dia_a_dia.json' },
       { theme: 'pessoas', file: 'pessoas.json' },
       { theme: 'bonus_facil', file: 'bonus_facil_quem_sou_eu.json' },
-      { theme: 'bonus_dificil', file: 'bonus_dificil_quem_sou_eu.json' }
+      { theme: 'bonus_dificil', file: 'bonus_dificil_quem_sou_eu.json' },
+      { theme: 'verbos_acoes', file: 'verbos_acoes.json' }
     ]
   };
 
@@ -200,6 +206,7 @@
     desporto: { icon: '⚽', label: 'Desporto' },
     dia_a_dia: { icon: '🏠', label: 'Dia a Dia' },
     pessoas: { icon: '🧑', label: 'Pessoas' },
+    verbos_acoes: { icon: '🏃', label: 'Verbos / Ações' },
     bonus_facil: { icon: '⭐', label: 'Bónus Fácil' },
     bonus_dificil: { icon: '🔥', label: 'Bónus Difícil' },
     memes: { icon: '😂', label: 'Memes & Internet' },
@@ -207,7 +214,11 @@
     cultura: { icon: '🎬', label: 'Cultura' },
     quotidiano: { icon: '🏠', label: 'Quotidiano' },
     imperdoavel: { icon: '🔥', label: 'Imperdoável & Dilemas' },
-    festas: { icon: '🎉', label: 'Festas & Saídas' }
+    festas: { icon: '🎉', label: 'Festas & Saídas' },
+    portugal: { icon: '🇵🇹', label: 'Portugal' },
+    natureza: { icon: '🌿', label: 'Natureza' },
+    familia: { icon: '👨‍👩‍👧‍👦', label: 'Família' },
+    amigos_20: { icon: '🍻', label: 'Amigos 20+' }
   };
 
   function formatThemeMeta(themeKey) {
@@ -299,11 +310,13 @@
     hubBadgeAvalonActive: $('hub-badge-avalon-active'),
     hubBadgeImpostorActive: $('hub-badge-impostor-active'),
     hubBadgeDuelosActive: $('hub-badge-duelos-active'),
+    hubBadgeCadeia5sActive: $('hub-badge-cadeia5s-active'),
     btnHubOpenParty: $('btn-hub-open-party'),
     btnHubOpenEscala: $('btn-hub-open-escala'),
     btnHubOpenAvalon: $('btn-hub-open-avalon'),
     btnHubOpenImpostor: $('btn-hub-open-impostor'),
     btnHubOpenDuelos: $('btn-hub-open-duelos'),
+    btnHubOpenCadeia5s: $('btn-hub-open-cadeia5s'),
     hubHistoryCount: $('hub-history-count'),
     hubNicknamesCount: $('hub-nicknames-count'),
     hubHistorySubtitle: $('hub-history-subtitle'),
@@ -339,6 +352,8 @@
     screenImpostorGame: $('screen-impostor-game'),
     screenDuelosSetup: $('screen-duelos-setup'),
     screenDuelosGame: $('screen-duelos-game'),
+    screenCadeia5sSetup: $('screen-cadeia5s-setup'),
+    screenCadeia5sGame: $('screen-cadeia5s-game'),
     btnPartyVictoryHub: $('btn-party-victory-hub'),
 
     // Setup
@@ -495,6 +510,7 @@
     modalRulesAvalonSection: $('modal-rules-avalon-section'),
     modalRulesImpostorSection: $('modal-rules-impostor-section'),
     modalRulesDuelosSection: $('modal-rules-duelos-section'),
+    modalRulesCadeia5sSection: $('modal-rules-cadeia5s-section'),
     modalLockedRulesSummary: $('modal-locked-rules-summary'),
     modalLockedRulesList: $('modal-locked-rules-list'),
     modalGameControls: $('modal-game-controls'),
@@ -1574,7 +1590,9 @@
       dom.screenImpostorSetup,
       dom.screenImpostorGame,
       dom.screenDuelosSetup,
-      dom.screenDuelosGame
+      dom.screenDuelosGame,
+      dom.screenCadeia5sSetup,
+      dom.screenCadeia5sGame
     ].forEach((el) => {
       if (el) el.classList.add('hidden');
     });
@@ -1599,6 +1617,10 @@
     if (dom.hubBadgeDuelosActive) {
       const duelosActive = Boolean(duelosController && duelosController.isGameInProgress());
       dom.hubBadgeDuelosActive.classList.toggle('hidden', !duelosActive);
+    }
+    if (dom.hubBadgeCadeia5sActive) {
+      const cadeia5sActive = Boolean(cadeia5sController && cadeia5sController.isGameInProgress());
+      dom.hubBadgeCadeia5sActive.classList.toggle('hidden', !cadeia5sActive);
     }
   }
 
@@ -1625,12 +1647,17 @@
       dom.topbarTitle.textContent = 'Impostor';
     } else if (area === 'duelos') {
       dom.topbarTitle.textContent = 'Duelos';
+    } else if (area === 'cadeia5s') {
+      dom.topbarTitle.textContent = 'Cadeia 5s';
     }
   }
 
   function openHubScreen() {
     if (timer.running) {
       pauseTimer();
+    }
+    if (cadeia5sController && typeof cadeia5sController.pauseIfRunning === 'function') {
+      cadeia5sController.pauseIfRunning();
     }
     cancelSpeech();
     stopConfetti();
@@ -1722,6 +1749,19 @@
     }
   }
 
+  function openCadeia5sGameArea() {
+    if (timer.running) {
+      pauseTimer();
+    }
+    cancelSpeech();
+    stopConfetti();
+    hideAllScreens();
+    setActiveHubArea('cadeia5s');
+    if (cadeia5sController && typeof cadeia5sController.open === 'function') {
+      cadeia5sController.open();
+    }
+  }
+
   function requestGoToHub() {
     const partyActiveInGame =
       currentHubArea === 'party' && isGameInProgress() && state.view === 'game';
@@ -1737,14 +1777,21 @@
     const duelosActiveInGame =
       currentHubArea === 'duelos' &&
       Boolean(duelosController && duelosController.isActivelyPlaying());
+    const cadeia5sActiveInGame =
+      currentHubArea === 'cadeia5s' &&
+      Boolean(cadeia5sController && cadeia5sController.isActivelyPlaying());
 
     if (
       partyActiveInGame ||
       escalaActiveInGame ||
       avalonActiveInGame ||
       impostorActiveInGame ||
-      duelosActiveInGame
+      duelosActiveInGame ||
+      cadeia5sActiveInGame
     ) {
+      if (cadeia5sActiveInGame && cadeia5sController && typeof cadeia5sController.pauseIfRunning === 'function') {
+        cadeia5sController.pauseIfRunning();
+      }
       openModal(dom.modalConfirmHub);
       return;
     }
@@ -3691,12 +3738,16 @@
     const showAvalon = currentHubArea === 'avalon' || currentHubArea === 'hub';
     const showImpostor = currentHubArea === 'impostor' || currentHubArea === 'hub';
     const showDuelos = currentHubArea === 'duelos' || currentHubArea === 'hub';
+    const showCadeia5s = currentHubArea === 'cadeia5s' || currentHubArea === 'hub';
     dom.modalRulesPartySection.classList.toggle('hidden', !showParty);
     dom.modalRulesEscalaSection.classList.toggle('hidden', !showEscala);
     dom.modalRulesAvalonSection.classList.toggle('hidden', !showAvalon);
     dom.modalRulesImpostorSection.classList.toggle('hidden', !showImpostor);
     if (dom.modalRulesDuelosSection) {
       dom.modalRulesDuelosSection.classList.toggle('hidden', !showDuelos);
+    }
+    if (dom.modalRulesCadeia5sSection) {
+      dom.modalRulesCadeia5sSection.classList.toggle('hidden', !showCadeia5s);
     }
 
     const locked = currentHubArea === 'party' && isGameInProgress();
@@ -3741,6 +3792,9 @@
     }
     if (duelosController && typeof duelosController.syncRulesModal === 'function') {
       duelosController.syncRulesModal(currentHubArea);
+    }
+    if (cadeia5sController && typeof cadeia5sController.syncRulesModal === 'function') {
+      cadeia5sController.syncRulesModal(currentHubArea);
     }
   }
 
@@ -3840,6 +3894,9 @@
     dom.btnHubOpenImpostor.addEventListener('click', openImpostorGameArea);
     if (dom.btnHubOpenDuelos) {
       dom.btnHubOpenDuelos.addEventListener('click', openDuelosGameArea);
+    }
+    if (dom.btnHubOpenCadeia5s) {
+      dom.btnHubOpenCadeia5s.addEventListener('click', openCadeia5sGameArea);
     }
     dom.btnPartyVictoryHub.addEventListener('click', openHubScreen);
     dom.btnConfirmHubStay.addEventListener('click', () => closeModal(dom.modalConfirmHub));
@@ -4781,6 +4838,19 @@
       if (savedArea === 'duelos' && ctrl && ctrl.isGameInProgress()) {
         openDuelosGameArea();
       }
+    },
+    registerCadeia5sController(ctrl) {
+      cadeia5sController = ctrl;
+      refreshHubBadges();
+      let savedArea = 'hub';
+      try {
+        savedArea = localStorage.getItem(HUB_AREA_KEY) || 'hub';
+      } catch {
+        savedArea = 'hub';
+      }
+      if (savedArea === 'cadeia5s' && ctrl && ctrl.isGameInProgress()) {
+        openCadeia5sGameArea();
+      }
     }
   };
 
@@ -4833,6 +4903,10 @@
     }
     if (savedArea === 'duelos' && duelosController && duelosController.isGameInProgress()) {
       openDuelosGameArea();
+      return;
+    }
+    if (savedArea === 'cadeia5s' && cadeia5sController && cadeia5sController.isGameInProgress()) {
+      openCadeia5sGameArea();
       return;
     }
 

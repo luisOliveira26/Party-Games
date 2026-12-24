@@ -1,0 +1,22 @@
+[
+  { "id": 1, "categoria": "Coisas que há sempre em casa dos avós" },
+  { "id": 2, "categoria": "Jogos tradicionais ou de recreio" },
+  { "id": 3, "categoria": "Desenhos animados " },
+  { "id": 4, "categoria": "Coisas que acontecem num jantar de Natal" },
+  { "id": 5, "categoria": "Desculpas de criança para não ir dormir" },
+  { "id": 6, "categoria": "Coisas que levas num piquenique" },
+  { "id": 7, "categoria": "Brinquedos que marcaram gerações" },
+  { "id": 8, "categoria": "Frases clássicas de mãe ou pai português" },
+  { "id": 9, "categoria": "Coisas que acontecem numa viagem longa de carro" },
+  { "id": 10, "categoria": "Animais que fariam maus animais de estimação" },
+  { "id": 11, "categoria": "Coisas que toda a gente adia fazer ao domingo" },
+  { "id": 12, "categoria": "Doces ou bolos de festa de aniversário" },
+  { "id": 13, "categoria": "Superstições ou mezinhas antigas" },
+  { "id": 14, "categoria": "Coisas que se guardam na gaveta da tralha" },
+  { "id": 15, "categoria": "Tarefas que ninguém gosta de fazer em casa" },
+  { "id": 16, "categoria": "Coisas que dizes quando tiras uma foto" },
+  { "id": 17, "categoria": "Programas ou concursos famosos da TV portuguesa" },
+  { "id": 18, "categoria": "Coisas que acontecem num casamento português" },
+  { "id": 19, "categoria": "Presentes clássicos que toda a gente já recebeu" },
+  { "id": 20, "categoria": "Coisas que desaparecem misteriosamente lá em casa" }
+]

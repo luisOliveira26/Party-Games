@@ -1,0 +1,20 @@
+[
+  { "id": 1, "categoria": "Filmes de animação" },
+  { "id": 2, "categoria": "Instrumentos musicais" },
+  { "id": 3, "categoria": "Super-heróis ou vilões" },
+  { "id": 4, "categoria": "Séries de televisão famosas" },
+  { "id": 5, "categoria": "Jogos de tabuleiro ou de cartas" },
+  { "id": 6, "categoria": "Desportos olímpicos" },
+  { "id": 7, "categoria": "Personagens de contos de fadas" },
+  { "id": 8, "categoria": "Estilos musicais" },
+  { "id": 9, "categoria": "Capitais europeias" },
+  { "id": 10, "categoria": "Videojogos conhecidos" },
+  { "id": 11, "categoria": "Livros ou autores famosos" },
+  { "id": 12, "categoria": "Países fora da Europa" },
+  { "id": 13, "categoria": "Bandas ou cantores internacionais" },
+  { "id": 14, "categoria": "Brinquedos clássicos" },
+  { "id": 15, "categoria": "Cores ou tonalidades" },
+  { "id": 16, "categoria": "Danças do mundo" },
+  { "id": 17, "categoria": "Atores ou atrizes de cinema" },
+  { "id": 18, "categoria": "Feriados ou datas festivas" }
+]

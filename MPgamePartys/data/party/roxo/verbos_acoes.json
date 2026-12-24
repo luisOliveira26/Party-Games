@@ -1,0 +1,22 @@
+[
+  { "id": 1, "palavra": "Queimar", "dica_categoria": "Ação / Verbo" },
+  { "id": 2, "palavra": "Saltar", "dica_categoria": "Ação / Verbo" },
+  { "id": 3, "palavra": "Dormir", "dica_categoria": "Ação / Verbo" },
+  { "id": 4, "palavra": "Brilhar", "dica_categoria": "Ação / Verbo" },
+  { "id": 5, "palavra": "Tropeçar", "dica_categoria": "Ação / Verbo" },
+  { "id": 6, "palavra": "Bocejar", "dica_categoria": "Ação / Verbo" },
+  { "id": 7, "palavra": "Derreter", "dica_categoria": "Ação / Verbo" },
+  { "id": 8, "palavra": "Escorregar", "dica_categoria": "Ação / Verbo" },
+  { "id": 9, "palavra": "Sussurrar", "dica_categoria": "Ação / Verbo" },
+  { "id": 10, "palavra": "Explodir", "dica_categoria": "Ação / Verbo" },
+  { "id": 11, "palavra": "Mergulhar", "dica_categoria": "Ação / Verbo" },
+  { "id": 12, "palavra": "Congelar", "dica_categoria": "Ação / Verbo" },
+  { "id": 13, "palavra": "Assobiar", "dica_categoria": "Ação / Verbo" },
+  { "id": 14, "palavra": "Espirrar", "dica_categoria": "Ação / Verbo" },
+  { "id": 15, "palavra": "Aplaudir", "dica_categoria": "Ação / Verbo" },
+  { "id": 16, "palavra": "Soluçar", "dica_categoria": "Ação / Verbo" },
+  { "id": 17, "palavra": "Espreguiçar", "dica_categoria": "Ação / Verbo" },
+  { "id": 18, "palavra": "Cochilar", "dica_categoria": "Ação / Verbo" },
+  { "id": 19, "palavra": "Rastejar", "dica_categoria": "Ação / Verbo" },
+  { "id": 20, "palavra": "Gaguejar", "dica_categoria": "Ação / Verbo" }
+]

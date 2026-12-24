@@ -224,6 +224,33 @@
             ⚡ Jogar Duelos &amp; Apostas
           </button>
         </article>
+
+        <!-- Cartão Jogo 6: Cadeia de 5 Segundos (Passa a Batata) -->
+        <article class="card hub-game-card hub-card-cadeia5s">
+          <div class="hub-card-top">
+            <div class="hub-game-icon hub-icon-cadeia5s" aria-hidden="true">🔥</div>
+            <div class="hub-card-badges">
+              <span id="hub-badge-cadeia5s-active" class="badge badge-gold hidden">▶ Ronda em curso</span>
+              <span class="badge badge-players">10–15+ Jogadores · Mesa</span>
+            </div>
+          </div>
+
+          <div class="hub-card-body">
+            <h3>Cadeia de 5 Segundos</h3>
+            <p class="hub-card-desc">Passa o objeto à mesa e diz algo da categoria antes do anel chegar a zero — sem eliminações e com modificadores!</p>
+            <div class="hub-feature-pills" aria-hidden="true">
+              <span class="mini-tag">🍕 Comida</span>
+              <span class="mini-tag">🇵🇹 Portugal</span>
+              <span class="mini-tag">👨‍👩‍👧‍👦 Família</span>
+              <span class="mini-tag">🍻 Amigos 20+</span>
+              <span class="mini-tag">🌿 Natureza</span>
+            </div>
+          </div>
+
+          <button id="btn-hub-open-cadeia5s" class="btn btn-cadeia5s btn-lg btn-block" type="button">
+            🔥 Jogar Cadeia de 5 Segundos
+          </button>
+        </article>
       </section>
 
       <section id="hub-history-card" class="card hub-history-card" aria-label="Histórico e Estatísticas">
@@ -1915,6 +1942,17 @@
           </label>
         </div>
 
+        <div class="option-block">
+          <div class="option-label">
+            <strong>🎯 Categorias de Minijogos</strong>
+            <span id="duelos-cats-summary" class="muted small">Escolhe «Todas» ou seleciona as categorias que queres incluir.</span>
+          </div>
+          <div class="theme-picker-wrap">
+            <button id="btn-duelos-cats-all" type="button" class="pill-btn theme-chip active">✨ Todas</button>
+            <div id="duelos-cat-chips" class="pill-group"></div>
+          </div>
+        </div>
+
         <p id="duelos-validation-error" class="error-text hidden" role="alert"></p>
       </section>
 
@@ -2133,6 +2171,305 @@
         </div>
       </section>
     </main>
+
+    <!-- ====================================================================
+         JOGO 6: CADEIA DE 5 SEGUNDOS (PASSA A BATATA — MESA)
+         ==================================================================== -->
+
+    <!-- CADEIA 5S: CONFIGURAÇÃO -->
+    <main id="screen-cadeia5s-setup" class="screen hidden">
+      <section id="cadeia5s-resume-banner" class="card resume-banner hidden" aria-label="Ronda em curso">
+        <div class="resume-info">
+          <span class="badge badge-cadeia5s">Ronda em curso</span>
+          <h2>Continuar Cadeia de 5 Segundos?</h2>
+          <p id="cadeia5s-resume-subtitle" class="muted"></p>
+        </div>
+        <div class="resume-actions">
+          <button id="btn-cadeia5s-resume" class="btn btn-cadeia5s btn-lg" type="button">▶ Retomar Ronda</button>
+          <button id="btn-cadeia5s-discard" class="btn btn-ghost" type="button">Descartar</button>
+        </div>
+      </section>
+
+      <section class="hero-intro">
+        <h2>Cadeia de 5 Segundos 🔥</h2>
+        <p class="muted">1 telemóvel ao centro da mesa + um objeto físico para passar. Ideal para grupos grandes (10–15 pessoas) de todas as idades, sem eliminações!</p>
+      </section>
+
+      <section id="cadeia5s-setup-rules-card" class="card setup-section">
+        <div class="section-header-stack">
+          <h3>Configuração Rápida</h3>
+          <p id="cadeia5s-lock-banner" class="lock-note hidden">
+            🔒 Configurações bloqueadas enquanto houver uma ronda ativa. Retoma ou descarta a ronda acima para alterar.
+          </p>
+        </div>
+
+        <!-- Seleção de Temas -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Temas das Categorias</strong>
+            <span id="cadeia5s-themes-summary" class="muted small">Escolhe «Todos» ou seleciona os temas para a mesa.</span>
+          </div>
+          <div class="theme-picker-wrap">
+            <button id="btn-cadeia5s-themes-all" type="button" class="pill-btn theme-chip active">✨ Todos os Temas</button>
+            <div id="cadeia5s-theme-chips" class="pill-group"></div>
+          </div>
+        </div>
+
+        <!-- Tempo por turno -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Tempo por Turno</strong>
+            <span class="muted small">Segundos disponíveis antes do anel chegar a zero.</span>
+          </div>
+          <div class="pill-group" id="cadeia5s-timer-options" role="group" aria-label="Tempo por turno">
+            <button type="button" class="pill-btn active" data-c5-seconds="5">5s</button>
+            <button type="button" class="pill-btn" data-c5-seconds="7">7s</button>
+            <button type="button" class="pill-btn" data-c5-seconds="10">10s</button>
+          </div>
+        </div>
+
+        <!-- Frequência de troca de modificador -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Troca de Modificador</strong>
+            <span class="muted small">Muda a regra extra automaticamente após X passagens certas.</span>
+          </div>
+          <div class="pill-group" id="cadeia5s-mod-freq-options" role="group" aria-label="Frequência de modificadores">
+            <button type="button" class="pill-btn" data-c5-modfreq="2">A cada 2</button>
+            <button type="button" class="pill-btn active" data-c5-modfreq="3">A cada 3</button>
+            <button type="button" class="pill-btn" data-c5-modfreq="5">A cada 5</button>
+            <button type="button" class="pill-btn" data-c5-modfreq="0">Desligado</button>
+          </div>
+        </div>
+
+        <!-- Modo de pontuação -->
+        <div class="option-row">
+          <div class="option-label">
+            <strong>Modo de Pontuação e Falhas</strong>
+            <span class="muted small">Escolhe só caos, contar falhas por jogador ou somar pontos por ronda.</span>
+          </div>
+          <div class="pill-group" id="cadeia5s-score-mode-options" role="radiogroup" aria-label="Modo de pontuação e falhas">
+            <button id="btn-c5-mode-chaos" type="button" class="pill-btn active" data-c5-score="chaos">🔥 Sem pontos / Só caos</button>
+            <button id="btn-c5-mode-fails" type="button" class="pill-btn" data-c5-score="fails_by_player">💥 Falhas por jogador</button>
+            <button id="btn-c5-mode-points" type="button" class="pill-btn" data-c5-score="points">🏆 Pontos por ronda</button>
+          </div>
+        </div>
+
+        <!-- Jogadores Opcionais -->
+        <div class="option-row c5-players-option-row">
+          <div class="option-label">
+            <strong>Jogadores na Mesa (Opcional)</strong>
+            <span class="muted small">Joga em Roda Livre sem nomes ou adiciona jogadores para registar falhas individuais.</span>
+          </div>
+          <div class="segmented" id="cadeia5s-players-mode-options" role="tablist" aria-label="Modo de jogadores">
+            <button id="btn-c5-players-free" type="button" class="segmented-btn active" data-c5-pmode="free">🌀 Roda Livre</button>
+            <button id="btn-c5-players-named" type="button" class="segmented-btn" data-c5-pmode="named">👥 Com Jogadores</button>
+          </div>
+
+          <div id="cadeia5s-players-panel" class="c5-players-panel hidden">
+            <form id="form-c5-add-player" class="c5-player-add-form">
+              <input
+                id="input-c5-player-name"
+                type="text"
+                class="text-input"
+                maxlength="22"
+                placeholder="Nome do jogador (ex: Ana, Rui...)"
+                aria-label="Adicionar jogador à Cadeia de 5 Segundos"
+                autocomplete="off"
+              />
+              <button id="btn-c5-add-player" type="submit" class="btn btn-secondary">➕ Adicionar</button>
+            </form>
+
+            <div id="c5-hub-names-wrap" class="c5-hub-names-wrap hidden">
+              <span class="muted small">Reaproveitar nomes guardados no Hub:</span>
+              <div id="c5-hub-names-chips" class="c5-hub-names-chips"></div>
+            </div>
+
+            <div id="c5-players-list" class="c5-players-list"></div>
+          </div>
+        </div>
+
+        <!-- Resumo acumulado de pontos/falhas (se existir) -->
+        <div id="c5-setup-tally-bar" class="c5-tally-bar hidden">
+          <span id="c5-setup-tally-text" class="small muted"></span>
+          <button id="btn-c5-setup-clear-scores" class="btn btn-danger-soft btn-xs" type="button">
+            🧹 Limpar Pontos/Falhas
+          </button>
+        </div>
+
+        <!-- Som (Web Audio API) -->
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>Som (Web Audio)</strong>
+            <span class="muted small">Bipes de contagem nos últimos segundos, passagem e alarme.</span>
+          </div>
+          <label class="switch" aria-label="Ativar som na Cadeia de 5 Segundos">
+            <input type="checkbox" id="toggle-cadeia5s-sound" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- Vibração -->
+        <div class="option-row option-row-switch">
+          <div class="option-label">
+            <strong>Vibração</strong>
+            <span class="muted small">Feedback tátil ao passar, trocar modificador ou acabar o tempo.</span>
+          </div>
+          <label class="switch" aria-label="Ativar vibração na Cadeia de 5 Segundos">
+            <input type="checkbox" id="toggle-cadeia5s-vibration" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </section>
+
+      <p id="cadeia5s-validation-error" class="error-text hidden" role="alert"></p>
+
+      <div class="setup-footer">
+        <button id="btn-cadeia5s-start" class="btn btn-cadeia5s btn-xl btn-block" type="button">
+          🔥 Começar Ronda
+        </button>
+      </div>
+    </main>
+
+    <!-- CADEIA 5S: JOGO E RESUMO -->
+    <main id="screen-cadeia5s-game" class="screen hidden">
+      <!-- FASE ATIVA -->
+      <section id="cadeia5s-phase-play" class="c5-play-stack">
+        <!-- Barra de estado rápida -->
+        <section class="card c5-stats-bar" aria-label="Estado da ronda">
+          <div class="c5-stat-pill">
+            <span class="c5-stat-label">Passagens</span>
+            <strong id="c5-stat-passes" class="c5-stat-value">0</strong>
+          </div>
+          <div class="c5-stat-pill">
+            <span class="c5-stat-label">Falhas</span>
+            <strong id="c5-stat-fails" class="c5-stat-value">0</strong>
+          </div>
+          <div class="c5-stat-pill">
+            <span class="c5-stat-label">Série</span>
+            <strong id="c5-stat-streak" class="c5-stat-value">0</strong>
+          </div>
+          <div id="c5-stat-points-wrap" class="c5-stat-pill c5-stat-points hidden">
+            <span class="c5-stat-label">Pontos</span>
+            <strong id="c5-stat-points" class="c5-stat-value">0</strong>
+          </div>
+        </section>
+
+        <!-- Cartão principal da mesa: Cronómetro SVG + Categoria + Modificador -->
+        <section id="c5-stage-card" class="card c5-stage-card">
+          <!-- Cronómetro circular SVG inline -->
+          <div id="c5-timer-ring-wrap" class="c5-timer-ring-wrap state-normal" aria-live="polite">
+            <svg class="c5-timer-svg" viewBox="0 0 200 200" role="img" aria-label="Temporizador circular do turno">
+              <circle class="c5-ring-track" cx="100" cy="100" r="86" />
+              <circle id="c5-ring-progress" class="c5-ring-progress" cx="100" cy="100" r="86" />
+            </svg>
+            <div class="c5-timer-center">
+              <span id="c5-timer-number" class="c5-timer-number">5.0</span>
+              <span id="c5-timer-caption" class="c5-timer-caption">PASSA O OBJETO!</span>
+            </div>
+          </div>
+
+          <!-- Cartão da Categoria Atual -->
+          <div class="c5-category-box">
+            <div class="c5-category-meta">
+              <span id="c5-theme-pill" class="badge badge-cadeia5s">🍕 Comida</span>
+              <span id="c5-mod-countdown" class="badge badge-subtle">Próximo modificador em 3 passagens</span>
+            </div>
+            <h2 id="c5-category-text" class="c5-category-text">A carregar categoria...</h2>
+          </div>
+
+          <!-- Badge do Modificador Ativo (sem truncagem) -->
+          <div id="c5-modifier-box" class="c5-modifier-box hidden" aria-live="polite">
+            <div class="c5-modifier-header">
+              <span class="c5-modifier-eyebrow">⚡ MODIFICADOR ATIVO</span>
+            </div>
+            <p id="c5-modifier-text" class="c5-modifier-text"></p>
+            <p id="c5-modifier-hint" class="c5-modifier-hint"></p>
+          </div>
+
+          <!-- Cartão de Transição (Pausa de 2s na troca de modificador) -->
+          <div id="c5-mod-transition-card" class="c5-mod-transition-card hidden" role="alert" aria-live="assertive">
+            <span class="c5-transition-eyebrow">⚡ NOVO MODIFICADOR · VALE NA PRÓXIMA PASSAGEM</span>
+            <p id="c5-transition-mod-text" class="c5-transition-mod-text"></p>
+            <p id="c5-transition-mod-hint" class="c5-transition-mod-hint"></p>
+            <div class="c5-transition-bar-track" aria-hidden="true">
+              <div id="c5-transition-bar-fill" class="c5-transition-bar-fill"></div>
+            </div>
+            <div class="c5-transition-footer">
+              <span id="c5-transition-countdown" class="c5-transition-countdown">A retomar em 2.0s...</span>
+              <button id="btn-c5-transition-confirm" class="btn btn-cadeia5s btn-sm" type="button">
+                ✓ Confirmar / Retomar
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Painel de Falhas por Jogador (toque rápido +1 falha) -->
+        <section id="c5-player-fails-panel" class="card c5-player-fails-panel hidden" aria-label="Falhas por jogador">
+          <div class="c5-player-fails-header">
+            <strong>💥 Falhas por Jogador</strong>
+            <span class="muted small">Toca num nome para somar +1 falha</span>
+          </div>
+          <div id="c5-player-fails-grid" class="c5-player-fails-grid"></div>
+        </section>
+
+        <!-- Controlos Grandes para 1 Mão -->
+        <section class="c5-controls-primary" aria-label="Ações principais do turno">
+          <button id="btn-c5-pass" class="btn btn-success btn-xl c5-big-btn" type="button">
+            <span class="c5-big-btn-icon" aria-hidden="true">✓</span>
+            <span>Passar / Acertou</span>
+          </button>
+          <button id="btn-c5-fail" class="btn btn-danger-soft btn-xl c5-big-btn" type="button">
+            <span class="c5-big-btn-icon" aria-hidden="true">✕</span>
+            <span>Falhou / Repetiu</span>
+          </button>
+        </section>
+
+        <section class="c5-controls-secondary" aria-label="Ações secundárias da ronda">
+          <button id="btn-c5-new-cat" class="btn btn-secondary btn-lg" type="button">
+            🔀 Nova Categoria
+          </button>
+          <button id="btn-c5-pause" class="btn btn-secondary btn-lg" type="button">
+            ⏸ Pausar
+          </button>
+          <button id="btn-c5-end-round" class="btn btn-ghost btn-lg c5-end-btn" type="button">
+            🏁 Terminar Ronda
+          </button>
+        </section>
+      </section>
+
+      <!-- FASE RESUMO FINAL DA RONDA -->
+      <section id="cadeia5s-phase-summary" class="card victory-card hidden">
+        <div class="victory-trophy" aria-hidden="true">🔥</div>
+        <span class="badge badge-cadeia5s">RONDA CONCLUÍDA</span>
+        <h2 id="c5-summary-title" class="victory-team-name">Grande Ronda!</h2>
+        <p id="c5-summary-subtitle" class="victory-players"></p>
+
+        <div id="c5-summary-grid" class="c5-summary-grid"></div>
+
+        <div id="c5-summary-players-wrap" class="c5-summary-players-wrap hidden">
+          <h4>💥 Registo de Falhas por Jogador</h4>
+          <div id="c5-summary-players-list" class="c5-summary-players-list"></div>
+        </div>
+
+        <div id="c5-summary-meta" class="c5-summary-meta muted small"></div>
+
+        <div class="victory-actions">
+          <button id="btn-c5-summary-new-round" class="btn btn-cadeia5s btn-xl btn-block" type="button">
+            🔄 Nova Ronda
+          </button>
+          <button id="btn-c5-summary-change-themes" class="btn btn-secondary btn-lg btn-block" type="button">
+            🏷️ Trocar Temas e Opções
+          </button>
+          <button id="btn-c5-summary-clear-scores" class="btn btn-danger-soft btn-lg btn-block" type="button">
+            🧹 Limpar Pontos/Falhas
+          </button>
+          <button id="btn-c5-summary-hub" class="btn btn-ghost btn-lg btn-block" type="button">
+            🏠 Voltar ao Hub
+          </button>
+        </div>
+      </section>
+    </main>
   </div>
 
   <!-- ==================== MODAL: CONFIRMAR VOLTAR AO HUB ==================== -->
@@ -2194,23 +2531,31 @@
             <div id="modal-locked-rules-list" class="locked-summary-grid"></div>
           </div>
 
+          <h3 class="modal-subtitle" style="margin-top:10px;">📖 Como Jogar (Passo a Passo)</h3>
+          <ol class="rules-steps" style="margin:6px 0 12px 18px; line-height:1.5; font-size:0.93rem;">
+            <li><strong>Preparação:</strong> Definam de 2 a 6 equipas, os temas de cartas («Todos» ou seleção múltipla) e o tempo por ronda. Após iniciar, as regras ficam bloqueadas.</li>
+            <li><strong>Lançar o Dado:</strong> A equipa ativa lança o dado colorido para sortear uma das 5 categorias (ou <em>Escolha Livre</em> na face ⭐).</li>
+            <li><strong>Cortina Anti-Batota:</strong> Apenas o jogador ativo desliza ou toca para espreitar a carta em segredo (exceto em <em>Perguntas</em>, onde lê em voz alta enquanto a resposta fica oculta).</li>
+            <li><strong>Temporizador &amp; Validação:</strong> Iniciem o relógio. Se a equipa acertar dentro do tempo, conquista o disco dessa cor e avança no tabuleiro!</li>
+          </ol>
+
           <h3 class="modal-subtitle" style="margin-top:10px;">Party Game — As 5 Categorias</h3>
           <ul class="rules-list" style="margin-top:8px;">
             <li>
               <span class="rule-badge bg-verde">🎨 Desenho</span>
-              <p>Desenha a palavra ou personagem no papel sem escrever letras nem números. A equipa tem de adivinhar.</p>
+              <p>Desenha a palavra ou ação no papel sem escrever letras, números nem símbolos matemáticos. A equipa tem de adivinhar.</p>
             </li>
             <li>
               <span class="rule-badge bg-amarelo">🎭 Mímica</span>
-              <p>Representa a palavra apenas com gestos e movimentos, sem falar nem fazer sons.</p>
+              <p>Representa a palavra ou ação apenas com gestos e movimentos, sem falar, sussurrar nem fazer sons.</p>
             </li>
             <li>
               <span class="rule-badge bg-azul">🧠 Perguntas</span>
-              <p>Um jogador lê a pergunta e a equipa tenta acertar. A resposta fica oculta atrás da cortina.</p>
+              <p>Um jogador lê a pergunta e a equipa tenta acertar. A resposta fica oculta atrás da cortina para evitar batota.</p>
             </li>
             <li>
               <span class="rule-badge bg-rosa">🚫 Palavras Proibidas</span>
-              <p>Descreve a palavra da carta sem dizer nenhuma das 4 palavras proibidas.</p>
+              <p>Descreve a palavra da carta sem dizer nenhuma das 4 palavras proibidas (nem derivados óbvios).</p>
             </li>
             <li>
               <span class="rule-badge bg-roxo">❓ Quem Sou Eu?</span>
@@ -2219,7 +2564,7 @@
           </ul>
 
           <div class="rule-final-box" style="margin-top:10px;">
-            <strong>🏆 Turnos &amp; Desafio Final:</strong> Quer a equipa acerte quer falhe, o turno passa sempre para a equipa seguinte. Quando uma equipa reúne os 5 discos coloridos, entra na Fase Final: as outras equipas escolhem a categoria do último desafio — se acertar, vence!
+            <strong>🏆 Turnos, Bónus &amp; Desafio Final:</strong> Quer a equipa acerte quer falhe, o turno passa sempre para a equipa seguinte. As casas especiais permitem escolher categoria ou jogar cartas bónus (Fácil/Difícil). Quando uma equipa reúne os 5 discos coloridos, entra na Fase Final: as outras equipas escolhem a categoria do último desafio — se acertar, vence o jogo!
           </div>
 
           <div id="modal-game-controls" class="modal-game-controls hidden" style="margin-top:12px;">
@@ -2370,6 +2715,39 @@
             </button>
           </div>
         </div>
+
+        <!-- Conteúdo contextual: Cadeia de 5 Segundos -->
+        <div id="modal-rules-cadeia5s-section" class="hidden">
+          <div id="modal-cadeia5s-locked-summary" class="locked-summary-card hidden">
+            <div class="locked-summary-title">🔒 Ronda de Cadeia de 5 Segundos em Curso</div>
+            <div id="modal-cadeia5s-locked-list" class="locked-summary-grid"></div>
+          </div>
+
+          <h3 class="modal-subtitle" style="margin-top:10px;">🔥 Cadeia de 5 Segundos — Como Jogar</h3>
+          <ul class="rules-list" style="margin-top:8px;">
+            <li>
+              <span class="rule-badge bg-amarelo">1. Objeto na Mesa</span>
+              <p>Coloca o telemóvel ao centro e escolhe um objeto físico para passar (a «batata»). Quem tiver o objeto na mão é o jogador ativo.</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-verde">2. Diz e Passa</span>
+              <p>Diz uma palavra válida da categoria antes de o anel chegar a zero e passa o objeto. Quem controla o telemóvel carrega em <strong>Passar / Acertou</strong> para reiniciar o tempo.</p>
+            </li>
+            <li>
+              <span class="rule-badge bg-rosa">3. Sem Eliminações &amp; Modificadores</span>
+              <p>Se alguém falhar ou repetir, regista <strong>Falhou / Repetiu</strong> e continuam todos a jogar! De X em X passagens surge um novo <strong>modificador</strong> para agitar a mesa.</p>
+            </li>
+          </ul>
+
+          <div id="modal-cadeia5s-controls" class="modal-game-controls hidden" style="margin-top:12px;">
+            <button id="btn-modal-cadeia5s-setup" class="btn btn-secondary btn-block" type="button">
+              ⚙ Ver Configuração
+            </button>
+            <button id="btn-modal-cadeia5s-new-game" class="btn btn-danger-soft btn-block" type="button">
+              🗑 Terminar Ronda / Nova Ronda
+            </button>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -2484,5 +2862,6 @@
   <script src="./avalon.js"></script>
   <script src="./impostor.js"></script>
   <script src="./duelos.js"></script>
+  <script src="./cadeia5s.js"></script>
 </body>
 </html>

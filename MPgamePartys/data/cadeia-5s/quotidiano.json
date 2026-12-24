@@ -1,0 +1,20 @@
+[
+  { "id": 1, "categoria": "Objetos numa cozinha" },
+  { "id": 2, "categoria": "Peças de roupa de inverno" },
+  { "id": 3, "categoria": "Coisas que cabem num bolso" },
+  { "id": 4, "categoria": "Objetos numa casa de banho" },
+  { "id": 5, "categoria": "Tarefas domésticas" },
+  { "id": 6, "categoria": "Coisas que levas para a praia" },
+  { "id": 7, "categoria": "Profissões" },
+  { "id": 8, "categoria": "Meios de transporte" },
+  { "id": 9, "categoria": "Coisas que fazem barulho de manhã" },
+  { "id": 10, "categoria": "Objetos num escritório ou escola" },
+  { "id": 11, "categoria": "Coisas que compras no supermercado" },
+  { "id": 12, "categoria": "Aplicações de telemóvel" },
+  { "id": 13, "categoria": "Móveis de uma casa" },
+  { "id": 14, "categoria": "Coisas que têm botões" },
+  { "id": 15, "categoria": "Ferramentas de bricolage" },
+  { "id": 16, "categoria": "Coisas que perdes com facilidade" },
+  { "id": 17, "categoria": "Motivos para chegar atrasado" },
+  { "id": 18, "categoria": "Coisas que usam pilhas ou carregador" }
+]

@@ -5522,6 +5522,13 @@ h1, h2, h3, h4, p {
   border: 1px solid var(--duelos-lime-border);
 }
 
+.duelos-cat-fisico {
+  background: rgba(249, 115, 22, 0.16);
+  color: #fb923c;
+  border: 1px solid rgba(249, 115, 22, 0.35);
+}
+[data-theme="light"] .duelos-cat-fisico { color: #c2410c; }
+
 /* Barra de Estado & Placar Rápido */
 .duelos-meta-card {
   display: flex;
@@ -6443,4 +6450,745 @@ h1, h2, h3, h4, p {
   .duelos-ref-duelists {
     grid-template-columns: 1fr;
   }
+}
+
+
+/* ==========================================================================
+   JOGO 6: CADEIA DE 5 SEGUNDOS (PASSA A BATATA — MESA)
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  --c5-accent: #f97316;
+  --c5-accent-strong: #ea580c;
+  --c5-accent-soft: rgba(249, 115, 22, 0.16);
+  --c5-accent-border: rgba(249, 115, 22, 0.42);
+  --c5-accent-text: #fdba74;
+  --c5-ring-track: rgba(255, 255, 255, 0.11);
+  --c5-ring-normal: #22c55e;
+  --c5-ring-warn: #f59e0b;
+  --c5-ring-danger: #ef4444;
+  --c5-ring-paused: #94a3b8;
+  --c5-mod-bg: rgba(249, 115, 22, 0.14);
+  --c5-mod-border: rgba(251, 146, 60, 0.55);
+}
+
+[data-theme="light"] {
+  --c5-accent: #ea580c;
+  --c5-accent-strong: #c2410c;
+  --c5-accent-soft: rgba(234, 88, 12, 0.11);
+  --c5-accent-border: rgba(234, 88, 12, 0.34);
+  --c5-accent-text: #c2410c;
+  --c5-ring-track: rgba(15, 23, 42, 0.1);
+  --c5-ring-normal: #16a34a;
+  --c5-ring-warn: #d97706;
+  --c5-ring-danger: #dc2626;
+  --c5-ring-paused: #64748b;
+  --c5-mod-bg: rgba(234, 88, 12, 0.1);
+  --c5-mod-border: rgba(234, 88, 12, 0.42);
+}
+
+/* Cartão no Hub */
+.hub-card-cadeia5s {
+  --card-accent: linear-gradient(90deg, #f97316, #ef4444);
+  --card-glow: rgba(249, 115, 22, 0.2);
+}
+
+[data-theme="light"] .hub-card-cadeia5s {
+  --card-glow: rgba(234, 88, 12, 0.11);
+}
+
+.hub-icon-cadeia5s {
+  background: linear-gradient(135deg, #f97316 0%, #ef4444 100%);
+}
+
+.btn-cadeia5s {
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 60%, #dc2626 125%);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 22px -6px rgba(234, 88, 12, 0.52);
+}
+
+.btn-cadeia5s:hover:not(:disabled) {
+  filter: brightness(1.07);
+}
+
+.badge-cadeia5s {
+  background: var(--c5-accent-soft);
+  color: var(--c5-accent-text);
+  border: 1px solid var(--c5-accent-border);
+}
+
+/* Bloqueio do cartão de configuração */
+#cadeia5s-setup-rules-card.is-locked {
+  opacity: 0.78;
+}
+
+/* Ecrã de Jogo (Layout Grande para Mesa) */
+.c5-play-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.c5-stats-bar {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  flex-wrap: wrap;
+}
+
+.c5-stat-pill {
+  flex: 1 1 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: var(--surface-2, rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.c5-stat-pill.c5-stat-points {
+  background: var(--c5-accent-soft);
+  border-color: var(--c5-accent-border);
+}
+
+.c5-stat-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.c5-stat-value {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text);
+}
+
+.c5-stat-pill.c5-stat-points .c5-stat-value {
+  color: var(--c5-accent-text);
+}
+
+/* Cartão Principal da Mesa */
+.c5-stage-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 18px;
+  text-align: center;
+}
+
+/* Cronómetro Circular SVG */
+.c5-timer-ring-wrap {
+  position: relative;
+  width: 210px;
+  height: 210px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.c5-timer-svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  overflow: visible;
+}
+
+.c5-ring-track {
+  fill: none;
+  stroke: var(--c5-ring-track);
+  stroke-width: 14;
+}
+
+.c5-ring-progress {
+  fill: none;
+  stroke: var(--c5-ring-normal);
+  stroke-width: 14;
+  stroke-linecap: round;
+  transition: stroke 0.2s ease;
+}
+
+.c5-timer-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  pointer-events: none;
+}
+
+.c5-timer-number {
+  font-size: 3.35rem;
+  font-weight: 900;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  letter-spacing: -0.03em;
+}
+
+.c5-timer-caption {
+  margin-top: 6px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  max-width: 138px;
+  line-height: 1.25;
+}
+
+/* Estados do Anel SVG */
+.c5-timer-ring-wrap.state-normal .c5-ring-progress {
+  stroke: var(--c5-ring-normal);
+}
+
+.c5-timer-ring-wrap.state-warn .c5-ring-progress {
+  stroke: var(--c5-ring-warn);
+}
+.c5-timer-ring-wrap.state-warn .c5-timer-caption {
+  color: var(--c5-ring-warn);
+}
+
+.c5-timer-ring-wrap.state-danger .c5-ring-progress {
+  stroke: var(--c5-ring-danger);
+}
+.c5-timer-ring-wrap.state-danger .c5-timer-number,
+.c5-timer-ring-wrap.state-danger .c5-timer-caption {
+  color: var(--c5-ring-danger);
+}
+.c5-timer-ring-wrap.state-danger {
+  animation: c5PulseUrgent 0.55s ease-in-out infinite alternate;
+}
+
+.c5-timer-ring-wrap.state-expired .c5-ring-progress {
+  stroke: var(--c5-ring-danger);
+}
+.c5-timer-ring-wrap.state-expired .c5-ring-track {
+  stroke: rgba(239, 68, 68, 0.26);
+}
+.c5-timer-ring-wrap.state-expired .c5-timer-number,
+.c5-timer-ring-wrap.state-expired .c5-timer-caption {
+  color: var(--c5-ring-danger);
+}
+.c5-timer-ring-wrap.state-expired {
+  animation: c5PulseUrgent 0.45s ease-in-out infinite alternate;
+}
+
+.c5-timer-ring-wrap.state-paused .c5-ring-progress {
+  stroke: var(--c5-ring-paused);
+}
+.c5-timer-ring-wrap.state-failed .c5-ring-progress {
+  stroke: var(--c5-ring-warn);
+}
+.c5-timer-ring-wrap.state-failed .c5-timer-caption {
+  color: var(--c5-ring-warn);
+}
+
+@keyframes c5PulseUrgent {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.035);
+  }
+}
+
+/* Cartão da Categoria */
+.c5-category-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.c5-category-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.c5-category-text {
+  margin: 0;
+  font-size: clamp(1.55rem, 4.6vw, 2.25rem);
+  font-weight: 900;
+  line-height: 1.2;
+  color: var(--text);
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+/* Badge / Caixa do Modificador Ativo (zero truncagem) */
+.c5-modifier-box {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--c5-mod-bg);
+  border: 2px solid var(--c5-mod-border);
+  text-align: center;
+  white-space: normal;
+  overflow: visible;
+}
+
+.c5-modifier-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.c5-modifier-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c5-accent-text);
+}
+
+.c5-modifier-text {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--text);
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-overflow: clip;
+}
+
+.c5-modifier-hint {
+  margin: 4px 0 0;
+  font-size: 0.86rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.c5-modifier-box.c5-mod-flash {
+  animation: c5ModPop 0.55s ease;
+}
+
+@keyframes c5ModPop {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.55);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 0 12px rgba(249, 115, 22, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(249, 115, 22, 0);
+  }
+}
+
+/* Controlos Grandes para 1 Mão */
+.c5-controls-primary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.c5-big-btn {
+  min-height: 74px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 1.04rem;
+  font-weight: 800;
+  padding: 14px 12px;
+  line-height: 1.15;
+}
+
+.c5-big-btn-icon {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.c5-controls-secondary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.c5-controls-secondary .c5-end-btn {
+  grid-column: 1 / -1;
+}
+
+/* Resumo Final da Ronda */
+.c5-summary-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin: 16px 0 12px;
+}
+
+.c5-summary-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 10px;
+  border-radius: 14px;
+  background: var(--surface-2, rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--border);
+  gap: 4px;
+}
+
+.c5-summary-stat.is-accent {
+  background: var(--c5-accent-soft);
+  border-color: var(--c5-accent-border);
+}
+
+.c5-summary-val {
+  font-size: 1.8rem;
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--text);
+}
+
+.c5-summary-stat.is-accent .c5-summary-val {
+  color: var(--c5-accent-text);
+}
+
+.c5-summary-lbl {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.c5-summary-meta {
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+@media (max-width: 480px) {
+  .c5-timer-ring-wrap {
+    width: 186px;
+    height: 186px;
+  }
+
+  .c5-timer-number {
+    font-size: 2.95rem;
+  }
+
+  .c5-controls-primary {
+    grid-template-columns: 1fr;
+  }
+
+  .c5-big-btn {
+    min-height: 66px;
+    flex-direction: row;
+    gap: 10px;
+    font-size: 1.08rem;
+  }
+}
+
+
+/* ---- Cadeia 5s: Jogadores Opcionais, Pausa 2s de Modificador & Falhas por Jogador ---- */
+
+.c5-players-option-row {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.c5-players-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 4px;
+}
+
+.c5-player-add-form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.c5-player-add-form .text-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.c5-hub-names-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.c5-hub-names-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.c5-hub-name-chip {
+  font-size: 0.82rem;
+  padding: 5px 10px;
+}
+
+.c5-players-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.c5-player-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--c5-accent-soft);
+  border: 1px solid var(--c5-accent-border);
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.c5-player-chip em {
+  font-style: normal;
+  color: var(--c5-accent-text);
+  font-weight: 800;
+}
+
+.c5-player-chip-remove {
+  background: transparent;
+  border: 0;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 0 2px;
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.c5-player-chip-remove:hover:not(:disabled) {
+  color: var(--c5-ring-danger);
+}
+
+.c5-tally-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--surface-2, rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--border);
+}
+
+/* Cartão de Transição de 2s (Troca de Modificador — zero truncagem) */
+.c5-mod-transition-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(249, 115, 22, 0.22), rgba(239, 68, 68, 0.14));
+  border: 2px solid var(--c5-accent);
+  text-align: center;
+  white-space: normal;
+  overflow: visible;
+  animation: c5ModPop 0.35s ease;
+}
+
+[data-theme="light"] .c5-mod-transition-card {
+  background: linear-gradient(135deg, rgba(234, 88, 12, 0.14), rgba(220, 38, 38, 0.08));
+}
+
+.c5-transition-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--c5-accent-text);
+}
+
+.c5-transition-mod-text {
+  margin: 0;
+  font-size: 1.32rem;
+  font-weight: 900;
+  line-height: 1.28;
+  color: var(--text);
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-overflow: clip;
+}
+
+.c5-transition-mod-hint {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.c5-transition-bar-track {
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--c5-ring-track);
+  overflow: hidden;
+  margin-top: 2px;
+}
+
+.c5-transition-bar-fill {
+  height: 100%;
+  width: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f97316, #ef4444);
+  transition: width 0.05s linear;
+}
+
+.c5-transition-footer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.c5-transition-countdown {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Painel de Falhas por Jogador (toque rápido durante o jogo) */
+.c5-player-fails-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+}
+
+.c5-player-fails-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.c5-player-fails-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+  gap: 8px;
+}
+
+.c5-player-fail-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-2, rgba(255, 255, 255, 0.04));
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.1s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.c5-player-fail-btn:active {
+  transform: scale(0.97);
+}
+
+.c5-player-fail-btn.has-fails {
+  border-color: rgba(239, 68, 68, 0.48);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.c5-pf-name {
+  overflow-wrap: break-word;
+  text-align: left;
+  line-height: 1.2;
+}
+
+.c5-pf-badge {
+  flex-shrink: 0;
+  font-size: 0.78rem;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: var(--c5-accent-soft);
+  color: var(--c5-accent-text);
+}
+
+/* Resumo Final: Breakdown de Falhas por Jogador */
+.c5-summary-players-wrap {
+  width: 100%;
+  margin: 4px 0 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--surface-2, rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+.c5-summary-players-wrap h4 {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+}
+
+.c5-summary-players-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.c5-summary-player-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+.c5-summary-player-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.c5-summary-player-name {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.c5-summary-player-counts {
+  color: var(--text-muted);
 }

@@ -1,0 +1,20 @@
+[
+  { "id": 1, "categoria": "Cidades ou vilas portuguesas" },
+  { "id": 2, "categoria": "Praias de Portugal" },
+  { "id": 3, "categoria": "Monumentos ou castelos portugueses" },
+  { "id": 4, "categoria": "Rios que passam em Portugal" },
+  { "id": 5, "categoria": "Doces conventuais ou regionais" },
+  { "id": 6, "categoria": "Clubes de futebol portugueses" },
+  { "id": 7, "categoria": "Cantores ou bandas portuguesas" },
+  { "id": 8, "categoria": "Expressões típicas portuguesas" },
+  { "id": 9, "categoria": "Ilhas dos Açores ou da Madeira" },
+  { "id": 10, "categoria": "Marcas portuguesas conhecidas" },
+  { "id": 11, "categoria": "Serras ou montanhas de Portugal" },
+  { "id": 12, "categoria": "Festas, romarias ou Santos Populares" },
+  { "id": 13, "categoria": "Personalidades históricas de Portugal" },
+  { "id": 14, "categoria": "Coisas típicas de Lisboa ou do Porto" },
+  { "id": 15, "categoria": "Distritos ou regiões de Portugal" },
+  { "id": 16, "categoria": "Vinhos ou bebidas tradicionais portuguesas" },
+  { "id": 17, "categoria": "Programas de TV ou novelas portuguesas" },
+  { "id": 18, "categoria": "Coisas que há numa tasca ou pastelaria" }
+]

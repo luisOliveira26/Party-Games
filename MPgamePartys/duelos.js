@@ -17,7 +17,8 @@
     logica: { label: 'Lógica', icon: '🧠', cls: 'duelos-cat-logica' },
     memoria: { label: 'Memória', icon: '🧩', cls: 'duelos-cat-memoria' },
     bluff: { label: 'Bluff', icon: '🎭', cls: 'duelos-cat-bluff' },
-    ritmo: { label: 'Ritmo', icon: '⚡', cls: 'duelos-cat-ritmo' }
+    ritmo: { label: 'Ritmo', icon: '⚡', cls: 'duelos-cat-ritmo' },
+    fisico: { label: 'Físico & Caos', icon: '💪', cls: 'duelos-cat-fisico' }
   };
 
   const Hub = window.PartyHub;
@@ -81,6 +82,9 @@
     togglePunishment: $('toggle-duelos-punishment'),
     toggleParty: $('toggle-duelos-party'),
     toggleCurses: $('toggle-duelos-curses'),
+    btnCatsAll: $('btn-duelos-cats-all'),
+    catChips: $('duelos-cat-chips'),
+    catsSummary: $('duelos-cats-summary'),
 
     validationError: $('duelos-validation-error'),
     btnStart: $('btn-duelos-start'),
@@ -219,7 +223,8 @@
         totalRounds: 3,
         punishmentMode: true,
         partyMode: false,
-        cursesMode: false
+        cursesMode: false,
+        selectedCategories: ['all']
       },
       minigameQueue: [],
       curseQueue: [],
@@ -300,25 +305,46 @@
     dataLoaded = true;
   }
 
-  function drawNextMinigame(excludeId = null) {
-    if (!allMinigames.length) return null;
+  function getFilteredMinigames() {
+    const activeCats =
+      dState.game && dState.game.config && Array.isArray(dState.game.config.selectedCategories)
+        ? dState.game.config.selectedCategories
+        : Array.isArray(dState.setup.selectedCategories)
+          ? dState.setup.selectedCategories
+          : ['all'];
+    if (!activeCats.length || activeCats.includes('all')) return allMinigames;
+    const allowed = new Set(activeCats);
+    const filtered = allMinigames.filter((m) => allowed.has(m.categoria));
+    return filtered.length > 0 ? filtered : allMinigames;
+  }
 
-    if (!Array.isArray(dState.minigameQueue) || dState.minigameQueue.length === 0) {
-      dState.minigameQueue = Hub.shuffleArray(allMinigames.map((m) => m.id));
+  function drawNextMinigame(excludeId = null) {
+    const pool = getFilteredMinigames();
+    if (!pool.length) return null;
+
+    const validIds = new Set(pool.map((m) => m.id));
+    if (!Array.isArray(dState.minigameQueue)) {
+      dState.minigameQueue = [];
+    } else {
+      dState.minigameQueue = dState.minigameQueue.filter((id) => validIds.has(id));
+    }
+
+    if (dState.minigameQueue.length === 0) {
+      dState.minigameQueue = Hub.shuffleArray(pool.map((m) => m.id));
     }
 
     let nextId = dState.minigameQueue.shift();
-    if (excludeId && nextId === excludeId && allMinigames.length > 1) {
+    if (excludeId && nextId === excludeId && pool.length > 1) {
       dState.minigameQueue.push(nextId);
       if (dState.minigameQueue.length === 1) {
         dState.minigameQueue = Hub.shuffleArray(
-          allMinigames.map((m) => m.id).filter((id) => id !== excludeId)
+          pool.map((m) => m.id).filter((id) => id !== excludeId)
         );
       }
       nextId = dState.minigameQueue.shift();
     }
 
-    return allMinigames.find((m) => m.id === nextId) || allMinigames[0];
+    return pool.find((m) => m.id === nextId) || pool[0];
   }
 
   function drawNextCurse() {
@@ -452,10 +478,70 @@
     dom.toggleCurses.checked = Boolean(dState.setup.cursesMode);
     dom.toggleCurses.disabled = locked;
 
+    renderDuelosCategoryPicker(locked);
+
     dom.btnStart.disabled = locked;
     dom.btnStart.textContent = locked
       ? '🔒 Partida em Curso (Retoma ou Descarta acima)'
       : '⚡ Começar Duelos & Apostas';
+  }
+
+  function renderDuelosCategoryPicker(locked) {
+    if (!dom.catChips || !dom.btnCatsAll) return;
+    const catKeys = Object.keys(CATEGORY_META);
+    const selected = locked && dState.game && dState.game.config
+      ? (dState.game.config.selectedCategories || ['all'])
+      : (dState.setup.selectedCategories || ['all']);
+    const isAll = !selected.length || selected.includes('all');
+
+    dom.btnCatsAll.disabled = locked;
+    dom.btnCatsAll.classList.toggle('active', isAll);
+    dom.btnCatsAll.classList.toggle('is-selected', isAll);
+
+    dom.catChips.innerHTML = '';
+    catKeys.forEach((catKey) => {
+      const meta = CATEGORY_META[catKey];
+      const isPicked = !isAll && selected.includes(catKey);
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `pill-btn theme-chip ${isPicked ? 'active is-selected' : ''}`;
+      btn.dataset.duelosCat = catKey;
+      btn.disabled = locked;
+      btn.textContent = `${meta.icon} ${meta.label}`;
+      btn.addEventListener('click', () => {
+        if (isDuelosInProgress()) return;
+        let current = Array.isArray(dState.setup.selectedCategories)
+          ? [...dState.setup.selectedCategories]
+          : ['all'];
+        if (current.includes('all')) {
+          current = [catKey];
+        } else if (current.includes(catKey)) {
+          current = current.filter((c) => c !== catKey);
+        } else {
+          current.push(catKey);
+        }
+        if (current.length === 0 || current.length >= catKeys.length) {
+          current = ['all'];
+        }
+        dState.setup.selectedCategories = current;
+        saveDuelosState();
+        renderDuelosCategoryPicker(false);
+      });
+      dom.catChips.appendChild(btn);
+    });
+
+    if (dom.catsSummary) {
+      if (dataLoaded && allMinigames.length > 0) {
+        const count = getFilteredMinigames().length;
+        dom.catsSummary.textContent = isAll
+          ? `Todas as categorias ativas (${allMinigames.length} minijogos).`
+          : `${selected.length} ${selected.length === 1 ? 'categoria selecionada' : 'categorias selecionadas'} (${count} minijogos).`;
+      } else {
+        dom.catsSummary.textContent = isAll
+          ? 'Todas as categorias ativas.'
+          : `${selected.length} ${selected.length === 1 ? 'categoria selecionada' : 'categorias selecionadas'}.`;
+      }
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -488,7 +574,10 @@
           totalRounds: dState.setup.totalRounds,
           punishmentMode: Boolean(dState.setup.punishmentMode),
           partyMode: Boolean(dState.setup.partyMode),
-          cursesMode: Boolean(dState.setup.cursesMode)
+          cursesMode: Boolean(dState.setup.cursesMode),
+          selectedCategories: Array.isArray(dState.setup.selectedCategories)
+            ? [...dState.setup.selectedCategories]
+            : ['all']
         };
 
     const sourcePlayers = useExistingPlayers && dState.game
@@ -683,7 +772,12 @@
     dom.matchupCatBadge.className = `badge ${cat.cls}`;
     dom.matchupDuration.textContent = `⏱ ${mg.duracao_seg}s`;
     dom.matchupName.textContent = mg.nome;
-    dom.matchupPreview.textContent = mg.regras[0] || '';
+    const extraMeta = [mg.espaco ? `📍 ${mg.espaco}` : '', mg.nota_seguranca ? `🛡️ ${mg.nota_seguranca}` : '']
+      .filter(Boolean)
+      .join(' · ');
+    dom.matchupPreview.textContent = extraMeta
+      ? `${mg.regras[0] || ''} (${extraMeta})`
+      : (mg.regras[0] || '');
 
     dom.btnVetoA.textContent =
       pA.vetosLeft > 0 ? `🚫 Veto ${pA.name} (1)` : `🚫 ${pA.name} (Sem veto)`;
@@ -895,9 +989,16 @@
       </div>
     `;
 
-    dom.refRules.innerHTML = (mg.regras || [])
+    const rulesHtml = (mg.regras || [])
       .map((step) => `<li>${Hub.escapeHtml(step)}</li>`)
       .join('');
+    const metaParts = [];
+    if (mg.espaco) metaParts.push(`📍 Espaço: ${Hub.escapeHtml(mg.espaco)}`);
+    if (mg.nota_seguranca) metaParts.push(`🛡️ Segurança: ${Hub.escapeHtml(mg.nota_seguranca)}`);
+    const metaHtml = metaParts.length
+      ? `<li class="muted small" style="list-style:none; margin-top:4px;">${metaParts.join(' · ')}</li>`
+      : '';
+    dom.refRules.innerHTML = rulesHtml + metaHtml;
 
     dom.btnWinA.textContent = `🏆 ${pA.name} Venceu`;
     dom.btnWinB.textContent = `🏆 ${pB.name} Venceu`;
@@ -1848,6 +1949,65 @@
       return;
     }
 
+    // 21. MINIJOGOS FÍSICOS / MESA (Cronómetro configurável pela duração do minijogo)
+    if (type === 'fisico_timer') {
+      const defaultSec = Number(mg.duracao_seg) || 30;
+      let remainingMs = defaultSec * 1000;
+      let running = false;
+
+      const renderPhysicalTimer = () => {
+        const expired = remainingMs <= 0;
+        const safetyLine = [
+          mg.espaco ? `📍 ${mg.espaco}` : '',
+          mg.nota_seguranca ? `🛡️ ${mg.nota_seguranca}` : ''
+        ]
+          .filter(Boolean)
+          .join(' · ');
+        stage.innerHTML = `
+          <div class="duelos-tool-box">
+            <span class="duelos-tool-label">💪 Cronómetro do Duelo (${defaultSec}s)</span>
+            ${safetyLine ? `<p class="muted small" style="margin:4px 0 8px;">${Hub.escapeHtml(safetyLine)}</p>` : ''}
+            <div class="duelos-tool-big${expired ? ' text-danger' : ''}">${(remainingMs / 1000).toFixed(1)}s</div>
+            <div class="duelos-tool-actions">
+              <button type="button" class="btn btn-lime btn-sm" id="tool-phys-start">${running ? '⏸ Pausar' : expired ? '🔄 Reiniciar' : '▶ Iniciar'}</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="tool-phys-reset">↺ Repor ${defaultSec}s</button>
+            </div>
+          </div>
+        `;
+        $('tool-phys-start').addEventListener('click', () => {
+          if (running) {
+            clearToolTimers();
+            running = false;
+            renderPhysicalTimer();
+            return;
+          }
+          clearToolTimers();
+          if (remainingMs <= 0) remainingMs = defaultSec * 1000;
+          running = true;
+          const endTs = Date.now() + remainingMs;
+          renderPhysicalTimer();
+          registerInterval(() => {
+            remainingMs = Math.max(0, endTs - Date.now());
+            if (remainingMs <= 0) {
+              clearToolTimers();
+              running = false;
+              Hub.playTone(220, 0.32, 0, 'sawtooth', 0.16);
+              Hub.vibrateDevice([100, 60, 120]);
+            }
+            renderPhysicalTimer();
+          }, 100);
+        });
+        $('tool-phys-reset').addEventListener('click', () => {
+          clearToolTimers();
+          running = false;
+          remainingMs = defaultSec * 1000;
+          renderPhysicalTimer();
+        });
+      };
+      renderPhysicalTimer();
+      return;
+    }
+
     // 11, 14, 20. TEMPORIZADOR + PROMPT (2 Verdades 1 Mentira, Higher-Lower Social, 5 Segundos)
     const defaultSec = type === 'five_seconds' ? 5 : type === 'higher_lower' ? 30 : 15;
     const promptPool =
@@ -2283,6 +2443,14 @@
       dState.setup.cursesMode = e.target.checked;
       saveDuelosState();
     });
+    if (dom.btnCatsAll) {
+      dom.btnCatsAll.addEventListener('click', () => {
+        if (isDuelosInProgress()) return;
+        dState.setup.selectedCategories = ['all'];
+        saveDuelosState();
+        renderDuelosCategoryPicker(false);
+      });
+    }
 
     // Iniciar
     dom.btnStart.addEventListener('click', () => startNewDuelosGame(false));

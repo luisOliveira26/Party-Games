@@ -1,0 +1,20 @@
+[
+  { "id": 1, "categoria": "Animais com quatro patas" },
+  { "id": 2, "categoria": "Animais marinhos" },
+  { "id": 3, "categoria": "Aves que voam" },
+  { "id": 4, "categoria": "Árvores e plantas" },
+  { "id": 5, "categoria": "Flores" },
+  { "id": 6, "categoria": "Insetos e pequenos bichos" },
+  { "id": 7, "categoria": "Fenómenos meteorológicos" },
+  { "id": 8, "categoria": "Animais de quinta" },
+  { "id": 9, "categoria": "Animais da selva ou savana" },
+  { "id": 10, "categoria": "Coisas que existem no espaço" },
+  { "id": 11, "categoria": "Coisas que encontras numa floresta" },
+  { "id": 12, "categoria": "Animais de estimação" },
+  { "id": 13, "categoria": "Coisas verdes na natureza" },
+  { "id": 14, "categoria": "Coisas que derretem ao sol" },
+  { "id": 15, "categoria": "Répteis ou anfíbios" },
+  { "id": 16, "categoria": "Oceanos, mares ou grandes lagos" },
+  { "id": 17, "categoria": "Animais que vivem no frio" },
+  { "id": 18, "categoria": "Coisas que vês no céu" }
+]
